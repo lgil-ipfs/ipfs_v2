@@ -68,7 +68,7 @@
 }
 
 .profile-card p {
-    font-size: 15px;
+    font-size: 16px;
     color: #555;
     line-height: 1.65;
     margin: 0;
@@ -125,7 +125,7 @@
 }
 
 .coverage-item p {
-    font-size: 14px;
+    font-size: 16px;
     color: #555;
     line-height: 1.65;
     margin: 0;
@@ -186,7 +186,7 @@
 }
 
 .principle-card p {
-    font-size: 14px;
+    font-size: 16px;
     color: rgba(255, 255, 255, 0.72);
     line-height: 1.6;
     margin: 0;
@@ -259,7 +259,7 @@
 }
 
 .vehicle-card p {
-    font-size: 15px;
+    font-size: 16px;
     color: #555;
     line-height: 1.65;
     margin: 0;
@@ -330,7 +330,7 @@
 }
 
 .p-step p {
-    font-size: 13px;
+    font-size: 16px;
     color: #666;
     line-height: 1.65;
 }
@@ -405,7 +405,7 @@
 }
 
 .faq-answer p {
-    font-size: 15px;
+    font-size: 16px;
     color: #555;
     line-height: 1.7;
     padding-bottom: 22px;
@@ -449,7 +449,7 @@
 .callout-band a {
     color: var(--gold);
     font-weight: 700;
-    font-size: 15px;
+    font-size: 16px;
     display: inline-flex;
     align-items: center;
     gap: 8px;
@@ -520,7 +520,7 @@
 }
 
 .step-body p {
-    font-size: 14px;
+    font-size: 16px;
     color: #666;
     line-height: 1.65;
     margin: 0;
@@ -559,7 +559,7 @@
 }
 
 .outcome-card p {
-    font-size: 15px;
+    font-size: 16px;
     color: #444;
     margin: 0;
     line-height: 1.5;

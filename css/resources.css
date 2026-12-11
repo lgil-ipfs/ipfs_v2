@@ -125,7 +125,7 @@
 
 .res-card-cat {
     font-family: var(--font-body);
-    font-size: 10px;
+    font-size: 14px;
     font-weight: 800;
     color: var(--gold);
     letter-spacing: 0.12em;
@@ -142,14 +142,14 @@
 }
 
 .res-card-meta {
-    font-size: 12px;
+    font-size: 16px;
     color: #999;
     margin-bottom: 14px;
     font-weight: 500;
 }
 
 .res-card p {
-    font-size: 14px;
+    font-size: 16px;
     color: #555;
     line-height: 1.65;
     margin-bottom: 24px;
@@ -167,7 +167,7 @@
 .res-card-launch {
     font-family: var(--font-body);
     font-weight: 800;
-    font-size: 14px;
+    font-size: 16px;
     color: var(--maroon);
     text-decoration: none;
     display: flex;
@@ -189,7 +189,7 @@
 }
 
 .res-chip {
-    font-size: 10px;
+    font-size: 16px;
     background: rgba(0, 0, 0, 0.04);
     color: #666;
     padding: 3px 10px;
@@ -262,7 +262,7 @@
 }
 
 .score-label {
-    font-size: 14px;
+    font-size: 16px;
     color: #888;
     margin-top: 6px;
 }
@@ -288,7 +288,7 @@
 
 .tool-question label {
     display: block;
-    font-size: 14px;
+    font-size: 16px;
     color: #444;
     margin-bottom: 10px;
     font-weight: 500;
@@ -308,7 +308,7 @@
     padding: 8px 18px;
     border: 1.5px solid rgba(0, 0, 0, 0.10);
     border-radius: 8px;
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 600;
     cursor: pointer;
     transition: all 0.2s;
@@ -354,7 +354,7 @@
     display: flex;
     justify-content: space-between;
     margin-bottom: 8px;
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 600;
     color: #444;
 }
@@ -380,7 +380,7 @@
     background: rgba(222, 170, 49, 0.08);
     border-left: 4px solid var(--gold);
     border-radius: 0 8px 8px 0;
-    font-size: 14px;
+    font-size: 16px;
     color: #444;
     line-height: 1.6;
 }
@@ -419,7 +419,7 @@
 }
 
 .cf-summary-card .cf-label {
-    font-size: 12px;
+    font-size: 16px;
     color: #888;
     margin-top: 6px;
 }
@@ -526,7 +526,7 @@
     display: flex;
     align-items: center;
     gap: 8px;
-    font-size: 12px;
+    font-size: 16px;
     color: #555;
     font-weight: 600;
 }
@@ -575,7 +575,7 @@
     }
 
     .tool-radio-group label {
-        font-size: 12px;
+        font-size: 16px;
         padding: 7px 14px;
     }
 }

@@ -21,16 +21,17 @@
         rel="stylesheet" />
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
     <!-- Chart.js for the RDSP Illustrator -->
+  <link href="/css/theme.css" rel="stylesheet" />
 </head>
 
-<body>
+<body class="on-light">
     <div id="header-mount"></div>
     <script>
         fetch('components/header.html').then(r => r.text()).then(h => { document.getElementById('header-mount').innerHTML = h; });
     </script>
 
     <!-- SECTION 1 - HERO -->
-    <section class="ip-hero cinematic" aria-label="RDSP & DTC hero" data-ip-animate="">
+    <section class="ip-hero cinematic on-dark" aria-label="RDSP & DTC hero" data-ip-animate="">
         <div class="bg-video" aria-hidden="true">
             <video autoplay loop muted playsinline preload="auto">
                 <!-- Using a suitable Pexels video -->
@@ -95,13 +96,13 @@
                 <p>Eligibility is broader than most people expect. The CRA uses two primary criteria.</p>
             </div>
             <div class="criteria-cards">
-                <div class="criteria-card">
+                <div class="criteria-card on-dark">
                     <h3>Disabled</h3>
                     <p>You face significant restrictions in performing basic activities of daily living such as walking,
                         speaking, hearing, feeding yourself, dressing, or mental functions necessary for everyday life.
                     </p>
                 </div>
-                <div class="criteria-card">
+                <div class="criteria-card on-dark">
                     <h3>Slowed</h3>
                     <p>You can perform daily activities, but they take you significantly longer than they would for most
                         people — even with therapy, medication, or assistive devices.</p>
@@ -175,7 +176,7 @@
     </section>
 
     <!-- SECTION 5 - PARTNER CALLOUT -->
-    <section class="callout-band partner-callout" data-ip-animate="">
+    <section class="callout-band partner-callout on-dark" data-ip-animate="">
         <div class="wrap">
             <h2>We don't do this alone — and neither should you.</h2>
             <p>We work with specialist partners who focus exclusively on DTC applications. Their role is to assess your
@@ -229,7 +230,7 @@
     </section>
 
     <!-- SECTION 8 - KEY RULES TO KNOW -->
-    <section class="rules-section" data-ip-animate="">
+    <section class="rules-section on-dark" data-ip-animate="">
         <div class="wrap">
             <h2>What you should understand before contributing.</h2>
             <div class="rules-grid">

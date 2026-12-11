@@ -20,7 +20,7 @@
   gap: 8px;
   margin-bottom: 22px;
   font-weight: 700;
-  font-size: 14px;
+  font-size: 16px;
   color: var(--maroon);
   text-decoration: none;
 }
@@ -45,7 +45,7 @@
   display: flex;
   flex-wrap: wrap;
   gap: 8px 18px;
-  font-size: 14px;
+  font-size: 16px;
   color: #6A6A6A;
   border-top: 1px solid var(--cream-mid);
   padding-top: 16px;
@@ -63,7 +63,7 @@
   display: block;
 }
 
-.article-figure figcaption { font-size: 12.5px; color: #8A8A8A; margin-top: 8px; }
+.article-figure figcaption { font-size: 16px; color: #8A8A8A; margin-top: 8px; }
 
 .article-section {
   background: #FFFFFF;
@@ -122,7 +122,7 @@
 
 .article-example-title {
   display: block;
-  font-size: 12.5px;
+  font-size: 15px;
   font-weight: 800;
   letter-spacing: .14em;
   text-transform: uppercase;
@@ -144,7 +144,7 @@
 }
 
 .article-tool strong { display: block; color: #FFFFFF; font-family: var(--font-display); font-size: 1.35rem; margin-bottom: 4px; }
-.article-tool p { margin: 0; color: rgba(255, 255, 255, .85); font-size: 15.5px; line-height: 1.55; }
+.article-tool p { margin: 0; color: rgba(255, 255, 255, .85); font-size: 16px; line-height: 1.55; }
 
 .article-body .article-tool a {
   flex-shrink: 0;
@@ -163,7 +163,7 @@
   margin-top: 40px;
   padding-top: 18px;
   border-top: 1px solid var(--cream-mid);
-  font-size: 13.5px;
+  font-size: 16px;
   line-height: 1.65;
   color: #7A7A7A;
 }
@@ -202,7 +202,7 @@
 .related-card div { padding: 18px 20px 22px; }
 
 .related-card span {
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 800;
   letter-spacing: .1em;
   text-transform: uppercase;

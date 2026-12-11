@@ -19,16 +19,17 @@
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
         rel="stylesheet" />
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <link href="/css/theme.css" rel="stylesheet" />
 </head>
 
-<body>
+<body class="on-light">
     <div id="header-mount"></div>
     <script>
         fetch('components/header.html').then(r => r.text()).then(h => { document.getElementById('header-mount').innerHTML = h; });
     </script>
 
     <!-- HERO -->
-    <section class="ip-hero cinematic" aria-label="Insurance hero" data-ip-animate="">
+    <section class="ip-hero cinematic on-dark" aria-label="Insurance hero" data-ip-animate="">
         <div class="bg-video" aria-hidden="true">
             <video autoplay loop muted playsinline preload="auto">
                 <source src="https://www.pexels.com/download/video/8480199/" type="video/mp4" />
@@ -96,7 +97,7 @@
     </section>
 
     <!-- HARD-TO-INSURE CALLOUT -->
-    <section class="callout-band" data-ip-animate="">
+    <section class="callout-band on-dark" data-ip-animate="">
         <div class="wrap">
             <h2>Been declined before?</h2>
             <p>A decline from one insurer is not the end of the conversation. We specialize in placing coverage for

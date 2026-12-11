@@ -20,7 +20,7 @@
 }
 
 .team-intro .kicker {
-    font-size: 13px;
+    font-size: 16px;
     font-weight: 800;
     text-transform: uppercase;
     letter-spacing: 0.22em;
@@ -133,14 +133,14 @@
 }
 
 .card-content .role {
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 700;
     color: var(--charcoal);
     margin: 0 0 2px;
 }
 
 .card-content .creds {
-    font-size: 12px;
+    font-size: 16px;
     font-weight: 600;
     color: #7A7A7A;
     letter-spacing: 0.05em;
@@ -148,7 +148,7 @@
 }
 
 .card-content .bio {
-    font-size: 15px;
+    font-size: 16px;
     line-height: 1.65;
     color: #4A4A4A;
     margin: 0 0 24px;
@@ -182,7 +182,7 @@
     display: inline-flex;
     align-items: center;
     gap: 8px;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 700;
     color: #0A66C2;
     /* LinkedIn Blue */
@@ -211,7 +211,7 @@
 
 .regulatory-bar p {
     margin: 0;
-    font-size: 12px;
+    font-size: 16px;
     color: #555;
 }
 
@@ -352,7 +352,7 @@
     margin: 0 0 4px;
 }
 .profile-content .creds {
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 600;
     color: #7A7A7A;
     margin-bottom: 24px;
@@ -412,14 +412,14 @@
 }
 
 .team-card__content .role {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--charcoal);
   margin: 0 0 2px;
 }
 
 .team-card__content .creds {
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 600;
   color: #7A7A7A;
   letter-spacing: .05em;
@@ -432,7 +432,7 @@
 }
 
 .team-card__content .bio {
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.65;
   color: #4A4A4A;
   margin: 0 0 16px;
@@ -446,7 +446,7 @@
 }
 
 .team-card__focus .focus-tag {
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: .03em;
   color: var(--maroon);
@@ -456,7 +456,7 @@
 }
 
 .team-card__disclosure {
-  font-size: 12px;
+  font-size: 16px;
   color: #888;
   font-style: italic;
   margin-bottom: 14px;
@@ -561,7 +561,7 @@
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  font-size: 15.5px;
+  font-size: 16px;
   line-height: 1.6;
   color: #4A4A4A;
 }
@@ -579,7 +579,7 @@
 }
 
 .profile-focus-tags .focus-tag {
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--maroon);
   background: var(--gold-pale);
@@ -611,7 +611,7 @@
   border-radius: 999px;
   background: var(--gold-pale);
   color: #7A5A12;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
@@ -659,7 +659,7 @@
   background: var(--maroon);
   color: #FFFFFF;
   font-family: var(--font-body);
-  font-size: 11px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: .06em;
   text-transform: uppercase;
@@ -745,7 +745,7 @@
   gap: 10px;
   padding: 14px 16px;
   border-radius: 12px;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.6;
   margin-top: 10px;
 }
@@ -817,7 +817,7 @@ a.charity-logo-box:focus-visible {
 }
 
 .charity-placeholder-text {
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: .04em;
   text-transform: uppercase;
@@ -827,7 +827,7 @@ a.charity-logo-box:focus-visible {
 
 .charity-copy p {
   margin: 0;
-  font-size: 14.5px;
+  font-size: 16px;
   line-height: 1.6;
   color: #4A4A4A;
 }
@@ -855,7 +855,7 @@ a.charity-logo-box:focus-visible {
   gap: 6px;
   margin-left: 18px;
   font-weight: 700;
-  font-size: 14.5px;
+  font-size: 16px;
   color: var(--maroon);
   text-decoration: underline;
   text-underline-offset: 3px;
@@ -886,7 +886,7 @@ a.charity-logo-box:focus-visible {
   border: 1px solid var(--cream-mid);
   border-left: 4px solid var(--gold);
   border-radius: 10px;
-  font-size: 15.5px;
+  font-size: 16px;
   line-height: 1.6;
   color: #4A4A4A;
 }
@@ -909,7 +909,7 @@ a.charity-logo-box:focus-visible {
 .profile-content .creds { margin-bottom: 4px; }
 
 .profile-content .licensed {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 600;
   color: #4A4A4A;
   margin-bottom: 18px;
@@ -941,7 +941,7 @@ a.charity-logo-box:focus-visible {
 
 .profile-connect-label {
   margin-top: 6px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;

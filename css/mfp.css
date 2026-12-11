@@ -58,7 +58,7 @@
 .mfp-concept-card p {
     color: #555;
     margin: 0;
-    font-size: 0.95rem;
+    font-size: 16px;
     line-height: 1.5;
 }
 
@@ -73,7 +73,7 @@
 }
 
 .mfp-concept-footnote {
-    font-size: 0.8rem;
+    font-size: 16px;
     color: #888;
 }
 
@@ -129,7 +129,7 @@
 }
 
 .mfp-limit-card p {
-    font-size: 0.95rem;
+    font-size: 16px;
     color: #4A4A4A;
     line-height: 1.5;
     margin: 0;
@@ -170,7 +170,7 @@
 
 .field-row label {
     display: block;
-    font-size: 0.9rem;
+    font-size: 16px;
     font-weight: 600;
     margin-bottom: 6px;
     color: #555;
@@ -256,7 +256,7 @@
 }
 
 .kpi-label {
-    font-size: 0.85rem;
+    font-size: 16px;
     text-transform: uppercase;
     font-weight: 600;
     margin-bottom: 10px;
@@ -273,7 +273,7 @@
 }
 
 .kpi-sub {
-    font-size: 0.9rem;
+    font-size: 16px;
     color: #888;
 }
 
@@ -330,7 +330,7 @@
 }
 
 .disclaimer-small {
-    font-size: 0.8rem;
+    font-size: 16px;
     color: #888;
     text-align: center;
     margin-top: 8px;

@@ -59,7 +59,7 @@
 }
 
 .ip-hero.about .kicker {
-  font: 800 13px/1 var(--font-body), system-ui;
+  font: 800 16px/1 var(--font-body), system-ui;
   letter-spacing: .22em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -119,7 +119,7 @@
   border: 1px solid rgba(255, 255, 255, .25);
   border-radius: 999px;
   padding: 8px 16px;
-  font: 700 12px/1 var(--font-body);
+  font: 700 16px/1 var(--font-body);
   letter-spacing: .08em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -169,7 +169,7 @@
 }
 
 .ip-values.pro .kicker {
-  font: 700 14px/1 var(--font-body), system-ui;
+  font: 700 16px/1 var(--font-body), system-ui;
   letter-spacing: .22em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -251,7 +251,7 @@
 }
 
 .ip-values.pro p {
-  font: 400 14px/1.65 var(--font-body), system-ui;
+  font: 400 16px/1.65 var(--font-body), system-ui;
   color: #F8F7F7;
   margin: 0;
 }
@@ -301,7 +301,7 @@
 }
 
 .ip-team .kicker {
-  font: 800 13px/1 var(--font-body);
+  font: 800 16px/1 var(--font-body);
   letter-spacing: .22em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -389,14 +389,14 @@
 
 .ip-team .role {
   color: #DEAA31;
-  font-size: 13px;
+  font-size: 16px;
   margin: 0
 }
 
 .ip-team .blurb {
   color: var(--ink);
   margin: 4px 0 0;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.5
 }
 
@@ -478,7 +478,7 @@
 
 /* Left column */
 .circleflow-original .kicker {
-  font: 700 14px/1.2 var(--font-body);
+  font: 700 16px/1.2 var(--font-body);
   letter-spacing: .22em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -520,7 +520,7 @@
   border-radius: 10px;
   border: 1px solid var(--hair);
   background: rgba(255, 255, 255, .06);
-  font: 800 11px/1 var(--font-body);
+  font: 800 16px/1 var(--font-body);
   letter-spacing: .08em;
   text-transform: uppercase;
   color: #f3f0ea;
@@ -563,7 +563,7 @@
 
 .circleflow-original .center p {
   color: #F8F7F7;
-  font: 400 14px/1.65 var(--font-body);
+  font: 400 16px/1.65 var(--font-body);
   margin: 0;
   max-width: 34ch
 }
@@ -656,7 +656,7 @@
 
 .circleflow-original .desc {
   color: #F8F7F7;
-  font: 400 13px/1.6 var(--font-body);
+  font: 400 16px/1.6 var(--font-body);
   margin: 0
 }
 
@@ -719,7 +719,7 @@
   }
 
   .circleflow-original .mcard .desc {
-    font-size: 13px;
+    font-size: 16px;
     color: #F8F7F7;
     margin: 0
   }
@@ -756,7 +756,7 @@
 }
 
 .about-links .kicker {
-  font: 700 14px/1.2 var(--font-body);
+  font: 700 16px/1.2 var(--font-body);
   letter-spacing: .22em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -839,7 +839,7 @@
 
 .about-links p {
   color: #F8F7F7;
-  font: 400 15px/1.7 var(--font-body);
+  font: 400 16px/1.7 var(--font-body);
   margin: 0 0 18px;
 }
 
@@ -998,7 +998,7 @@
 }
 
 .ip-cta .chip {
-  font: 700 11px/1 var(--font-body), system-ui;
+  font: 700 16px/1 var(--font-body), system-ui;
   letter-spacing: .08em;
   text-transform: uppercase;
   color: var(--deep-maroon);
@@ -1293,7 +1293,7 @@ h4 {
 .ip-team .name a:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 .ip-team .team-disclosure {
-  font-size: 0.75rem;
+  font-size: 16px;
   color: #888;
   font-style: italic;
   margin: 2px 0 0;

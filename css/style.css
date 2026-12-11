@@ -6,6 +6,12 @@
 
 /* ── 1. DESIGN TOKENS ───────────────────────────────────── */
 :root {
+  /* Brand text colours: see theme.css */
+  --red: #CB2026;
+  --dark-red: #6B0F11;
+  --light-grey: #DFD9D9;
+  --black: #130000;
+  --text-muted: #4A4444;
   --maroon: #6B0F11;
   --maroon-deep: #130000;
   --maroon-mid: #130000;
@@ -142,7 +148,7 @@ section {
 .ip-kicker,
 .ip-why-kicker {
   font-family: var(--font-body);
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 300;
   letter-spacing: .22em;
   text-transform: uppercase;
@@ -168,7 +174,7 @@ section {
 .lead,
 .ip-lead,
 .ip-why-lead {
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.75;
   color: #4A4A4A;
   max-width: 72ch;
@@ -1094,7 +1100,7 @@ section {
   color: var(--charcoal);
   padding: 7px 15px;
   border-radius: 99px;
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 700;
 }
 
@@ -1124,7 +1130,7 @@ section {
   padding: 11px 18px;
   box-shadow: var(--shadow-md);
   font-weight: 800;
-  font-size: 13px;
+  font-size: 16px;
   z-index: 5;
 }
 
@@ -1202,7 +1208,7 @@ section {
 }
 
 .ip-card-text {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.65;
   margin: 0;
 }
@@ -1269,7 +1275,7 @@ section {
 }
 
 .ip-serve .desc {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.65;
   color: #555;
   margin-bottom: 12px;
@@ -1283,7 +1289,7 @@ section {
   position: relative;
   padding-left: 18px;
   margin: 5px 0;
-  font-size: 13px;
+  font-size: 16px;
   color: #555;
 }
 
@@ -1355,7 +1361,7 @@ section {
 }
 
 .ip-what .desc {
-  font-size: 13px;
+  font-size: 16px;
   line-height: 1.65;
   color: #555;
   margin-bottom: 12px;
@@ -1369,7 +1375,7 @@ section {
   position: relative;
   padding-left: 18px;
   margin: 5px 0;
-  font-size: 12px;
+  font-size: 16px;
   color: #555;
 }
 
@@ -1392,7 +1398,7 @@ section {
 .ip-what .disclaimer {
   margin-top: 44px;
   text-align: center;
-  font-size: 11px;
+  font-size: 16px;
   color: #999;
   line-height: 1.6;
 }
@@ -1466,7 +1472,7 @@ section {
 }
 
 .special-card p {
-  font-size: 14px;
+  font-size: 16px;
   color: #555;
   line-height: 1.6;
   margin: 0;
@@ -1541,7 +1547,7 @@ section {
 }
 
 .ip-cta .card p {
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.75;
   color: #4A4A4A !important;
   max-width: 680px;
@@ -1565,7 +1571,7 @@ section {
 }
 
 .ip-cta .chip {
-  font-size: 11px;
+  font-size: 16px;
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
@@ -1647,7 +1653,7 @@ section {
 
 .ip-footer .footer-logo-area p {
   margin: 16px 0 12px;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.6;
   color: #6A6A6A;
   max-width: 34ch;
@@ -1676,7 +1682,7 @@ section {
 
 .ip-footer .footer-links a,
 .ip-footer .footer-link-btn {
-  font-size: 14.5px;
+  font-size: 16px;
   color: #5A5A5A;
   transition: color var(--ease-fast);
 }
@@ -1696,7 +1702,7 @@ section {
 }
 
 .ip-footer .footer-connect-item {
-  font-size: 14.5px;
+  font-size: 16px;
   color: #5A5A5A;
   line-height: 1.6;
   margin-bottom: 14px;
@@ -1750,7 +1756,7 @@ section {
 
 .ip-footer .aff p {
   color: #8A8A8A;
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.55;
   margin: 0;
   max-width: 62ch;
@@ -1762,7 +1768,7 @@ section {
 
 .ip-footer .footer-disclaimer p {
   color: #8A8A8A;
-  font-size: 13.5px;
+  font-size: 16px;
   line-height: 1.65;
   margin-bottom: 16px;
   max-width: 90ch;
@@ -1770,7 +1776,7 @@ section {
 
 .ip-footer .footer-crosslink {
   display: inline-block;
-  font-size: 14.5px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--maroon);
   transition: color var(--ease-fast);
@@ -1781,7 +1787,7 @@ section {
 }
 
 .ip-footer .footer-bottom {
-  font-size: 13px;
+  font-size: 16px;
   color: #8A8A8A;
 }
 
@@ -2375,7 +2381,7 @@ li {
 
 .newsletter-modal-copy {
   color: #4A4A4A;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.65;
   margin-bottom: 24px;
 }
@@ -2394,7 +2400,7 @@ li {
 }
 
 .newsletter-form label {
-  font-size: 13.5px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--charcoal);
 }
@@ -2402,13 +2408,13 @@ li {
 .newsletter-form .optional-tag {
   font-weight: 400;
   color: #999;
-  font-size: 12px;
+  font-size: 16px;
 }
 
 .newsletter-form .required-tag {
   font-weight: 400;
   color: var(--maroon);
-  font-size: 12px;
+  font-size: 16px;
 }
 
 .newsletter-form input[type="text"],
@@ -2438,7 +2444,7 @@ li {
 }
 
 .preferences-field legend {
-  font-size: 13.5px;
+  font-size: 16px;
   font-weight: 600;
   color: var(--charcoal);
   padding: 0;
@@ -2455,7 +2461,7 @@ li {
   display: flex;
   align-items: flex-start;
   gap: 8px;
-  font-size: 13.5px;
+  font-size: 16px;
   font-weight: 400 !important;
   color: #4A4A4A;
   cursor: pointer;
@@ -2472,7 +2478,7 @@ li {
   display: flex;
   align-items: flex-start;
   gap: 10px;
-  font-size: 12.5px;
+  font-size: 16px;
   font-weight: 400 !important;
   color: #4A4A4A;
   line-height: 1.6;
@@ -2499,7 +2505,7 @@ li {
   color: #A8562F;
   border-radius: 10px;
   padding: 12px 14px;
-  font-size: 13.5px;
+  font-size: 16px;
   margin-bottom: 16px;
 }
 
@@ -2518,7 +2524,7 @@ li {
 }
 
 .casl-disclosure {
-  font-size: 11.5px;
+  font-size: 16px;
   color: #8A8A8A;
   line-height: 1.6;
   margin-top: 14px;
@@ -2602,7 +2608,7 @@ li {
   background: rgba(255, 255, 255, .12);
   border-radius: 999px;
   padding: 7px 16px;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 600;
   color: #FFFFFF;
 }
@@ -2635,7 +2641,7 @@ li {
   color: var(--maroon);
   border-radius: 999px;
   padding: 4px 14px;
-  font-size: 12.5px;
+  font-size: 16px;
   font-weight: 700;
 }
 
@@ -2677,7 +2683,7 @@ li {
 .fwa-teaser-bar-label {
   display: flex;
   justify-content: space-between;
-  font-size: 12.5px;
+  font-size: 16px;
   font-weight: 600;
   color: #6A6A6A;
   margin-bottom: 6px;
@@ -2744,7 +2750,7 @@ li {
 
 .team-hub span {
   display: block;
-  font-size: 12.5px;
+  font-size: 16px;
   color: rgba(255, 255, 255, .75);
   margin-top: 2px;
 }
@@ -2816,14 +2822,14 @@ li {
 }
 
 .team-spoke-body p {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.65;
   color: #5A5A5A;
   margin-bottom: 10px;
 }
 
 .team-spoke-body a {
-  font-size: 13px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--gold);
 }
@@ -2888,13 +2894,13 @@ li {
 }
 
 .situation-card .situation-text strong {
-  font-size: 14.5px;
+  font-size: 16px;
   color: var(--maroon-deep);
   font-weight: 700;
 }
 
 .situation-card .situation-text span {
-  font-size: 12px;
+  font-size: 16px;
   color: var(--gold);
   font-weight: 600;
   margin-top: 2px;
@@ -2903,7 +2909,7 @@ li {
 .situations-disclaimer {
   margin-top: 28px;
   text-align: center;
-  font-size: 12px;
+  font-size: 16px;
   color: #999;
   line-height: 1.6;
 }
@@ -2954,7 +2960,7 @@ summary:focus-visible,
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.6;
   color: #4A4A4A;
 }
@@ -3038,7 +3044,7 @@ summary:focus-visible,
 }
 
 .ip-service-body p {
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.65;
   color: #5A5A5A;
   margin: 0;
@@ -3059,7 +3065,7 @@ summary:focus-visible,
 .ip-who-help-link {
   display: inline-block;
   margin-top: 14px;
-  font-size: 13.5px;
+  font-size: 16px;
   font-weight: 700;
   color: var(--maroon);
 }
@@ -3125,7 +3131,7 @@ summary:focus-visible,
 
 /* Left column */
 .circleflow-original .kicker {
-  font: 300 14px/1.2 var(--font-body);
+  font: 300 16px/1.2 var(--font-body);
   letter-spacing: .22em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -3167,7 +3173,7 @@ summary:focus-visible,
   border-radius: 10px;
   border: 1px solid var(--hair);
   background: rgba(255, 255, 255, .06);
-  font: 800 11px/1 var(--font-body);
+  font: 800 16px/1 var(--font-body);
   letter-spacing: .08em;
   text-transform: uppercase;
   color: #f3f0ea;
@@ -3210,7 +3216,7 @@ summary:focus-visible,
 
 .circleflow-original .center p {
   color: #F8F7F7;
-  font: 400 14px/1.65 var(--font-body);
+  font: 400 16px/1.65 var(--font-body);
   margin: 0;
   max-width: 34ch
 }
@@ -3303,7 +3309,7 @@ summary:focus-visible,
 
 .circleflow-original .desc {
   color: #F8F7F7;
-  font: 400 13px/1.6 var(--font-body);
+  font: 400 16px/1.6 var(--font-body);
   margin: 0
 }
 
@@ -3366,7 +3372,7 @@ summary:focus-visible,
   }
 
   .circleflow-original .mcard .desc {
-    font-size: 13px;
+    font-size: 16px;
     color: #F8F7F7;
     margin: 0
   }
@@ -3394,7 +3400,7 @@ summary:focus-visible,
 .ip-kicker,
 .ip-why-kicker {
   font-family: var(--font-body) !important;
-  font-size: 13.5px !important;
+  font-size: 16px !important;
   font-weight: 800 !important;
   letter-spacing: .2em !important;
   line-height: 1.2 !important;

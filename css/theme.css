@@ -1,0 +1,130 @@
+/* ============================================================
+   TEXT COLOUR RULES. Loaded last on every page.
+
+   <body> is .on-light. Dark areas add .on-dark, and a light card
+   inside a dark area adds .on-light again. Each class only sets
+   variables, so text always follows its nearest parent.
+
+   #x#x#x is never matched. It lifts specificity above older
+   page rules that use IDs and !important.
+   ============================================================ */
+
+.on-light {
+  --t-eyebrow: var(--dark-red);
+  --t-head: var(--black);
+  --t-body: var(--text-muted);
+  --t-link: var(--dark-red);
+}
+
+.on-dark {
+  --t-eyebrow: var(--gold);
+  --t-head: var(--white);
+  --t-body: var(--light-grey);
+  --t-link: var(--gold);
+}
+
+/* ── Eyebrow labels ─────────────────────────────────────── */
+:is(.on-light, .on-dark, #x#x#x) :is(.kicker, .ip-kicker, .ip-why-kicker, .res-card-cat, .res-category, .card-tag, .concern-tag, .sol-label, .related-card span, .article-example-title, .tf-kicker, .ina-badge, .section-badge, .question-section-badge, .tip-section-label) {
+  color: var(--t-eyebrow) !important;
+}
+
+:is(.on-light, .on-dark, #x#x#x) :is(.kicker, .ip-kicker, .ip-why-kicker)::before {
+  display: block !important;
+  background: linear-gradient(90deg, var(--t-eyebrow), transparent) !important;
+}
+
+/* ── Headings ───────────────────────────────────────────── */
+:is(.on-light, .on-dark, #x#x#x) :is(h1, h2, h3, h4, .card .title, .mcard .title, .tf-question, .question-text, .profile-label, .charity-name, .article-tool strong):not(:is(.ip-header, .ip-drawer) *),
+:is(.on-light, .on-dark, #x#x#x) :is(h1, h2, h3, h4) a {
+  color: var(--t-head) !important;
+}
+
+/* ── Body text ──────────────────────────────────────────── */
+:is(.on-light, .on-dark, #x#x#x) :is(p, li, dd, dt, td, label, legend, figcaption, small, time, .sub, .desc, .creds, .licensed, .role, .kpi-label, .kpi-sub, .ac-hint, .ina-hint, .ac-legend span, .ac-bar-val, .res-chip, .question-counter, .section-bar-score, .profile-connect-label, .fwa-teaser-bar-label span, .card-footer span, .article-meta span, .ina-stepper em, .compliance-box, .step-label:not(.active, .completed), .step-circle:not(.active, .completed), .mfp-concept-card strong, .mfp-concept-card sup, .filter-btn:not(.active), .btn-back, .ina-result small, .optional-tag, .ac-input span, .ina-input span, .ac-row span:not(.pos, .neg), .ina-stepper li:not(.is-current, .is-done) span, .risk-labels span):not(:is(.ip-header, .ip-drawer, .form-status, .form-error, .form-success, #qualErrorBox, .mfp-concept-alert, .kicker) *):not(.form-error, .question-text, .tf-kicker),
+:is(.on-light, .on-dark, #x#x#x) :is(.ip-drawer h4, .ip-footer .footer-bottom span) {
+  color: var(--t-body) !important;
+}
+
+:is(.on-light, .on-dark, #x#x#x) :is(p, li) :is(strong, em):not(.article-tool *, .form-status *, .form-success *, .ac-notes *, .ina-stepper *) {
+  color: inherit !important;
+}
+
+/* Gold panel: black is the only text that passes AA on it */
+:is(.on-light, #x#x#x#x#x#x) .highlight-box :is(h2, h3, p, li) { color: var(--black) !important; }
+
+/* Small accents that used gold on light backgrounds */
+:is(.on-light, #x#x#x) :is(.step-num, .rate-value, .rate-value small, .ac-bar-val span, #totalRefundLabel) {
+  color: var(--dark-red) !important;
+}
+
+/* ── Links ──────────────────────────────────────────────── */
+:is(.on-light, .on-dark, #x#x#x) :is(a:not([class*="btn"], .cta, .brand, .nav-link, .bt-open, .linkedin-btn, :has(h1, h2, h3, h4, p, img, div)), .footer-link-btn, .cta-secondary-link, .ip-who-help-link):not(:is(.ip-header, .ip-drawer, .article-tool, h1, h2, h3, h4) *),
+:is(.on-light, .on-dark, #x#x#x) .btn-check-rates {
+  color: var(--t-link) !important;
+}
+
+:is(.on-light, .on-dark, #x#x#x) :is(a:not([class*="btn"], .cta, .brand, .nav-link, .bt-open, :has(h1, h2, h3, h4, p, img, div)), .footer-link-btn, .cta-secondary-link, .btn-check-rates):not(:is(.ip-header, .ip-drawer, .article-tool) *):is(:hover, :focus-visible) {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+/* ── Chips on dark ──────────────────────────────────────── */
+:is(.on-dark, #x#x#x) :is(.fwa-teaser-pill, .assessment-feature-pill, .ina-pills span, .profile-tag) {
+  background: rgba(255, 255, 255, .14) !important;
+  color: var(--white) !important;
+}
+
+/* ── Gold buttons: black on gold, the only gold pair that passes AA */
+:is(.on-light, .on-dark, #x#x#x) :is(.btn:not(.btn-secondary, .secondary, .btn-ghost, .btn-outline), .btn-primary, .ip-btn-white, .card-link, .cta-mobile, .header-actions .cta:first-child, .article-tool a, .p-step-dot, .mfp-limit-number):not(section.ip-cta.v4 *, .home-contact *) {
+  background: var(--gold) !important;
+  color: var(--black) !important;
+  text-shadow: none !important;
+}
+
+:is(.on-light, .on-dark, #x#x#x) :is(.btn, .btn-primary, .ip-btn-white, .article-tool a) :is(span, i) {
+  color: inherit !important;
+}
+
+:is(.on-light, .on-dark, #x#x#x) :is(.btn:not(.btn-secondary, .secondary, .btn-ghost, .btn-outline), .ip-btn-white, .header-actions .cta:first-child, .article-tool a):not(section.ip-cta.v4 *, .home-contact *):hover {
+  background: var(--gold-light) !important;
+}
+
+/* Was white text on a white card in the assessment results */
+:is(.on-light, #x#x#x) .results-newsletter-optin .btn-white-outline {
+  color: var(--dark-red) !important;
+  border-color: var(--dark-red) !important;
+}
+
+/* ── Reading size: intro paragraphs 18px, line height 1.6 ── */
+:is(.on-light, .on-dark, #x#x#x) p:not(:is(.ip-header, .ip-drawer) *) {
+  line-height: 1.6 !important;
+}
+
+:is(.on-light, .on-dark, #x#x#x) :is(.ip-lead, p.fwa-body, .callout-band p, .ac-lede, .ina-lead, .wws-intro p, .shared-statement p, .circleflow-original .intro, .ip-values .lead, .fam-services .lead, #framework p.lead, .mfp-chart-header .sub) {
+  font-size: 18px !important;
+}
+
+/* ── Small text with no size rule of its own elsewhere ──── */
+:is(.on-light, #x#x#x) :is(.team-card .licensed, .network-list li, .tf-header p, .score-ring-container p, .hero-learn-more, .form-error, .form-success, .form-error a, .form-success strong, .newsletter-success-state p) {
+  font-size: 16px !important;
+}
+
+/* ── Brand white on solid maroon controls ───────────────── */
+:is(.on-light, #x#x#x) :is(section.ip-cta.v4 .btn-primary, .home-contact .btn, .bt-open, .bt-open span, .btn-next, .ina-next, .filter-btn.active:not(.resource-filters *), .results-cta .btn-white-outline, .tf-guess-tag, .tooltip-text) {
+  color: var(--white) !important;
+}
+
+.home-process-wheel :is(.num, .name) { fill: var(--white) !important; }
+
+/* ── Room for the larger text ───────────────────────────── */
+.ip-values.pro .grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)) !important; }
+
+.circleflow-original .center h3 { max-width: 320px; margin-inline: auto; }
+
+@media (min-width: 901px) {
+  .circleflow-original { --ring: 720px !important; }
+  .circleflow-original .grid { grid-template-columns: 1fr !important; }
+  .circleflow-original .stage { margin: 130px auto !important; }
+}
+
+.res-card-bottom { flex-wrap: wrap; gap: 10px; }

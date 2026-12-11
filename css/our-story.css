@@ -63,7 +63,7 @@
 
 /* KICKER */
 .ip-hero.story .kicker {
-  font: 800 13px/1 var(--font-body);
+  font: 800 16px/1 var(--font-body);
   letter-spacing: .22em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -155,7 +155,7 @@
 }
 
 .milestones .kicker {
-  font: 800 14px/2.5 var(--font-body);
+  font: 800 16px/2.5 var(--font-body);
   text-transform: uppercase;
   letter-spacing: .22em;
   color: #DEAA31;
@@ -271,7 +271,7 @@
 
 /* Left column */
 .circleflow-original .kicker {
-  font: 300 14px/1.2 var(--font-body);
+  font: 300 16px/1.2 var(--font-body);
   letter-spacing: .22em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -313,7 +313,7 @@
   border-radius: 10px;
   border: 1px solid var(--hair);
   background: rgba(255, 255, 255, .06);
-  font: 800 11px/1 var(--font-body);
+  font: 800 16px/1 var(--font-body);
   letter-spacing: .08em;
   text-transform: uppercase;
   color: #f3f0ea;
@@ -356,7 +356,7 @@
 
 .circleflow-original .center p {
   color: #F8F7F7;
-  font: 400 14px/1.65 var(--font-body);
+  font: 400 16px/1.65 var(--font-body);
   margin: 0;
   max-width: 34ch
 }
@@ -449,7 +449,7 @@
 
 .circleflow-original .desc {
   color: #F8F7F7;
-  font: 400 13px/1.6 var(--font-body);
+  font: 400 16px/1.6 var(--font-body);
   margin: 0
 }
 
@@ -512,7 +512,7 @@
   }
 
   .circleflow-original .mcard .desc {
-    font-size: 13px;
+    font-size: 16px;
     color: #F8F7F7;
     margin: 0
   }
@@ -662,7 +662,7 @@
 }
 
 .ip-cta .chip {
-  font: 700 11px/1 var(--font-body);
+  font: 700 16px/1 var(--font-body);
   letter-spacing: .08em;
   text-transform: uppercase;
   color: var(--charcoal);
@@ -769,7 +769,7 @@ body {
 }
 
 .kicker {
-  font: 700 13px/1.2 var(--font-body), system-ui;
+  font: 700 16px/1.2 var(--font-body), system-ui;
   letter-spacing: .22em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -942,7 +942,7 @@ section.origin {
   border: 1px solid var(--hair);
   border-radius: 999px;
   padding: 8px 12px;
-  font: 800 12px/1 var(--font-body);
+  font: 800 16px/1 var(--font-body);
   letter-spacing: .06em;
   text-transform: uppercase
 }
@@ -979,7 +979,7 @@ section.values {
 
 .values p {
   color: #F8F7F7;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.6;
   margin: 0
 }
@@ -1062,7 +1062,7 @@ section.approach {
   background: var(--gold);
   color: #130000;
   font-weight: 800;
-  font-size: 13px
+  font-size: 16px
 }
 
 section.affil {
@@ -1098,7 +1098,7 @@ section.affil {
 .aff p {
   margin: 0;
   color: #bdbdbd;
-  font-size: 14px;
+  font-size: 16px;
   line-height: 1.55
 }
 
@@ -1123,7 +1123,7 @@ section.cta {
 }
 
 .chip {
-  font: 700 11px/1 var(--font-body);
+  font: 700 16px/1 var(--font-body);
   letter-spacing: .08em;
   text-transform: uppercase;
   color: var(--charcoal);

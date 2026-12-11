@@ -23,7 +23,7 @@
     background: #FFFFFF;
     border-radius: 999px;
     padding: 8px 20px;
-    font-size: 0.85rem;
+    font-size: 16px;
     font-weight: 600;
     color: var(--maroon);
     box-shadow: var(--shadow-sm);
@@ -76,7 +76,7 @@
 }
 
 .step-label {
-    font-size: 0.68rem;
+    font-size: 14px;
     font-weight: 600;
     color: #bbb;
     text-align: center;
@@ -163,7 +163,7 @@
 }
 
 .module-pill p {
-    font-size: 0.8rem;
+    font-size: 16px;
     font-weight: 600;
     color: var(--maroon);
     margin: 0;
@@ -171,7 +171,7 @@
 }
 
 .intro-meta {
-    font-size: 0.88rem;
+    font-size: 16px;
     color: #666;
     margin-top: 16px;
 }
@@ -187,7 +187,7 @@
     color: var(--maroon);
     border-radius: 999px;
     padding: 6px 20px;
-    font-size: 0.82rem;
+    font-size: 15px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -229,12 +229,12 @@
     color: var(--maroon);
     border-radius: 999px;
     padding: 6px 16px;
-    font-size: 0.82rem;
+    font-size: 15px;
     font-weight: 600;
 }
 
 .question-counter {
-    font-size: 0.82rem;
+    font-size: 16px;
     color: #666;
     font-weight: 600;
 }
@@ -460,7 +460,7 @@
     background: rgba(255,255,255,0.15);
     border-radius: 999px;
     padding: 4px 16px;
-    font-size: 0.78rem;
+    font-size: 15px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -477,7 +477,7 @@
 }
 
 .investor-profile-card p {
-    font-size: 0.95rem;
+    font-size: 16px;
     opacity: 0.88;
     line-height: 1.6;
     margin-bottom: 24px;
@@ -502,7 +502,7 @@
     display: flex;
     justify-content: space-between;
     margin-top: 8px;
-    font-size: 0.72rem;
+    font-size: 16px;
     opacity: 0.65;
 }
 
@@ -538,11 +538,11 @@
 
 .section-bar-name {
     font-weight: 600;
-    font-size: 0.88rem;
+    font-size: 16px;
 }
 
 .section-bar-score {
-    font-size: 0.82rem;
+    font-size: 16px;
     color: #666;
     font-weight: 600;
 }
@@ -581,7 +581,7 @@
     color: var(--charcoal);
     opacity: 0.8;
     margin-bottom: 16px;
-    font-size: 0.95rem;
+    font-size: 16px;
 }
 
 .strengths-list {
@@ -595,7 +595,7 @@
     border: 1px solid rgba(79, 130, 103, 0.25);
     color: #4F8267;
     font-weight: 700;
-    font-size: 0.85rem;
+    font-size: 16px;
     padding: 8px 16px;
     border-radius: 999px;
 }
@@ -620,7 +620,7 @@
 .results-newsletter-optin > p {
     color: var(--charcoal);
     opacity: 0.8;
-    font-size: 0.92rem;
+    font-size: 16px;
     margin-bottom: 16px;
 }
 
@@ -631,7 +631,7 @@
     text-align: left;
     max-width: 520px;
     margin: 0 auto 18px;
-    font-size: 0.85rem;
+    font-size: 16px;
     color: var(--charcoal);
     opacity: 0.85;
     cursor: pointer;
@@ -656,7 +656,7 @@
     display: inline-block;
     padding: 5px 16px;
     border-radius: 999px;
-    font-size: 0.82rem;
+    font-size: 16px;
     font-weight: 700;
     background: rgba(107, 78, 113, 0.12);
     color: #6B4E71;
@@ -729,7 +729,7 @@
 }
 
 .tip-section-label {
-    font-size: 0.72rem;
+    font-size: 14px;
     font-weight: 700;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -746,7 +746,7 @@
 }
 
 .tip-card p {
-    font-size: 0.9rem;
+    font-size: 16px;
     color: var(--charcoal);
     line-height: 1.55;
     margin-bottom: 12px;
@@ -754,7 +754,7 @@
 }
 
 .tip-card a {
-    font-size: 0.85rem;
+    font-size: 16px;
     font-weight: 700;
     color: var(--gold);
     text-decoration: none;
@@ -847,7 +847,7 @@
 /* Investor educational disclaimer (inside dark card) */
 .investor-edu-disclaimer {
     margin-top: 20px;
-    font-size: 0.75rem;
+    font-size: 16px;
     opacity: 0.6;
     line-height: 1.5;
     border-top: 1px solid rgba(255,255,255,0.15);
@@ -875,7 +875,7 @@
 }
 
 .score-methodology p {
-    font-size: 0.9rem;
+    font-size: 16px;
     color: #666;
     line-height: 1.65;
     margin: 0;
@@ -884,7 +884,7 @@
 /* Disclaimer */
 .assessment-disclaimer {
     text-align: center;
-    font-size: 0.8rem;
+    font-size: 16px;
     color: #666;
     max-width: 700px;
     margin: 0 auto 20px;

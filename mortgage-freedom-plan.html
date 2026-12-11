@@ -23,9 +23,10 @@
 
     <!-- Chart.js -->
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <link href="/css/theme.css" rel="stylesheet" />
 </head>
 
-<body>
+<body class="on-light">
     <div id="header-mount"></div>
     <script>
         fetch('components/header.html')
@@ -268,7 +269,7 @@
 
             <!-- KPI SUMMARY STRIP -->
             <div class="kpi-strip">
-                <div class="kpi-card highlight">
+                <div class="kpi-card highlight on-dark">
                     <div class="kpi-label">Bad Debt Eliminated</div>
                     <div class="kpi-value" id="kpiBadDebtYears">Year 17</div>
                     <div class="kpi-sub" id="kpiBadDebtSub">3 years ahead of traditional</div>
@@ -316,7 +317,7 @@
                     <input type="range" id="flowYearSlider" min="0" max="25" value="0" class="mfp-slider"
                         style="width: 100%; cursor: pointer;" />
                     <div
-                        style="display: flex; justify-content: space-between; font-size: 0.85rem; color: #888; margin-top: 5px; font-weight:600;">
+                        style="display: flex; justify-content: space-between; font-size: 16px; color: var(--text-muted); margin-top: 5px; font-weight:600;">
                         <span>Start</span>
                         <span>Year 25</span>
                     </div>
