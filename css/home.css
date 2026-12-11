@@ -1,0 +1,177 @@
+/* ============================================================
+   HOMEPAGE ONLY. Loaded by index.html, not by any other page.
+   Colours come from the tokens in style.css.
+   ============================================================ */
+
+/* ── Fonts: family only ─────────────────────────────────── */
+.home {
+  --font-display: "Roboto", Arial, sans-serif;
+  --font-body: "Roboto", Arial, sans-serif;
+  font-family: var(--font-body);
+}
+
+.home button,
+.home input,
+.home select,
+.home textarea { font-family: var(--font-body); }
+
+/* ── Header: white links on the dark bar. The scrolled (white)
+   bar keeps its dark links, where white would be unreadable. */
+.home .ip-header .mainbar:not(.scrolled) .nav > li > a { color: #FFFFFF; }
+
+/* Roboto runs wider than the old serif: keep nav labels on one line */
+@media (min-width: 1150px) {
+  .home .ip-header .nav > li > a { white-space: nowrap; }
+}
+
+@media (max-width: 1340px) {
+  .home .ip-header .nav { gap: 18px; }
+}
+
+/* ── Hero ───────────────────────────────────────────────── */
+.hero-learn-more {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-weight: 700;
+}
+
+@media (max-width: 480px) {
+  .home .ip-hero .cta-row .btn { white-space: normal; }
+}
+
+/* ── Who we are ─────────────────────────────────────────── */
+.who-small-print {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #4A4A4A;
+}
+
+.who-small-print + .ip-btn-white { margin-top: 24px; }
+
+/* ── Assessment arrow ───────────────────────────────────── */
+.bounce-arrow { display: inline-block; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .bounce-arrow { animation: bounce-right 1.1s ease-in-out infinite; }
+}
+
+@keyframes bounce-right {
+  0%, 100% { transform: translateX(0); }
+  50% { transform: translateX(7px); }
+}
+
+/* ── How we can help: 4 + 3 cards ───────────────────────── */
+.home-services-grid { grid-template-columns: repeat(4, 1fr); }
+
+@media (max-width: 1024px) {
+  .home-services-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 620px) {
+  .home .ip-services-grid { grid-template-columns: 1fr; }
+}
+
+/* ── How we work: process wheel ─────────────────────────── */
+.home-process {
+  background: var(--cream);
+  padding: 80px 0;
+}
+
+.home-process-intro {
+  max-width: 720px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.home-process-intro h2,
+.home-process-cta h2 { color: var(--maroon); margin-bottom: 16px; }
+
+.home-process-intro .ip-lead { margin: 0 auto; }
+
+.home-process-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 520px) minmax(0, 1fr);
+  grid-template-areas: "left wheel right";
+  gap: 36px;
+  align-items: center;
+}
+
+.home-process-col { display: flex; flex-direction: column; gap: 34px; list-style: none; margin: 0; padding: 0; }
+.home-process-col.right { grid-area: right; }
+/* Reversed so 6, 5, 4 sit beside their wheel segments */
+.home-process-col.left { grid-area: left; text-align: right; flex-direction: column-reverse; }
+
+.home-process-col h3 {
+  font-size: 1.05rem !important;
+  color: var(--maroon);
+  margin-bottom: 6px;
+}
+
+.home-process-col p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: #4A4A4A;
+  margin: 0;
+}
+
+.home-process-wheel { grid-area: wheel; width: 100%; height: auto; display: block; }
+.home-process-wheel path { fill: var(--maroon); stroke: var(--cream); stroke-width: 6; }
+.home-process-wheel .tint-2 { fill-opacity: .85; }
+.home-process-wheel .tint-3 { fill-opacity: .72; }
+.home-process-wheel text { fill: #FFFFFF; text-anchor: middle; font-family: var(--font-body); }
+.home-process-wheel .num { font-size: 34px; font-weight: 700; }
+.home-process-wheel .name { font-size: 17px; font-weight: 600; }
+.home-process-wheel .hub { fill: var(--maroon); font-size: 20px; font-weight: 700; }
+
+.home-process-cta { text-align: center; margin-top: 48px; }
+
+@media (max-width: 1024px) {
+  .home-process-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas: "wheel" "right" "left";
+    gap: 24px;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .home-process-col,
+  .home-process-col.left { gap: 24px; text-align: left; flex-direction: column; }
+}
+
+@media (max-width: 620px) {
+  /* Too small to read inside the wheel: the list below carries the titles */
+  .home-process-wheel .name { display: none; }
+  .home-process-wheel .num { font-size: 52px; }
+  .home-process-wheel .hub { font-size: 24px; }
+}
+
+/* ── Contact us ─────────────────────────────────────────── */
+.home-contact {
+  background: #FFFFFF;
+  padding: 80px 0;
+  border-top: 1px solid rgba(0, 0, 0, .05);
+}
+
+.home-contact h2 { color: var(--maroon); margin-bottom: 16px; }
+.home-contact .ip-lead { margin-bottom: 18px; }
+.home-contact .ip-lead a,
+.home-contact-line a { color: var(--maroon); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.home-contact-line { font-size: 17px; line-height: 1.75; color: #4A4A4A; }
+
+.home-contact .btn {
+  margin-top: 26px;
+  background: var(--maroon) !important;
+  border-color: var(--maroon) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+.home-contact .btn:hover { background: var(--maroon-deep) !important; box-shadow: none !important; }
+
+.home-contact-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
+}

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en" data-wf-domain="www.iberianpacific.ca">
+
+<head>
+    <meta charset="utf-8" />
+    <title>How We're Paid | Iberian Pacific Financial Services</title>
+    <meta content="How Iberian Pacific Financial Services is paid for its investment advice. Full details coming soon." name="description" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <link href="https://iberianpacific.ca/fees" rel="canonical" />
+    <link href="/Assets/Logo-IPFS-colour.png" rel="shortcut icon" type="image/x-icon" />
+    <link href="/Assets/Logo-IPFS-colour.png" rel="apple-touch-icon" />
+    <link href="/css/style.css" rel="stylesheet" />
+    <link href="/css/legal.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&family=Crimson+Pro:wght@400;600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+</head>
+
+<body>
+    <!-- Header Mount -->
+    <div id="header-mount"></div>
+    <script>
+        fetch('/components/header.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('header-mount').innerHTML = html)
+            .catch(err => console.error('Failed to load header:', err));
+    </script>
+
+    <main>
+        <section class="legal-hero">
+            <div class="wrap">
+                <div class="kicker">Fees</div>
+                <h1>How We're Paid</h1>
+            </div>
+        </section>
+
+        <section class="legal-content">
+            <div class="wrap">
+                <p>Coming soon – content under compliance review.</p>
+                <p>Questions in the meantime? <a href="/contact.html">Contact us</a>.</p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Mount -->
+    <div id="footer-mount"></div>
+    <script>
+        fetch('/components/footer.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('footer-mount').innerHTML = html)
+            .catch(err => console.error('Failed to load footer:', err));
+    </script>
+
+    <script src="/js/script.js"></script>
+</body>
+
+</html>

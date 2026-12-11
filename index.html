@@ -21,23 +21,33 @@
   <link href="https://fonts.googleapis.com" rel="preconnect" />
   <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
   <link
-    href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@300;400;600;700&family=Crimson+Pro:wght@400;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700;800&family=Crimson+Pro:wght@600&display=swap"
     rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
   <link href="/css/style.css" rel="stylesheet" />
+  <link href="/css/home.css" rel="stylesheet" />
 </head>
 
-<body>
+<body class="home">
 
   <!-- HEADER -->
   <div id="header-mount"></div>
   <script>
     fetch('/components/header.html')
       .then(res => res.text())
-      .then(html => document.getElementById('header-mount').innerHTML = html)
+      .then(html => {
+        const mount = document.getElementById('header-mount');
+        mount.innerHTML = html;
+
+        // Homepage only: the shared header component is left as is for other pages.
+        mount.querySelectorAll('.js-newsletter-trigger').forEach(btn => (btn.closest('li') || btn).remove());
+        mount.querySelector('.util-row').insertAdjacentHTML('afterbegin',
+          '<a class="util-brand-link" href="https://studentfinancial.ca" target="_blank" rel="noopener">Student Financial Program</a>');
+      })
       .catch(err => console.error('Failed to load header:', err));
   </script>
 
+  <main>
   <!-- 1. HERO -->
   <section>
     <div class="w-embed">
@@ -49,14 +59,14 @@
         </div>
         <div aria-hidden="true" class="ring"></div>
         <div class="wrap">
-          <h1>Fulfilling your financial aspirations.</h1>
-          <p class="sub">We help families, incorporated professionals, and business owners make clear, tax-aware
-            decisions about wealth, insurance, and legacy.</p>
+          <h1>Fee-for-Service Investment Advice</h1>
+          <p class="sub">Clear, objective investment advice for Canadian families and Canadian-controlled private
+            corporations (CCPCs), with a transparent fee model.</p>
+          <a class="hero-learn-more" href="/fees" aria-label="Learn more about how we're paid">Learn More</a>
           <div class="cta-row">
             <a class="btn btn-primary" href="financial-wellness-assessment.html">Take the Financial Wellness
               Assessment</a>
-            <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-              rel="noopener noreferrer">Book a Conversation</a>
+            <a class="btn btn-primary" href="/contact.html">Contact Us Today</a>
           </div>
         </div>
       </section>
@@ -72,26 +82,20 @@
           <div class="ip-grid">
             <div class="ip-content-col">
               <div class="ip-kicker">Who We Are</div>
-              <h2 class="ip-heading" id="who-title-dyn">A full-service financial advisory firm, built around your
-                life.</h2>
-              <p class="ip-lead">Iberian Pacific helps individuals, families, professionals, and business owners make
-                more confident financial decisions. We bring practical guidance, responsive support, and access to
-                the right expertise when your situation calls for it.</p>
-              <ul class="ip-who-list">
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i>A full-service financial advisory firm
-                  supporting investment, insurance, wealth, retirement, business, and legacy needs.</li>
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i>On-staff support to help keep your financial
-                  priorities organized and moving forward.</li>
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i>Ongoing service designed to adapt as your
-                  family, career, business, and goals change.</li>
-              </ul>
-              <p class="ip-who-closing">One relationship to begin with. The right support when you need it.</p>
-              <a class="ip-btn-white" href="/about">Our Story</a>
+              <h2 class="ip-heading" id="who-title-dyn">Investment advice built around your life.</h2>
+              <p class="ip-lead">Iberian Pacific is a Vancouver, BC-based, fee-for-service investment advice firm. We
+                help Canadian families and incorporated businesses make clear, tax-aware decisions, with transparent
+                fees, objective guidance and ongoing support at every stage.</p>
+              <p class="who-small-print">Serving clients in British Columbia, Ontario and Alberta.</p>
+              <!-- PLACEHOLDER: final legal wording to be supplied by compliance; do not alter -->
+              <p class="who-small-print">Mutual funds and ETFs offered through Monarch Wealth.</p>
+              <a class="ip-btn-white" href="/our-team.html">About Our Team</a>
             </div>
             <div class="ip-visual-col">
               <div class="ip-image-wrapper">
-                <img alt="Advisor meeting with client"
-                  src="https://images.pexels.com/photos/1682497/pexels-photo-1682497.jpeg" />
+                <!-- Photo: Brendan Chen, Pexels (pexels.com/photo/33870397), Pexels License -->
+                <img alt="Downtown Vancouver skyline seen across the harbour on a clear day"
+                  src="/Assets/vancouver-skyline.webp" width="1600" height="686" />
               </div>
             </div>
           </div>
@@ -108,7 +112,6 @@
         <div class="ip-container">
           <div class="fwa-teaser-grid">
             <div class="fwa-teaser-content">
-              <div class="kicker">Free Assessment</div>
               <h2 id="fwa-title">Discover Your Financial Wellness Score</h2>
               <p class="fwa-body">A CFP-aligned assessment that evaluates your financial health across 5 key areas —
                 from budgeting and debt to money mindset and wellness — then gives you a personalized action plan.</p>
@@ -118,8 +121,8 @@
                 <span class="fwa-teaser-pill">Under 7 Minutes</span>
                 <span class="fwa-teaser-pill">100% Private</span>
               </div>
-              <a class="btn btn-primary" href="financial-wellness-assessment.html">Take the Free Assessment
-                <span aria-hidden="true">&rarr;</span></a>
+              <a class="btn btn-primary" href="financial-wellness-assessment.html">Take the free assessment
+                <span class="bounce-arrow" aria-hidden="true">&rarr;</span></a>
             </div>
 
             <div class="fwa-teaser-preview-card" aria-hidden="true">
@@ -177,7 +180,7 @@
       <section aria-labelledby="who-help-title" class="ip-services ip-who-help" data-ip-animate="" id="who-we-help">
         <div class="ip-container">
           <div class="ip-services-header">
-            <div class="kicker">Who We Help</div>
+            <div class="kicker">Who We Serve</div>
             <h2 id="who-help-title">Guidance shaped around where you are in life.</h2>
             <p class="ip-lead">Every stage of life brings different questions. We work with four groups, each with its
               own priorities, and bring the right mix of investment, insurance, and planning support to each one.</p>
@@ -214,22 +217,22 @@
                   src="https://images.pexels.com/photos/4487383/pexels-photo-4487383.jpeg?auto=compress&cs=tinysrgb&w=800" />
               </div>
               <div class="ip-service-body">
-                <h3>Businesses</h3>
+                <h3>Business Owners</h3>
                 <p>Protect what you've built with key person and shareholder planning, employee benefits, and a
                   strategy for succession and life beyond the business.</p>
                 <span class="ip-who-help-link">Business owners &rarr;</span>
               </div>
             </a>
-            <a class="ip-service-card" href="/hard-to-insure.html" role="listitem">
+            <a class="ip-service-card" href="https://studentfinancial.ca" target="_blank" rel="noopener" role="listitem">
               <div class="ip-service-media">
-                <img alt="Client reviewing insurance options with an advisor" loading="lazy"
-                  src="https://images.pexels.com/photos/3760072/pexels-photo-3760072.jpeg?auto=compress&cs=tinysrgb&w=800" />
+                <img alt="Students sitting together with books on campus" loading="lazy"
+                  src="https://images.pexels.com/photos/6146978/pexels-photo-6146978.jpeg?auto=compress&cs=tinysrgb&w=800" />
               </div>
               <div class="ip-service-body">
-                <h3>Difficult to Insure</h3>
-                <p>A health history doesn't have to end the conversation. We specialize in finding coverage for people
-                  the standard market struggles to place.</p>
-                <span class="ip-who-help-link">Difficult to insure &rarr;</span>
+                <h3>Students</h3>
+                <p>Build money skills early, with practical financial education for students and young adults on our
+                  Student Financial website.</p>
+                <span class="ip-who-help-link">Student Financial &rarr;</span>
               </div>
             </a>
           </div>
@@ -247,73 +250,78 @@
           <div class="ip-services-header">
             <div class="kicker">How We Can Help</div>
             <h2 id="services-title">Financial support for the life you're building.</h2>
-            <p class="ip-lead">Your financial life is made up of connected decisions.
-              Iberian Pacific helps you navigate the areas that matter most—from protecting what you have today to
-              building toward the future you want.</p>
+            <p class="ip-lead">Our network of professionals helps you with:</p>
           </div>
 
-          <div class="ip-services-grid" role="list">
+          <div class="ip-services-grid home-services-grid" role="list">
             <a class="ip-service-card" href="/investment-management.html" role="listitem">
               <div class="ip-service-media">
-                <img alt="Family enjoying time together outdoors"
-                  src="https://images.pexels.com/photos/7982221/pexels-photo-7982221.jpeg" />
+                <img alt="Family enjoying time together outdoors" loading="lazy"
+                  src="https://images.pexels.com/photos/7982221/pexels-photo-7982221.jpeg?auto=compress&cs=tinysrgb&w=800" />
               </div>
               <div class="ip-service-body">
-                <h3>Wealth &amp; Investment Guidance</h3>
-                <p>Build a strategy around your goals, timeline, comfort with risk, and the life you want your
-                  wealth to support.</p>
+                <h3>Investments</h3>
+                <p>Build a portfolio around your goals, timeline, and comfort with risk.</p>
               </div>
             </a>
             <a class="ip-service-card" href="/insurance-benefits.html" role="listitem">
               <div class="ip-service-media">
-                <img alt="Parent and child at home"
-                  src="https://images.pexels.com/photos/7491178/pexels-photo-7491178.jpeg" />
+                <img alt="Parent and child at home" loading="lazy"
+                  src="https://images.pexels.com/photos/7491178/pexels-photo-7491178.jpeg?auto=compress&cs=tinysrgb&w=800" />
               </div>
               <div class="ip-service-body">
-                <h3>Insurance &amp; Protection</h3>
-                <p>Help protect your family, income, business, and financial progress when life takes an unexpected
-                  turn.</p>
+                <h3>Insurance</h3>
+                <p>Help protect your family, income, and progress when life takes an unexpected turn.</p>
               </div>
             </a>
-            <a class="ip-service-card" href="/services.html" role="listitem">
+            <a class="ip-service-card" href="/corporate-benefits.html" role="listitem">
               <div class="ip-service-media">
-                <img alt="Reviewing financial documents together at home"
-                  src="https://images.pexels.com/photos/8439679/pexels-photo-8439679.jpeg" />
+                <img alt="Colleagues smiling during a meeting" loading="lazy"
+                  src="https://images.pexels.com/photos/3184338/pexels-photo-3184338.jpeg?auto=compress&cs=tinysrgb&w=800" />
               </div>
               <div class="ip-service-body">
-                <h3>Tax-Aware Strategies</h3>
-                <p>Make more informed decisions with tax considerations built into the broader financial picture.</p>
+                <h3>Group Benefits</h3>
+                <p>Offer your team health, dental, and other benefits that suit your business and budget.</p>
+              </div>
+            </a>
+            <a class="ip-service-card" href="/contact.html" role="listitem">
+              <div class="ip-service-media">
+                <img alt="Older couple looking at a laptop together at home" loading="lazy"
+                  src="https://images.pexels.com/photos/39191596/pexels-photo-39191596.jpeg?auto=compress&cs=tinysrgb&w=800" />
+              </div>
+              <div class="ip-service-body">
+                <h3>Pension Support</h3>
+                <p>Understand your pension choices and how they fit with the rest of your retirement income.</p>
               </div>
             </a>
             <a class="ip-service-card" href="/mortgage-freedom-plan.html" role="listitem">
               <div class="ip-service-media">
-                <img alt="Family home representing mortgage freedom"
-                  src="https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg" />
+                <img alt="Family home" loading="lazy"
+                  src="https://images.pexels.com/photos/1396122/pexels-photo-1396122.jpeg?auto=compress&cs=tinysrgb&w=800" />
               </div>
               <div class="ip-service-body">
-                <h3>Mortgage &amp; Debt Considerations</h3>
-                <p>Understand how borrowing, repayment, cash flow, and home ownership fit into your larger goals.</p>
-              </div>
-            </a>
-            <a class="ip-service-card" href="/business-owners.html" role="listitem">
-              <div class="ip-service-media">
-                <img alt="Business owner collaborating with an advisor"
-                  src="https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg" />
-              </div>
-              <div class="ip-service-body">
-                <h3>Business-Owner Planning</h3>
-                <p>Coordinate financial priorities for business growth, protection, benefits, succession, and life
-                  beyond the business.</p>
+                <h3>Debt Guidance</h3>
+                <p>See how borrowing, repayment, and cash flow fit into your larger goals.</p>
               </div>
             </a>
             <a class="ip-service-card" href="/estate-planning.html" role="listitem">
               <div class="ip-service-media">
-                <img alt="Multigenerational family walking together outdoors"
-                  src="https://images.pexels.com/photos/4173081/pexels-photo-4173081.jpeg" />
+                <img alt="Multigenerational family walking together outdoors" loading="lazy"
+                  src="https://images.pexels.com/photos/4173081/pexels-photo-4173081.jpeg?auto=compress&cs=tinysrgb&w=800" />
               </div>
               <div class="ip-service-body">
                 <h3>Estate &amp; Legacy Planning</h3>
-                <p>Help organize the decisions that support the people, causes, and legacy that matter most to you.</p>
+                <p>Organize the decisions that support the people and causes that matter most to you.</p>
+              </div>
+            </a>
+            <a class="ip-service-card" href="/business-owners.html" role="listitem">
+              <div class="ip-service-media">
+                <img alt="Business owner collaborating with an advisor" loading="lazy"
+                  src="https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=800" />
+              </div>
+              <div class="ip-service-body">
+                <h3>Business Owner Planning</h3>
+                <p>Coordinate growth, protection, succession, and life beyond the business.</p>
               </div>
             </a>
           </div>
@@ -323,196 +331,113 @@
   </section>
 
 
-  <!-- 5. HOW WE WORK (ported verbatim from Our Story) -->
+  <!-- 5. HOW WE WORK -->
   <section>
     <div class="w-embed">
-      <section aria-label="How we work" class="about-process circleflow-original">
-
+      <section aria-labelledby="process-title" class="home-process">
         <div class="wrap">
-          <div class="grid">
-            <!-- Left: kicker + header + short intro + standards chips -->
-            <div>
-              <div class="kicker">How We Work</div>
-              <h2>From first consultation to continuous review</h2>
-              <p class="intro">A clear, repeatable process with education at every step—so decisions are confident
-                and aligned with what matters most.</p>
-              <div class="standards">
-                <span class="chip">No quotas</span>
-                <span class="chip">No product push</span>
-                <span class="chip">No jargon</span>
-              </div>
-            </div>
-            <!-- Right: circular flow (desktop / tablet) -->
-            <div>
-              <div class="stage">
-                <div aria-hidden="true" class="ring"></div>
-                <!-- center label -->
-                <div class="center">
-                  <div>
-                    <h3>Education-first, always</h3>
-                    <p>No quotas. No product push. No jargon — just clear choices and steady follow-through.</p>
-                  </div>
-                </div>
-                <!-- nodes -->
-                <ol class="nodes">
-                  <li class="node" style="--i:1">
-                    <article class="card">
-                      <div class="thumb"><img alt="Intro consultation"
-                          src="https://images.pexels.com/photos/955395/pexels-photo-955395.jpeg" /></div>
-                      <div class="pad">
-                        <div class="title"><span class="num">1</span>First consultation</div>
-                        <p class="desc">20–30 min relaxed chat to understand your picture and goals.</p>
-                      </div>
-                    </article>
-                  </li>
-                  <li class="node" style="--i:2">
-                    <article class="card">
-                      <div class="thumb"><img alt="Discovery meeting"
-                          src="https://images.pexels.com/photos/7792821/pexels-photo-7792821.jpeg" /></div>
-                      <div class="pad">
-                        <div class="title"><span class="num">2</span>Discovery</div>
-                        <p class="desc">Gather context &amp; documents; confirm timelines, constraints, priorities.
-                        </p>
-                      </div>
-                    </article>
-                  </li>
-                  <li class="node" style="--i:3">
-                    <article class="card">
-                      <div class="thumb"><img alt="Options comparison"
-                          src="https://images.pexels.com/photos/2977547/pexels-photo-2977547.jpeg" /></div>
-                      <div class="pad">
-                        <div class="title"><span class="num">3</span>Education &amp; options</div>
-                        <p class="desc">Side-by-side comparisons, trade-offs, and costs — plain language.</p>
-                      </div>
-                    </article>
-                  </li>
-                  <li class="node" style="--i:4">
-                    <article class="card">
-                      <div class="thumb"><img alt="Decision and next steps"
-                          src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg" /></div>
-                      <div class="pad">
-                        <div class="title"><span class="num">4</span>Decide together</div>
-                        <p class="desc">Align on the best-fit course of action and document next steps.</p>
-                      </div>
-                    </article>
-                  </li>
-                  <li class="node" style="--i:5">
-                    <article class="card">
-                      <div class="thumb"><img alt="Implementation"
-                          src="https://images.pexels.com/photos/1181533/pexels-photo-1181533.jpeg" /></div>
-                      <div class="pad">
-                        <div class="title"><span class="num">5</span>Implementation</div>
-                        <p class="desc">Coordinated execution with transparent timelines and updates.</p>
-                      </div>
-                    </article>
-                  </li>
-                  <li class="node" style="--i:6">
-                    <article class="card">
-                      <div class="thumb"><img alt="Ongoing review"
-                          src="https://images.pexels.com/photos/3184613/pexels-photo-3184613.jpeg" /></div>
-                      <div class="pad">
-                        <div class="title"><span class="num">6</span>Continuous review</div>
-                        <p class="desc">Regular check-ins, reporting, and adjustments as life evolves.</p>
-                      </div>
-                    </article>
-                  </li>
-                </ol>
-              </div>
-              <!-- Mobile / small screens: card-by-card list -->
-              <div aria-hidden="false" class="mobile-list">
-                <article class="mcard">
-                  <div class="row">
-                    <div class="thumb"><img alt="Intro consultation"
-                        src="https://images.pexels.com/photos/955395/pexels-photo-955395.jpeg" /></div>
-                    <div class="pad">
-                      <div class="title"><span class="num">1</span>First consultation</div>
-                      <p class="desc">20–30 min relaxed chat to understand your picture and goals.</p>
-                    </div>
-                  </div>
-                </article>
-                <article class="mcard">
-                  <div class="row">
-                    <div class="thumb"><img alt="Discovery"
-                        src="https://images.pexels.com/photos/7792821/pexels-photo-7792821.jpeg" /></div>
-                    <div class="pad">
-                      <div class="title"><span class="num">2</span>Discovery</div>
-                      <p class="desc">Context, documents, timelines, and priorities.</p>
-                    </div>
-                  </div>
-                </article>
-                <article class="mcard">
-                  <div class="row">
-                    <div class="thumb"><img alt="Education &amp; options"
-                        src="https://images.pexels.com/photos/2977547/pexels-photo-2977547.jpeg" /></div>
-                    <div class="pad">
-                      <div class="title"><span class="num">3</span>Education &amp; options</div>
-                      <p class="desc">Side-by-side comparisons, trade-offs, and costs.</p>
-                    </div>
-                  </div>
-                </article>
-                <article class="mcard">
-                  <div class="row">
-                    <div class="thumb"><img alt="Decide together"
-                        src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg" /></div>
-                    <div class="pad">
-                      <div class="title"><span class="num">4</span>Decide together</div>
-                      <p class="desc">Agree on the best-fit plan; document next steps.</p>
-                    </div>
-                  </div>
-                </article>
-                <article class="mcard">
-                  <div class="row">
-                    <div class="thumb"><img alt="Implementation"
-                        src="https://images.pexels.com/photos/1181533/pexels-photo-1181533.jpeg" /></div>
-                    <div class="pad">
-                      <div class="title"><span class="num">5</span>Implementation</div>
-                      <p class="desc">Execute with clear timelines and status updates.</p>
-                    </div>
-                  </div>
-                </article>
-                <article class="mcard">
-                  <div class="row">
-                    <div class="thumb"><img alt="Continuous review"
-                        src="https://images.pexels.com/photos/3184613/pexels-photo-3184613.jpeg" /></div>
-                    <div class="pad">
-                      <div class="title"><span class="num">6</span>Continuous review</div>
-                      <p class="desc">Regular check-ins, reporting, and adjustments.</p>
-                    </div>
-                  </div>
-                </article>
-              </div>
-            </div> <!-- /right -->
-          </div> <!-- /grid -->
-        </div> <!-- /wrap -->
-      </section>
-    </div>
-  </section>
+          <div class="home-process-intro">
+            <div class="kicker">How We Work</div>
+            <h2 id="process-title">From first consultation to continuous review</h2>
+            <p class="ip-lead">A clear, repeatable process with education at every step, so your decisions are
+              confident and aligned with what matters most.</p>
+          </div>
 
+          <div class="home-process-layout">
+            <!-- Decorative: the steps are listed as text beside the wheel -->
+            <svg class="home-process-wheel" viewBox="0 0 600 600" aria-hidden="true" focusable="false">
+                <path class="tint-1" d="M300.0 10.0 A290 290 0 0 1 551.1 155.0 L402.2 241.0 A118 118 0 0 0 300.0 182.0 Z" />
+                <text class="num" x="404" y="118">1</text>
+                <text class="name" x="404" y="142">First</text>
+                <text class="name" x="404" y="162">consultation</text>
+                <path class="tint-2" d="M551.1 155.0 A290 290 0 0 1 551.1 445.0 L402.2 359.0 A118 118 0 0 0 402.2 241.0 Z" />
+                <text class="num" x="508" y="298">2</text>
+                <text class="name" x="508" y="322">Discovery</text>
+                <path class="tint-3" d="M551.1 445.0 A290 290 0 0 1 300.0 590.0 L300.0 418.0 A118 118 0 0 0 402.2 359.0 Z" />
+                <text class="num" x="404" y="478">3</text>
+                <text class="name" x="404" y="502">Education</text>
+                <text class="name" x="404" y="522">&amp; options</text>
+                <path class="tint-1" d="M300.0 590.0 A290 290 0 0 1 48.9 445.0 L197.8 359.0 A118 118 0 0 0 300.0 418.0 Z" />
+                <text class="num" x="196" y="478">4</text>
+                <text class="name" x="196" y="502">Decide</text>
+                <text class="name" x="196" y="522">together</text>
+                <path class="tint-2" d="M48.9 445.0 A290 290 0 0 1 48.9 155.0 L197.8 241.0 A118 118 0 0 0 197.8 359.0 Z" />
+                <text class="num" x="92" y="298">5</text>
+                <text class="name" x="92" y="322">Implementation</text>
+                <path class="tint-3" d="M48.9 155.0 A290 290 0 0 1 300.0 10.0 L300.0 182.0 A118 118 0 0 0 197.8 241.0 Z" />
+                <text class="num" x="196" y="118">6</text>
+                <text class="name" x="196" y="142">Continuous</text>
+                <text class="name" x="196" y="162">review</text>
+                <text class="hub" x="300" y="282">The Iberian</text>
+                <text class="hub" x="300" y="308">Pacific</text>
+                <text class="hub" x="300" y="334">Process</text>
+            </svg>
+            <ol class="home-process-col right">
+                <li>
+                  <h3>1. First consultation</h3>
+                  <p>We start with a relaxed 20 to 30 minute chat about your picture and goals.</p>
+                </li>
+                <li>
+                  <h3>2. Discovery</h3>
+                  <p>We gather documents and confirm your timelines, constraints, and priorities.</p>
+                </li>
+                <li>
+                  <h3>3. Education &amp; options</h3>
+                  <p>We compare your choices side by side, with trade-offs and costs in plain language.</p>
+                </li>
+            </ol>
+            <ol class="home-process-col left" start="4">
+                <li>
+                  <h3>4. Decide together</h3>
+                  <p>We agree on the course of action that fits you and write down the next steps.</p>
+                </li>
+                <li>
+                  <h3>5. Implementation</h3>
+                  <p>We carry out the plan with clear timelines and regular updates.</p>
+                </li>
+                <li>
+                  <h3>6. Continuous review</h3>
+                  <p>We check in regularly and adjust the plan as your life changes.</p>
+                </li>
+            </ol>
+          </div>
 
-  <!-- 6. CLOSING CTA -->
-  <section>
-    <div class="w-embed w-script">
-      <section aria-labelledby="cta-title" class="ip-cta v4">
-        <div class="wrap">
-          <span class="kicker">Your Next Step</span>
-          <h2 id="cta-title">You focus on life. We help coordinate the financial details.</h2>
-          <div class="card">
-            <h3>Ready when you are.</h3>
-            <p>Book a complimentary 20-minute consultation. We'll map immediate priorities and outline a strategic plan
-              tailored to you.</p>
-            <div class="actions">
-              <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-                rel="noopener noreferrer">Book a Conversation</a>
-              <a class="btn btn-secondary" href="financial-wellness-assessment.html">Take the Assessment</a>
-            </div>
-            <button type="button" class="cta-secondary-link js-newsletter-trigger" data-source-context="footer">Get
-              financial insights &rarr;</button>
+          <div class="home-process-cta">
+            <h2>Ready to take the first step?</h2>
+            <a class="btn btn-primary" href="/contact.html">Work with our team</a>
           </div>
         </div>
       </section>
     </div>
   </section>
 
+
+  <!-- 6. CONTACT US -->
+  <section>
+    <div class="w-embed">
+      <section aria-labelledby="contact-title" class="home-contact">
+        <div class="ip-container">
+          <div class="ip-grid">
+            <div>
+              <h2 id="contact-title">Contact Us</h2>
+              <p class="ip-lead">Have a question, or not sure where to begin? <a
+                  href="https://cal.com/iberian-pacific" target="_blank" rel="noopener noreferrer">Book a
+                  complimentary consultation</a> and we'll talk through what matters to you.</p>
+              <p class="home-contact-line">Call <a href="tel:+16049168819">604-916-8819</a></p>
+              <p class="home-contact-line">Email <a href="mailto:info@iberianpacific.ca">info@iberianpacific.ca</a></p>
+              <a class="btn btn-primary" href="/contact.html">Contact Us Today</a>
+            </div>
+            <!-- Photo: kaboompics, Pexels (pexels.com/photo/5387295), Pexels License -->
+            <img class="home-contact-img" alt="Smiling woman on a phone call at her laptop in a bright office"
+              loading="lazy" src="/Assets/contact-phone-call.webp" width="1200" height="900" />
+          </div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+
+  </main>
 
   <!-- FOOTER -->
   <section>
