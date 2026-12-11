@@ -247,7 +247,7 @@
 }
 
 .ac-total span { font-weight: 800; color: var(--charcoal); }
-.ac-total strong { font-family: var(--font-display); font-size: 1.6rem; color: var(--maroon); }
+.ac-total strong { font-family: var(--font-body); font-size: 1.6rem; color: var(--maroon); }
 
 .ac-notes h3 { color: var(--maroon); margin: 0 0 12px; font-size: 1.25rem !important; }
 .ac-notes ul { margin: 0 0 16px; padding-left: 18px; display: grid; gap: 8px; color: #4A4A4A; line-height: 1.6; font-size: 14.5px; }

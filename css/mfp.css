@@ -183,7 +183,7 @@
     border: 1px solid #ddd;
     border-radius: 4px;
     font-size: 1rem;
-    font-family: var(--font-base);
+    font-family: var(--font-body);
     color: var(--charcoal);
     transition: border-color 0.2s;
 }
@@ -265,7 +265,7 @@
 }
 
 .kpi-value {
-    font-family: var(--font-display);
+    font-family: var(--font-body);
     font-size: 2.5rem;
     font-weight: 700;
     margin-bottom: 5px;
@@ -323,7 +323,7 @@
 #totalRefundLabel {
     text-align: center;
     font-weight: 700;
-    font-family: var(--font-display);
+    font-family: var(--font-body);
     font-size: 1.5rem;
     margin-top: 20px;
     color: var(--maroon);
@@ -377,7 +377,7 @@
     border-radius: 30px;
     cursor: pointer;
     font-weight: 600;
-    font-family: var(--font-base);
+    font-family: var(--font-body);
     color: #555;
     transition: all 0.2s;
 }
@@ -472,7 +472,7 @@
 }
 
 .flow-box-value {
-    font-family: var(--font-display);
+    font-family: var(--font-body);
     font-size: 1.35rem;
     font-weight: 700;
     color: var(--charcoal);
@@ -492,7 +492,7 @@
     max-width: 900px;
     margin: 0 auto;
     min-height: 600px;
-    font-family: var(--font-base);
+    font-family: var(--font-body);
     color: #555;
     background: transparent;
 }
@@ -797,7 +797,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    font-family: var(--font-base);
+    font-family: var(--font-body);
 }
 
 .mfp-faq-item summary:after {
@@ -866,7 +866,7 @@
     max-width: 900px;
     margin: 0 auto;
     min-height: 550px;
-    font-family: 'Nunito Sans', sans-serif;
+    font-family: var(--font-body);
     color: #444;
 }
 .slick-flow *, .slick-flow *::before, .slick-flow *::after {
@@ -1051,7 +1051,7 @@
     max-width: 900px;
     margin: 50px auto 0;
     min-height: 650px;
-    font-family: 'Nunito Sans', sans-serif;
+    font-family: var(--font-body);
     color: #444;
 }
 .slick-flow *, .slick-flow *::before, .slick-flow *::after {

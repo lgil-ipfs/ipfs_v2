@@ -17,8 +17,8 @@
   --cream-mid: #DFD9D9;
   --white: #F8F7F7;
   --grad-hero: linear-gradient(180deg, #6B0F11 0%, #130000 100%);
-  --font-display: "Crimson Pro", Georgia, serif;
-  --font-body: "Nunito Sans", system-ui, sans-serif;
+  --font-display: "Libre Baskerville", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
   --wrap: 1200px;
   --nav-h: 92px;
   --nav-top-h: 40px;
@@ -53,6 +53,13 @@ body {
   color: var(--charcoal);
   line-height: 1.7;
   overflow-x: hidden;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-body);
 }
 
 img {
@@ -2646,7 +2653,7 @@ li {
 }
 
 .fwa-teaser-score-num {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-size: 1.5rem;
   font-weight: 600;
   line-height: 1;
@@ -2960,7 +2967,7 @@ summary:focus-visible,
 }
 
 .ip-who-closing {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-weight: 700;
   font-style: italic;
   font-size: 18px;
@@ -3118,7 +3125,7 @@ summary:focus-visible,
 
 /* Left column */
 .circleflow-original .kicker {
-  font: 300 14px/1.2 "Nunito Sans";
+  font: 300 14px/1.2 var(--font-body);
   letter-spacing: .22em;
   text-transform: uppercase;
   color: #DEAA31;
@@ -3144,7 +3151,7 @@ summary:focus-visible,
 
 .circleflow-original .intro {
   color: #F8F7F7;
-  font: 400 16px/1.75 "Nunito Sans";
+  font: 400 16px/1.75 var(--font-body);
   max-width: 40ch;
 }
 
@@ -3160,7 +3167,7 @@ summary:focus-visible,
   border-radius: 10px;
   border: 1px solid var(--hair);
   background: rgba(255, 255, 255, .06);
-  font: 800 11px/1 "Nunito Sans";
+  font: 800 11px/1 var(--font-body);
   letter-spacing: .08em;
   text-transform: uppercase;
   color: #f3f0ea;
@@ -3203,7 +3210,7 @@ summary:focus-visible,
 
 .circleflow-original .center p {
   color: #F8F7F7;
-  font: 400 14px/1.65 "Nunito Sans";
+  font: 400 14px/1.65 var(--font-body);
   margin: 0;
   max-width: 34ch
 }
@@ -3290,13 +3297,13 @@ summary:focus-visible,
   place-items: center;
   background: var(--gold);
   color: #130000;
-  font: 800 12px/1 "Nunito Sans";
+  font: 800 12px/1 var(--font-body);
   box-shadow: 0 4px 10px rgba(222, 170, 49, .35)
 }
 
 .circleflow-original .desc {
   color: #F8F7F7;
-  font: 400 13px/1.6 "Nunito Sans";
+  font: 400 13px/1.6 var(--font-body);
   margin: 0
 }
 
@@ -3372,7 +3379,7 @@ summary:focus-visible,
     place-items: center;
     background: var(--gold);
     color: #130000;
-    font: 800 11px/1 "Nunito Sans";
+    font: 800 11px/1 var(--font-body);
   }
 }
 
@@ -3429,16 +3436,27 @@ summary:focus-visible,
   max-width: 780px;
 }
 
-/* Main navigation and dropdowns in the brand serif, matching the wordmark */
+/* Main navigation and dropdowns in the body sans-serif */
 .ip-header .nav > li > a {
-  font-family: var(--font-display) !important;
+  font-family: var(--font-body) !important;
   font-size: 17.5px !important;
   font-weight: 600 !important;
   letter-spacing: .01em;
 }
 
+/* Keep nav labels on one line where they fit */
+@media (min-width: 1270px) {
+  .ip-header .nav > li > a { white-space: nowrap; }
+}
+
+.ip-header .nav { gap: 18px; }
+
+@media (min-width: 1400px) {
+  .ip-header .nav { gap: 30px; }
+}
+
 .ip-header .dropdown a {
-  font-family: var(--font-display) !important;
+  font-family: var(--font-body) !important;
   font-size: 16.5px !important;
   font-weight: 600 !important;
   color: #000000 !important;
@@ -3452,7 +3470,7 @@ summary:focus-visible,
 }
 
 .ip-drawer a.nav-link {
-  font-family: var(--font-display);
+  font-family: var(--font-body);
   font-weight: 600;
   font-size: 18px;
 }
@@ -3530,7 +3548,7 @@ section.ip-cta.v4 .card {
 }
 
 section.ip-cta.v4 .card h3 {
-  font-family: var(--font-body) !important;
+  font-family: var(--font-display) !important;
   font-weight: 700 !important;
   font-size: 1.12rem !important;
   color: var(--charcoal) !important;
@@ -3625,3 +3643,10 @@ section.ip-cta.v4 h3 { text-shadow: none !important; }
 .ip-values.pro .kicker { color: var(--maroon) !important; }
 .about-links .kicker::before,
 .ip-values.pro .kicker::before { background: linear-gradient(90deg, var(--maroon), transparent) !important; }
+
+/* Long button labels wrap instead of running off small screens */
+@media (max-width: 480px) {
+  .btn,
+  .ip-hero .btn,
+  .ip-cta .btn { white-space: normal; text-align: center; }
+}

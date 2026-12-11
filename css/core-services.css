@@ -15,7 +15,7 @@
 }
 
 .tension-band p {
-    font-family: var(--font-display);
+    font-family: var(--font-body);
     font-size: clamp(1.35rem, 2.8vw, 1.85rem);
     color: rgba(255, 255, 255, 0.88);
     line-height: 1.55;
@@ -313,7 +313,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: var(--font-display);
+    font-family: var(--font-body);
     font-size: 1.3rem;
     font-weight: 600;
     margin: 0 auto 28px;
@@ -506,7 +506,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    font-family: var(--font-display);
+    font-family: var(--font-body);
     font-weight: 600;
     font-size: 1rem;
     flex-shrink: 0;

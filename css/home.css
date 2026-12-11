@@ -3,40 +3,15 @@
    Colours come from the tokens in style.css.
    ============================================================ */
 
-/* ── Fonts: family only ─────────────────────────────────── */
-.home {
-  --font-display: "Roboto", Arial, sans-serif;
-  --font-body: "Roboto", Arial, sans-serif;
-  font-family: var(--font-body);
-}
-
-.home button,
-.home input,
-.home select,
-.home textarea { font-family: var(--font-body); }
-
 /* ── Header: white links on the dark bar. The scrolled (white)
    bar keeps its dark links, where white would be unreadable. */
 .home .ip-header .mainbar:not(.scrolled) .nav > li > a { color: #FFFFFF; }
-
-/* Roboto runs wider than the old serif: keep nav labels on one line */
-@media (min-width: 1150px) {
-  .home .ip-header .nav > li > a { white-space: nowrap; }
-}
-
-@media (max-width: 1340px) {
-  .home .ip-header .nav { gap: 18px; }
-}
 
 /* ── Hero ───────────────────────────────────────────────── */
 .hero-learn-more {
   text-decoration: underline;
   text-underline-offset: 4px;
   font-weight: 700;
-}
-
-@media (max-width: 480px) {
-  .home .ip-hero .cta-row .btn { white-space: normal; }
 }
 
 /* ── Who we are ─────────────────────────────────────────── */

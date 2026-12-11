@@ -16,7 +16,7 @@
     line-height: 1.6;
     max-width: 900px;
     margin: 0 auto;
-    font-family: var(--font-display);
+    font-family: var(--font-body);
     font-style: italic;
     color: #EAEAEA;
 }
@@ -315,7 +315,7 @@
 }
 
 .step-num {
-    font-family: var(--font-display);
+    font-family: var(--font-body);
     font-size: 14px;
     font-weight: 800;
     color: var(--gold);
