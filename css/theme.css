@@ -74,11 +74,16 @@
   color: var(--white) !important;
 }
 
-/* ── Gold buttons: black on gold, the only gold pair that passes AA */
-:is(.on-light, .on-dark, #x#x#x) :is(.btn:not(.btn-secondary, .secondary, .btn-ghost, .btn-outline), .btn-primary, .ip-btn-white, .card-link, .cta-mobile, .header-actions .cta:first-child, .article-tool a, .p-step-dot, .mfp-limit-number):not(section.ip-cta.v4 *, .home-contact *) {
+/* ── Gold buttons: white text, by request (below AA contrast) */
+:is(.on-light, .on-dark, #x#x#x) :is(.btn:not(.btn-secondary, .secondary, .btn-ghost, .btn-outline), .btn-primary, .ip-btn-white, .card-link, .cta-mobile, .header-actions .cta:first-child, .article-tool a):not(section.ip-cta.v4 *, .home-contact *) {
+  background: var(--gold) !important;
+  color: var(--white) !important;
+  text-shadow: none !important;
+}
+
+:is(.on-light, .on-dark, #x#x#x) :is(.p-step-dot, .mfp-limit-number) {
   background: var(--gold) !important;
   color: var(--black) !important;
-  text-shadow: none !important;
 }
 
 :is(.on-light, .on-dark, #x#x#x) :is(.btn, .btn-primary, .ip-btn-white, .article-tool a) :is(span, i) {
@@ -86,7 +91,7 @@
 }
 
 :is(.on-light, .on-dark, #x#x#x) :is(.btn:not(.btn-secondary, .secondary, .btn-ghost, .btn-outline), .ip-btn-white, .header-actions .cta:first-child, .article-tool a):not(section.ip-cta.v4 *, .home-contact *):hover {
-  background: var(--gold-light) !important;
+  background: var(--gold) !important;
 }
 
 /* Was white text on a white card in the assessment results */
@@ -105,7 +110,7 @@
 }
 
 /* ── Small text with no size rule of its own elsewhere ──── */
-:is(.on-light, #x#x#x) :is(.team-card .licensed, .network-list li, .tf-header p, .score-ring-container p, .hero-learn-more, .form-error, .form-success, .form-error a, .form-success strong, .newsletter-success-state p) {
+:is(.on-light, #x#x#x) :is(.team-card .licensed, .network-list li, .tf-header p, .score-ring-container p, .form-error, .form-success, .form-error a, .form-success strong, .newsletter-success-state p) {
   font-size: 16px !important;
 }
 

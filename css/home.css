@@ -8,11 +8,9 @@
 .home .ip-header .mainbar:not(.scrolled) .nav > li > a { color: #FFFFFF; }
 
 /* ── Hero ───────────────────────────────────────────────── */
-.hero-learn-more {
-  text-decoration: underline;
-  text-underline-offset: 4px;
-  font-weight: 700;
-}
+.home .ip-hero.cinematic h1 { font-size: clamp(1.75rem, 3.6vw, 2.75rem) !important; }
+
+.home .ip-header .topbar .util-brand-link { font-weight: 700 !important; }
 
 /* ── Who we are ─────────────────────────────────────────── */
 .who-small-print {
