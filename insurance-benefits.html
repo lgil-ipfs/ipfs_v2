@@ -197,25 +197,13 @@
     </section>
 
     <!-- CTA -->
-    <section class="ip-cta v4" aria-labelledby="cta-ins-title">
-        <div class="wrap">
-            <span class="kicker">Next Step</span>
-            <h2 id="cta-ins-title">Find out exactly what you need — and what you don't.</h2>
-            <div class="card" data-ip-animate="">
-                <h3>A needs analysis costs nothing.</h3>
-                <p>It tells you precisely where your gaps are and what it would take to close them — with no obligation
-                    to proceed.</p>
-                <div class="actions">
-                    <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-                        rel="noopener noreferrer">Book a
-                        Conversation</a>
-                    <a class="btn btn-secondary"
-                        href="https://amore.riskdx.ca/sales/quote/personal?agent=Lucas%20RodriguesoOjo&ln=en"
-                        target="_blank" rel="noopener noreferrer">Get an Instant Quote</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
     <div id="footer-mount"></div>
     <script>fetch('components/footer.html').then(r => r.text()).then(h => document.getElementById('footer-mount').innerHTML = h);</script>

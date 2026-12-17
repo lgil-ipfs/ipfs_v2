@@ -230,20 +230,13 @@
     </section>
 
     <!-- CTA -->
-    <section aria-labelledby="cta-title" class="ip-cta v4">
-        <div class="wrap">
-            <span class="kicker">Next Step</span>
-            <h2 id="cta-title">Ready to lock in these rates?</h2>
-            <div class="card" data-ip-animate="">
-                <h3>Secure your guaranteed return today.</h3>
-                <p>Our process is simple: we handle the paperwork and coordinate with the financial institutions to ensure your investment is placed correctly and tax-efficiently.</p>
-                <div class="actions">
-                    <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank">Book a Call</a>
-                    <a class="btn btn-secondary" href="contact.html">Request a Quote</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
     <!-- Footer -->
     <div id="footer-mount"></div>

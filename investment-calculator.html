@@ -163,21 +163,13 @@
     </section>
 
     <!-- 3. CTA -->
-    <section aria-labelledby="cta-title" class="ip-cta v4">
-        <div class="wrap">
-            <span class="kicker">Next Step</span>
-            <h2 id="cta-title">Choose the right account for every dollar.</h2>
-            <div class="card" data-ip-animate="">
-                <h3>Talk it through with an advisor.</h3>
-                <p>We'll look at your income, goals, and timeline and help you decide where each dollar works hardest.</p>
-                <div class="actions">
-                    <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-                        rel="noopener noreferrer">Book a Conversation</a>
-                    <a class="btn btn-secondary" href="/resources.html">More Tools</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
     <!-- Footer -->
     <div id="footer-mount"></div>

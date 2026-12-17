@@ -146,20 +146,13 @@
             </div>
         </section>
 
-        <section aria-labelledby="cta-title" class="ip-cta v4">
-            <div class="wrap">
-                <span class="kicker">Next Step</span>
-                <h2 id="cta-title">Have a question about your own situation?</h2>
-                <div class="card">
-                    <h3>Book a complimentary conversation.</h3>
-                    <p>We'll talk through your goals and show you what a coordinated plan could look like for you.</p>
-                    <div class="actions">
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank" rel="noopener noreferrer">Book a Conversation</a>
-                        <a class="btn btn-secondary" href="/financial-wellness-assessment.html">Take the Assessment</a>
-                    </div>
-                </div>
-            </div>
-        </section>
+        <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
     </main>
 
     <div id="footer-mount"></div>

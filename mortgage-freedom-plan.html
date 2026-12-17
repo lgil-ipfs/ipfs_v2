@@ -405,6 +405,15 @@
         </div>
     </div>
 
+    <!-- Shared bottom call to action -->
+    <div id="cta-mount"></div>
+    <script>
+        fetch('/components/cta.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('cta-mount').innerHTML = html)
+            .catch(err => console.error('Failed to load call to action:', err));
+    </script>
+
     <!-- STANDARD MOUNT FOOTER -->
     <div id="footer-mount"></div>
     <script>

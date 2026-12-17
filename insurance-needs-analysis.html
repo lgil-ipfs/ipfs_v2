@@ -244,22 +244,13 @@
     </section>
 
     <!-- 3. CTA -->
-    <section aria-labelledby="cta-title" class="ip-cta v4">
-        <div class="wrap">
-            <span class="kicker">Next Step</span>
-            <h2 id="cta-title">Turn your numbers into a protection plan.</h2>
-            <div class="card" data-ip-animate="">
-                <h3>Bring your results to a complimentary review.</h3>
-                <p>We'll compare options across insurers, including for people with health histories, and design
-                    coverage that fits your family and budget.</p>
-                <div class="actions">
-                    <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-                        rel="noopener noreferrer">Book a Conversation</a>
-                    <a class="btn btn-secondary" href="/insurance-benefits.html">Insurance &amp; Benefits</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
     <!-- Footer -->
     <div id="footer-mount"></div>

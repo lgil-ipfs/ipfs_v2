@@ -227,23 +227,13 @@
     </section>
 
     <!-- CTA -->
-    <section class="ip-cta v4" aria-labelledby="cta-estate-title">
-        <div class="wrap">
-            <span class="kicker">Next Step</span>
-            <h2 id="cta-estate-title">The best time to plan your estate was ten years ago. The second best time is now.
-            </h2>
-            <div class="card" data-ip-animate="">
-                <h3>Start with a complimentary conversation.</h3>
-                <p>We'll map your current structure and show you exactly where the gaps are — without obligation.</p>
-                <div class="actions">
-                    <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-                        rel="noopener noreferrer">Book a
-                        Conversation</a>
-                    <a class="btn btn-secondary" href="contact.html">Send a Message</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
     <div id="footer-mount"></div>
     <script>fetch('components/footer.html').then(r => r.text()).then(h => document.getElementById('footer-mount').innerHTML = h);</script>

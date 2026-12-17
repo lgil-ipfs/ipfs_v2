@@ -3,14 +3,8 @@
    Colours come from the tokens in style.css.
    ============================================================ */
 
-/* ── Header: white links on the dark bar. The scrolled (white)
-   bar keeps its dark links, where white would be unreadable. */
-.home .ip-header .mainbar:not(.scrolled) .nav > li > a { color: #FFFFFF; }
-
 /* ── Hero ───────────────────────────────────────────────── */
 .home .ip-hero.cinematic h1 { font-size: clamp(1.75rem, 3.6vw, 2.75rem) !important; }
-
-.home .ip-header .topbar .util-brand-link { font-weight: 700 !important; }
 
 /* ── Who we are ─────────────────────────────────────────── */
 .who-small-print {
@@ -140,35 +134,4 @@
   .home-process-wheel .name { display: none; }
   .home-process-wheel .num { font-size: 52px; }
   .home-process-wheel .hub { font-size: 24px; }
-}
-
-/* ── Contact us ─────────────────────────────────────────── */
-.home-contact {
-  background: #FFFFFF;
-  padding: 80px 0;
-  border-top: 1px solid rgba(0, 0, 0, .05);
-}
-
-.home-contact h2 { color: var(--maroon); margin-bottom: 16px; }
-.home-contact .ip-lead { margin-bottom: 18px; }
-.home-contact .ip-lead a,
-.home-contact-line a { color: var(--maroon); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
-.home-contact-line { font-size: 17px; line-height: 1.75; color: #4A4A4A; }
-
-.home-contact .btn {
-  margin-top: 26px;
-  background: var(--maroon) !important;
-  border-color: var(--maroon) !important;
-  box-shadow: none !important;
-  text-shadow: none !important;
-}
-
-.home-contact .btn:hover { background: var(--maroon-deep) !important; box-shadow: none !important; }
-
-.home-contact-img {
-  width: 100%;
-  height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-  border-radius: var(--radius);
 }

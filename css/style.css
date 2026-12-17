@@ -481,18 +481,19 @@ section {
   margin-left: auto;
 }
 
-.util-brand-link {
+.ip-header .topbar a.util-brand-link {
   display: flex;
   align-items: baseline;
   gap: 6px;
-  font-weight: 700;
-  font-size: 13px;
+  font-weight: 800;
+  font-size: 14px;
+  letter-spacing: .02em;
   color: #FFFFFF;
   white-space: nowrap;
   transition: color var(--ease-fast);
 }
 
-.util-brand-link:hover {
+.ip-header .topbar a.util-brand-link:hover {
   color: var(--gold);
 }
 
@@ -3655,4 +3656,39 @@ section.ip-cta.v4 h3 { text-shadow: none !important; }
   .btn,
   .ip-hero .btn,
   .ip-cta .btn { white-space: normal; text-align: center; }
+}
+
+/* Header: white links on the dark bar on every page. The scrolled
+   (white) bar keeps its dark links, where white would be unreadable. */
+.ip-header .mainbar:not(.scrolled) .nav > li > a { color: #FFFFFF; }
+
+/* ── Shared bottom call to action (components/cta.html) ── */
+.home-contact {
+  background: #FFFFFF;
+  padding: 80px 0;
+  border-top: 1px solid rgba(0, 0, 0, .05);
+}
+
+.home-contact h2 { color: var(--maroon); margin-bottom: 16px; }
+.home-contact .ip-lead { margin-bottom: 18px; }
+.home-contact .ip-lead a,
+.home-contact-line a { color: var(--maroon); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+.home-contact-line { font-size: 17px; line-height: 1.75; color: #4A4A4A; }
+
+.home-contact .btn {
+  margin-top: 26px;
+  background: var(--maroon) !important;
+  border-color: var(--maroon) !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+.home-contact .btn:hover { background: var(--maroon-deep) !important; box-shadow: none !important; }
+
+.home-contact-img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--radius);
 }

@@ -477,15 +477,14 @@
         </div>
     </section>
 
-    <!-- 4. BOTTOM CTA -->
-    <section class="faq-bottom-cta" data-ip-animate="">
-        <div class="wrap">
-            <h2>Still have a question?</h2>
-            <p class="sub">If you didn't find what you were looking for, reach out directly. We respond to every inquiry
-                personally.</p>
-            <a href="contact.html" class="btn btn-primary">Get in Touch <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
-    </section>
+    <!-- Shared bottom call to action -->
+    <div id="cta-mount"></div>
+    <script>
+        fetch('/components/cta.html')
+            .then(res => res.text())
+            .then(html => document.getElementById('cta-mount').innerHTML = html)
+            .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
     <!-- Footer Mount -->
     <div id="footer-mount"></div>

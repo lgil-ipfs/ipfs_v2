@@ -36,15 +36,7 @@
   <script>
     fetch('/components/header.html')
       .then(res => res.text())
-      .then(html => {
-        const mount = document.getElementById('header-mount');
-        mount.innerHTML = html;
-
-        // Homepage only: the shared header component is left as is for other pages.
-        mount.querySelectorAll('.js-newsletter-trigger').forEach(btn => (btn.closest('li') || btn).remove());
-        mount.querySelector('.util-row').insertAdjacentHTML('afterbegin',
-          '<a class="util-brand-link" href="https://studentfinancial.ca" target="_blank" rel="noopener">Student Financial Program</a>');
-      })
+      .then(html => document.getElementById('header-mount').innerHTML = html)
       .catch(err => console.error('Failed to load header:', err));
   </script>
 
@@ -417,29 +409,14 @@
   </section>
 
 
-  <!-- 6. CONTACT US -->
-  <section>
-    <div class="w-embed">
-      <section aria-labelledby="contact-title" class="home-contact">
-        <div class="ip-container">
-          <div class="ip-grid">
-            <div>
-              <h2 id="contact-title">Contact Us</h2>
-              <p class="ip-lead">Have a question, or not sure where to begin? <a
-                  href="https://cal.com/iberian-pacific" target="_blank" rel="noopener noreferrer">Book a
-                  complimentary consultation</a> and we'll talk through what matters to you.</p>
-              <p class="home-contact-line">Call <a href="tel:+16049168819">604-916-8819</a></p>
-              <p class="home-contact-line">Email <a href="mailto:info@iberianpacific.ca">info@iberianpacific.ca</a></p>
-              <a class="btn btn-primary" href="/contact.html">Contact Us Today</a>
-            </div>
-            <!-- Photo: kaboompics, Pexels (pexels.com/photo/5387295), Pexels License -->
-            <img class="home-contact-img" alt="Smiling woman on a phone call at her laptop in a bright office"
-              loading="lazy" src="/Assets/contact-phone-call.webp" width="1200" height="900" />
-          </div>
-        </div>
-      </section>
-    </div>
-  </section>
+  <!-- 6. CONTACT US (shared component) -->
+  <div id="cta-mount"></div>
+  <script>
+    fetch('/components/cta.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('cta-mount').innerHTML = html)
+      .catch(err => console.error('Failed to load call to action:', err));
+  </script>
 
 
   </main>

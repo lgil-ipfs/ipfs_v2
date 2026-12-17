@@ -368,23 +368,13 @@
     </section>
 
     <!-- 6. CTA & FOOTER -->
-    <section aria-labelledby="cta-title" class="ip-cta v4">
-        <div class="wrap">
-            <span class="kicker">Your next step</span>
-            <h2 id="cta-title">Let's start with a conversation</h2>
-            <div class="card">
-                <h3>Let's talk about your business.</h3>
-                <p>Book a complimentary 20-minute Business Audit. We'll identify tax leaks and protection gaps in your
-                    current corporate structure.</p>
-                <div class="actions">
-                    <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-                        rel="noopener noreferrer">Book Your
-                        Audit</a>
-                    <a class="btn btn-secondary" href="/contact">Inquire for Group Benefits</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
     <!-- Footer Mount -->
     <div id="footer-mount"></div>

@@ -134,21 +134,13 @@
   </section>
 
   <!-- 6. Closing CTA -->
-    <section aria-labelledby="leigh-cta-title" class="ip-cta v4" style="border-radius: 20px;">
-      <div class="wrap" style="padding: 0;">
-        <span class="kicker">Your Next Step</span>
-        <h2 id="leigh-cta-title">Ready to start a conversation?</h2>
-        <div class="card">
-          <p>Whether you have a specific financial question or are simply looking for a clearer place to
-            begin, the Iberian Pacific team is here to help.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-              rel="noopener noreferrer">Book a conversation</a>
-            <a class="btn btn-secondary" href="/our-team.html">Meet the team</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
   <!-- Footer Mount -->
   <div id="footer-mount"></div>

@@ -363,23 +363,13 @@
     </section>
 
     <!-- 7. CTA & FOOTER -->
-    <section aria-labelledby="cta-title" class="ip-cta v4">
-        <div class="wrap">
-            <span class="kicker">Diagnostic Call</span>
-            <h2 id="cta-title">Is your practice architected for freedom?</h2>
-            <div class="card">
-                <h3>Let's audit your professional setup.</h3>
-                <p>Book a complimentary 20-minute Practice Diagnostic. We’ll identify the silent tax leaks and
-                    protection gaps in your current corporate structure. No sales pitch, just strategy.</p>
-                <div class="actions">
-                    <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-                        rel="noopener noreferrer">Book Your
-                        Diagnostic</a>
-                    <a class="btn btn-secondary" href="/contact">Inquire for Group Benefits</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
     <!-- Footer Mount -->
     <div id="footer-mount"></div>

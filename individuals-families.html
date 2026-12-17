@@ -307,24 +307,13 @@
   <!-- ═══════════════════════════════════════════════════════
      6. CTA & FOOTER
 ════════════════════════════════════════════════════════ -->
-  <section aria-labelledby="cta-title" class="ip-cta v4">
-    <div class="wrap">
-      <span class="kicker">Your Next Step</span>
-      <h2 id="cta-title">Your family deserves a complete picture.</h2>
-      <div class="card">
-        <h3>Let's start with a conversation.</h3>
-        <p>Book a complimentary 20-minute consultation. We'll identify the gaps and outline what a coordinated strategy
-          looks like for your family.</p>
-        <div class="actions">
-          <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-            rel="noopener noreferrer">Book Conversation</a>
-          <a class="btn btn-secondary"
-            href="https://amore.riskdx.ca/sales/quote/personal?agent=Lucas%20RodriguesoOjo&ln=en">Get an Instant
-            Quote</a>
-        </div>
-      </div>
-    </div>
-  </section>
+  <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
   <!-- Footer Mount -->
   <div id="footer-mount"></div>
   <script>

@@ -238,22 +238,13 @@
     </section>
 
     <!-- 3. CTA -->
-    <section aria-labelledby="cta-title" class="ip-cta v4">
-        <div class="wrap">
-            <span class="kicker">Next Step</span>
-            <h2 id="cta-title">Turn your budget into a plan.</h2>
-            <div class="card" data-ip-animate="">
-                <h3>Bring your numbers to a complimentary conversation.</h3>
-                <p>We'll help you make sense of what your budget shows and build a plan around what matters most to
-                    you.</p>
-                <div class="actions">
-                    <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-                        rel="noopener noreferrer">Book a Conversation</a>
-                    <a class="btn btn-secondary" href="/financial-wellness-assessment.html">Take the Assessment</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
     <!-- Footer -->
     <div id="footer-mount"></div>

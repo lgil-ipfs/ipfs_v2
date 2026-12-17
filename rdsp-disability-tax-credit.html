@@ -380,23 +380,13 @@
     </section>
 
     <!-- SECTION 13 - CTA -->
-    <section class="ip-cta v4" aria-labelledby="cta-rdsp-title">
-        <div class="wrap">
-            <span class="kicker">Next Step</span>
-            <h2 id="cta-rdsp-title">Start with a conversation. We'll tell you exactly where you stand.</h2>
-            <div class="card" data-ip-animate="">
-                <h3>Whether you're exploring the DTC for the first time or ready to open an RDSP, we'll walk you through
-                    every step — and connect you with the right specialists to make it happen.</h3>
-                <p></p>
-                <div class="actions">
-                    <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-                        rel="noopener noreferrer">Book a
-                        Conversation</a>
-                    <a class="btn btn-secondary" href="contact.html">Start Your DTC Assessment</a>
-                </div>
-            </div>
-        </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
 
     <div id="footer-mount"></div>
     <script>fetch('components/footer.html').then(r => r.text()).then(h => document.getElementById('footer-mount').innerHTML = h);</script>

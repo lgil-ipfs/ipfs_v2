@@ -131,22 +131,13 @@
   </section>
   <!-- DYNAMIC CTA -->
   <div class="w-embed w-script">
-    <section aria-labelledby="cta-title" class="ip-cta v4">
-      <div class="wrap">
-        <span class="kicker">Your Next Step</span>
-        <h2 id="cta-title">Financial freedom starts here.</h2>
-        <div class="card">
-          <h3>Ready when you are.</h3>
-          <p>Book a complimentary 20-minute consultation. We'll map immediate priorities and outline a strategic plan
-            tailored to you.</p>
-          <div class="actions">
-            <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank"
-              rel="noopener noreferrer">Book Consultation</a>
-            <a class="btn btn-secondary" href="financial-wellness-assessment.html">Take Financial Wellness Assessment</a>
-          </div>
-        </div>
-      </div>
-    </section>
+    <div id="cta-mount"></div>
+    <script>
+      fetch('/components/cta.html')
+        .then(res => res.text())
+        .then(html => document.getElementById('cta-mount').innerHTML = html)
+        .catch(err => console.error('Failed to load call to action:', err));
+    </script>
   </div>
   <!-- DYNAMIC FOOTER -->
   <div class="w-embed w-script">
