@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8" />
   <title>Individuals &amp; Families | Iberian Pacific Financial Services</title>
-  <meta content="Personalized financial planning for individuals and families — protection, retirement, and estate strategies tailored to your life." name="description" />
+  <meta content="Financial advice for individuals and families in Vancouver: insurance, investments, retirement income, education savings and estate planning, explained in plain language." name="description" />
   <meta content="width=device-width, initial-scale=1" name="viewport" />
-  <link href="https://iberianpacific.ca" rel="canonical" />
+  <link href="https://iberianpacific.ca/individuals-families" rel="canonical" />
   <link
     href="/Assets/Logo-IPFS-colour.png"
     rel="shortcut icon" type="image/x-icon" />
@@ -38,272 +38,222 @@
       })
       .catch(err => console.error('Failed to load header:', err));
   </script>
-  <!-- ═══════════════════════════════════════════════════════
-     1. HERO
-════════════════════════════════════════════════════════ -->
-  <section aria-label="Individuals and Families hero" class="ip-hero cinematic on-dark" data-ip-animate="">
-    <div aria-hidden="true" class="bg-video">
-      <video autoplay loop muted playsinline preload="auto">
-        <source src="https://www.pexels.com/download/video/8480199/" type="video/mp4" />
-      </video>
-    </div>
+  <!-- 1. HERO -->
+  <section aria-labelledby="fam-title" class="ip-hero cinematic on-dark fam-hero" data-ip-animate="">
+    <!-- Photo: Gustavo Fring, Pexels (pexels.com/photo/4173081), Pexels License -->
+    <div aria-hidden="true" class="fam-hero-bg"></div>
     <div aria-hidden="true" class="ring"></div>
     <div class="wrap">
       <div class="kicker">Individuals &amp; Families</div>
-      <h1>Built for the people who matter most.</h1>
-      <p class="sub">Your family’s financial security isn’t just about the numbers—it’s about the life those numbers
-        build. We create wealth strategies that protect what you have today while growing what you’ll need for the
-        future.</p>
+      <h1 id="fam-title">Built for the people who matter most.</h1>
+      <p class="sub">Your family's financial security isn't just about the numbers. It's about the life those numbers
+        build. We help you protect what you have today and grow what you'll need for the future, explained in plain
+        language.</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank">Book a Conversation</a>
-        <a class="btn btn-secondary" href="#outcomes">See What We Offer</a>
+        <a class="btn btn-primary" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Free Consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn-primary" href="/financial-wellness-assessment.html">Take the Financial Wellness Assessment</a>
       </div>
     </div>
   </section>
-  <!-- ═══════════════════════════════════════════════════════
-     1.5 QUICK RESOURCE GUIDE
-════════════════════════════════════════════════════════ -->
-  <section class="resource-guide" data-ip-animate="">
-    <div class="wrap">
-      <div class="resource-header">
-        <div class="res-head-content">
-          <span class="kicker">Self-Service Tools</span>
-          <h2>Quick Resource Guide.</h2>
-          <p>Get immediate clarity with our interactive planners and assessments.</p>
-        </div>
-        <a class="btn btn-secondary" href="/resources.html">View All Resources</a>
+
+  <!-- 2. WHAT WE OFFER (summary) -->
+  <section aria-labelledby="fam-offer-title" class="ip-services fam-offer" data-ip-animate="" id="services">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">What We Offer</div>
+        <h2 id="fam-offer-title">Your family's finances, in one place.</h2>
+        <p class="ip-lead">One advisor who looks at the whole picture: how you protect your family, grow your savings
+          and plan for what's next.</p>
       </div>
-      <div class="resource-grid">
-        <!-- Card 1 -->
-        <article class="resource-card">
-          <div class="res-card-top">
-            <span class="res-category"># TEMPLATE</span>
-            <h3>Budgeting Template</h3>
-            <p class="res-meta">Google Sheets • Income, Bills, Saving, Debt</p>
-            <p class="res-desc">Map every paycheque: what covers essentials, what reduces debt, and what grows wealth.
-            </p>
-          </div>
-          <div class="res-card-bottom">
-            <a class="res-launch" href="/budgeting-template.html">Launch</a>
-            <div class="res-chips">
-              <span class="res-chip">Paycheque-to-Plan</span>
-              <span class="res-chip">Allocation</span>
-            </div>
-          </div>
-        </article>
-        <!-- Card 2 -->
-        <article class="resource-card">
-          <div class="res-card-top">
-            <span class="res-category"># CHECKLIST</span>
+      <ul class="fam-tiles">
+          <li class="fam-tile">
+            <span class="fam-tile-icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></span>
+            <h3>Insurance &amp; protection</h3>
+            <p>Life, critical illness, disability and mortgage protection that keeps your family secure if the unexpected happens.</p>
+            <a class="fam-tile-link" href="/insurance-benefits.html">Learn more<span class="visually-hidden">: Insurance &amp; protection</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-tile">
+            <span class="fam-tile-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+            <h3>Investments</h3>
+            <p>RRSP, TFSA, FHSA and non-registered portfolios built around your goals, timeline and comfort with risk.</p>
+            <a class="fam-tile-link" href="/investment-management.html">Learn more<span class="visually-hidden">: Investments</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-tile">
+            <span class="fam-tile-icon"><i class="fa-solid fa-umbrella-beach" aria-hidden="true"></i></span>
+            <h3>Retirement income</h3>
+            <p>A clear plan for turning savings, pensions, CPP and OAS into reliable income for the years ahead.</p>
+            <a class="fam-tile-link" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a conversation<span class="visually-hidden">: Retirement income</span><span class="visually-hidden"> (opens in a new tab)</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-tile">
+            <span class="fam-tile-icon"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i></span>
+            <h3>Education savings</h3>
+            <p>RESP strategies that make the most of government grants, without putting your own retirement at risk.</p>
+            <a class="fam-tile-link" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a conversation<span class="visually-hidden">: Education savings</span><span class="visually-hidden"> (opens in a new tab)</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-tile">
+            <span class="fam-tile-icon"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i></span>
+            <h3>Debt &amp; mortgage</h3>
+            <p>A practical plan to pay down your mortgage and other debts sooner, so more of your money works for you.</p>
+            <a class="fam-tile-link" href="/mortgage-freedom-plan.html">Mortgage Freedom Program<span class="visually-hidden">: Debt &amp; mortgage</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-tile">
+            <span class="fam-tile-icon"><i class="fa-solid fa-scroll" aria-hidden="true"></i></span>
+            <h3>Estate &amp; legacy</h3>
+            <p>Wills, beneficiary reviews and tax-efficient strategies that pass on what you have built, the way you intend.</p>
+            <a class="fam-tile-link" href="/estate-planning.html">Learn more<span class="visually-hidden">: Estate &amp; legacy</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-tile">
+            <span class="fam-tile-icon"><i class="fa-solid fa-hand-holding-heart" aria-hidden="true"></i></span>
+            <h3>RDSP &amp; disability tax credit</h3>
+            <p>Help applying for the Disability Tax Credit and building a Registered Disability Savings Plan for someone you love.</p>
+            <a class="fam-tile-link" href="/rdsp-disability-tax-credit.html">Learn more<span class="visually-hidden">: RDSP &amp; disability tax credit</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-tile">
+            <span class="fam-tile-icon"><i class="fa-solid fa-user-shield" aria-hidden="true"></i></span>
+            <h3>Difficult to insure</h3>
+            <p>Health history or a past decline? We know the options that can still get you the coverage you need.</p>
+            <a class="fam-tile-link" href="/hard-to-insure.html">Learn more<span class="visually-hidden">: Difficult to insure</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. HOW WE CAN HELP (life stages) -->
+  <section aria-labelledby="fam-stages-title" class="fam-stages-section" data-ip-animate="" id="how-we-help">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">How We Can Help</div>
+        <h2 id="fam-stages-title">Advice for every stage of family life.</h2>
+        <p class="ip-lead">Wherever you are today, we focus on the decisions that matter most right now, and build the
+          plan as your life changes.</p>
+      </div>
+      <ol class="fam-stages">
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">1</span>
+            <h3>Starting out</h3>
+            <ul><li>Build a budget and an emergency fund</li><li>Open a TFSA or FHSA and start investing</li><li>Pay down student and consumer debt</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">2</span>
+            <h3>Growing your family</h3>
+            <ul><li>Protect your income with life and disability insurance</li><li>Start an RESP and collect the grants</li><li>Update your will and beneficiaries</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">3</span>
+            <h3>Building wealth</h3>
+            <ul><li>Balance RRSP and TFSA contributions for tax savings</li><li>Plan your mortgage paydown</li><li>Review your insurance as your life changes</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">4</span>
+            <h3>Nearing retirement</h3>
+            <ul><li>Design your retirement income plan</li><li>Time your CPP and OAS</li><li>Plan withdrawals to keep more after tax</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">5</span>
+            <h3>Leaving a legacy</h3>
+            <ul><li>Plan an efficient transfer to the next generation</li><li>Reduce probate and taxes on your estate</li><li>Support the causes you care about</li></ul>
+          </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 4. COMMON QUESTIONS -->
+  <section aria-labelledby="fam-q-title" class="ip-services fam-questions" data-ip-animate="">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">Questions Families Ask</div>
+        <h2 id="fam-q-title">The questions that keep families up at night.</h2>
+        <p class="ip-lead">These are the conversations we have every day. You don't need to have the answers before
+          you talk to us.</p>
+      </div>
+      <ul class="fam-qs">
+          <li class="fam-q">
+            <span class="fam-q-tag">Protection</span>
+            <h3>"What if I die or get sick?"</h3>
+            <p>It is the conversation nobody wants to have, but it is the most important one. We make sure your family stays secure no matter what.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Growth</span>
+            <h3>"Are we actually saving enough?"</h3>
+            <p>Most people are saving, but they aren't sure it's enough. We help you see the whole picture and map out the path forward.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Education</span>
+            <h3>"How do we pay for education?"</h3>
+            <p>You shouldn't have to choose between your future and theirs. We help you fund their education while protecting your retirement.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Legacy</span>
+            <h3>"What happens to it all later?"</h3>
+            <p>You've worked hard for what you have. We help make sure it goes to the people you love, with less lost to taxes and fees.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Review</span>
+            <h3>"Are we missing anything?"</h3>
+            <p>Many families have the pieces, but no one has looked at them together. A full review finds the gaps in your setup.</p>
+          </li>
+          <li class="fam-q fam-q-feature on-dark">
+            <h3>"I don't understand this and I'm embarrassed to ask."</h3>
+            <p>You aren't alone. Most people feel this way. We explain everything in plain English, with no jargon, so
+              you feel confident, not confused.</p>
+            <a class="btn btn-primary" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Conversation<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 5. RESOURCES -->
+  <section aria-labelledby="fam-res-title" class="fam-resources" data-ip-animate="" id="resources">
+    <div class="ip-container">
+      <div class="fam-res-head">
+        <div class="ip-services-header">
+          <div class="kicker">Free Resources</div>
+          <h2 id="fam-res-title">Tools to help you take the next step.</h2>
+          <p class="ip-lead">Start on your own with our free planners, calculators and guides.</p>
+        </div>
+        <a class="fam-btn fam-btn-outline" href="/resources.html">View All Resources</a>
+      </div>
+      <ul class="fam-res-grid">
+          <li class="fam-res">
+            <span class="fam-res-cat">Assessment</span>
             <h3>Financial Wellness Assessment</h3>
-            <p class="res-meta">~5 minutes • Income, Spending, Saving, Debt</p>
-            <p class="res-desc">Measure your financial health and uncover your highest-impact moves.</p>
-          </div>
-          <div class="res-card-bottom">
-            <a class="res-launch" href="financial-wellness-assessment.html">Launch</a>
-            <div class="res-chips">
-              <span class="res-chip">First-Step</span>
-              <span class="res-chip">Actionable</span>
-            </div>
-          </div>
-        </article>
-        <!-- Card 3 -->
-        <article class="resource-card">
-          <div class="res-card-top">
-            <span class="res-category"># CALCULATOR</span>
-            <h3>Emergency Fund Estimator</h3>
-            <p class="res-meta">~3 minutes • Savings, Expenses</p>
-            <p class="res-desc">Calculate exactly how much you need in reserve to keep your family secure through any
-              storm.</p>
-          </div>
-          <div class="res-card-bottom">
-            <a class="res-launch" href="#">Launch</a>
-            <div class="res-chips">
-              <span class="res-chip">Security</span>
-              <span class="res-chip">Peace of Mind</span>
-            </div>
-          </div>
-        </article>
-      </div>
+            <p>About 5 minutes. Measure your financial health and find your highest-impact next steps.</p>
+            <a class="fam-res-link" href="/financial-wellness-assessment.html">Open<span class="visually-hidden"> Financial Wellness Assessment</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Template</span>
+            <h3>Budgeting Template</h3>
+            <p>A free Google Sheets template to map every paycheque across bills, savings and debt.</p>
+            <a class="fam-res-link" href="/budgeting-template.html">Open<span class="visually-hidden"> Budgeting Template</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Calculator</span>
+            <h3>Insurance Needs Analysis</h3>
+            <p>Estimate how much life insurance your family would need, in a few simple steps.</p>
+            <a class="fam-res-link" href="/insurance-needs-analysis.html">Open<span class="visually-hidden"> Insurance Needs Analysis</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Calculator</span>
+            <h3>Investment Calculator</h3>
+            <p>See how regular contributions could grow over time in a TFSA, RRSP or other account.</p>
+            <a class="fam-res-link" href="/investment-calculator.html">Open<span class="visually-hidden"> Investment Calculator</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Rates</span>
+            <h3>GIC Rates</h3>
+            <p>Compare current guaranteed investment certificate rates for your safe money.</p>
+            <a class="fam-res-link" href="/gic-rates.html">Open<span class="visually-hidden"> GIC Rates</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Program</span>
+            <h3>Student Financial Program</h3>
+            <p>Money skills for teens and young adults, from our sister program Student Financial.</p>
+            <a class="fam-res-link" href="https://studentfinancial.ca" target="_blank" rel="noopener noreferrer">Open<span class="visually-hidden"> Student Financial Program</span><span class="visually-hidden"> (opens in a new tab)</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+      </ul>
     </div>
   </section>
-  <!-- ═══════════════════════════════════════════════════════
-     2. THE CHALLENGES - Conversational Question & Answer
-════════════════════════════════════════════════════════ -->
-  <section class="concerns" id="concerns" data-ip-animate="">
-    <div class="wrap">
-      <div class="concerns-intro">
-        <span class="kicker">Simple Strategies</span>
-        <h2>For the people who matter most.</h2>
-        <p class="lead">We help you invest wisely, protect what matters, and plan for what's next.</p>
-      </div>
-      <div class="concerns-grid">
-        <div class="concern-card">
-          <h3>"What if I die or get sick?"</h3>
-          <p>This is the conversation nobody wants to have, but it’s the most important one. We make sure your family
-            stays secure no matter what.</p>
-          <span class="concern-tag">Protection</span>
-        </div>
-        <div class="concern-card">
-          <h3>"Are we actually saving enough?"</h3>
-          <p>Most people are saving, but they aren't sure if it's enough. We help you see the whole picture and map out
-            the path forward.</p>
-          <span class="concern-tag">Growth</span>
-        </div>
-        <div class="concern-card">
-          <h3>"How do we pay for education?"</h3>
-          <p>You shouldn't have to choose between your future and theirs. We help you fund their education while
-            protecting your retirement.</p>
-          <span class="concern-tag">Education</span>
-        </div>
-        <div class="concern-card">
-          <h3>"What happens to it all later?"</h3>
-          <p>You've worked hard for what you have. We make sure it goes to the people you love—minimizing taxes and fees
-            for your family.</p>
-          <span class="concern-tag">Legacy</span>
-        </div>
-        <div class="concern-card">
-          <h3>"Are we missing anything?"</h3>
-          <p>Many families have pieces but no one has looked at them together. We provide a full review to find the gaps
-            in your setup.</p>
-          <span class="concern-tag">Review</span>
-        </div>
-      </div>
-      <!-- Redesigned Education Section - High End Dual Column -->
-      <div class="education-premium">
-        <div class="edu-text-side on-dark">
-          <h3>"I don't understand this and I'm embarrassed to ask."</h3>
-          <p>You aren't alone. Most people feel this way. We bridge the gap by explaining everything in plain English—no
-            jargon, no complexity. We want you to feel empowered, not confused.</p>
-          <div class="edu-actions">
-            <a class="btn btn-white" href="https://cal.com/iberian-pacific" target="_blank">Book a Conversation</a>
-          </div>
-        </div>
-        <div class="edu-image-side">
-          <img class="edu-main-img"
-            src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=1200"
-            alt="Family financial discussion" />
-          <img class="edu-overlay-img"
-            src="https://images.pexels.com/photos/5668858/pexels-photo-5668858.jpeg?auto=compress&cs=tinysrgb&w=600"
-            alt="Empowered client" />
-        </div>
-      </div>
-    </div>
-  </section>
-  <!-- ═══════════════════════════════════════════════════════
-     3. SERVICE PILLARS - Simple & Outcome Focused
-════════════════════════════════════════════════════════ -->
-  <section class="fam-services" id="outcomes" data-ip-animate="">
-    <div class="wrap">
-      <span class="kicker">What We Do</span>
-      <h2>A Complete Wealth Framework.</h2>
-      <p class="lead">We coordinate every part of your financial life so you can focus on what matters most. No generic
-        advice—just strategies built for your life.</p>
-      <div class="services-grid">
-        <article class="service-card">
-          <div class="service-card-img-wrap">
-            <img class="service-card-img"
-              src="https://images.pexels.com/photos/7491178/pexels-photo-7491178.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Family protection" />
-          </div>
-          <div class="service-card-body">
-            <h3>Income &amp; Family Protection</h3>
-            <p>Protecting what you have is just as important as growing it. we show you how to shield your lifestyle and
-              your family from the unexpected.</p>
-            <ul>
-              <li>Life insurance strategies</li>
-              <li>Critical illness coverage</li>
-              <li>Disability income protection</li>
-              <li>Mortgage protection</li>
-            </ul>
-            <div style="display: flex; gap: 12px; flex-wrap: wrap; margin-top: auto;">
-              <a class="btn btn-primary" href="https://iberianpacific.ca/insurance-and-benefits">Get Started</a>
-              <a class="btn btn-secondary"
-                href="https://amore.riskdx.ca/sales/quote/personal?agent=Lucas%20RodriguesoOjo&ln=en">Get Coverage
-                Now</a>
-            </div>
-          </div>
-        </article>
-        <article class="service-card">
-          <div class="service-card-img-wrap">
-            <img class="service-card-img"
-              src="https://images.pexels.com/photos/6802042/pexels-photo-6802042.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Investment Management" />
-          </div>
-          <div class="service-card-body">
-            <h3>Wealth &amp; Investment Management</h3>
-            <p>We manage your portfolio with a long-term lens, building wealth that lasts through market cycles and life
-              changes.</p>
-            <ul>
-              <li>RRSP, TFSA &amp; FHSA planning</li>
-              <li>Private wealth strategies</li>
-              <li>Tax-efficient growth</li>
-              <li>Diversified portfolios</li>
-            </ul>
-            <a class="btn btn-primary" href="https://iberianpacific.ca/investment-management">Get Started</a>
-          </div>
-        </article>
-        <article class="service-card">
-          <div class="service-card-img-wrap">
-            <img class="service-card-img"
-              src="https://images.pexels.com/photos/5439483/pexels-photo-5439483.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Retirement planning" />
-          </div>
-          <div class="service-card-body">
-            <h3>Retirement &amp; Income Strategy</h3>
-            <p>We design a clear path forward for your retirement, ensuring you can enjoy the fruits of your labor
-              without stress.</p>
-            <ul>
-              <li>Retirement income design</li>
-              <li>Withdrawal strategies</li>
-              <li>CPP &amp; OAS coordination</li>
-              <li>Succession planning</li>
-            </ul>
-            <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank">Get Started</a>
-          </div>
-        </article>
-        <article class="service-card">
-          <div class="service-card-img-wrap">
-            <img class="service-card-img"
-              src="https://images.pexels.com/photos/3184644/pexels-photo-3184644.jpeg?auto=compress&cs=tinysrgb&w=800"
-              alt="Estate planning" />
-          </div>
-          <div class="service-card-body">
-            <h3>Legacy &amp; Estate Planning</h3>
-            <p>We help you structure your wealth so that it passes to your loved ones efficiently and with your
-              intentions clear.</p>
-            <ul>
-              <li>Beneficiary designation reviews</li>
-              <li>Probate fee minimization</li>
-              <li>Charitable giving strategies</li>
-              <li>Intergenerational wealth transfer</li>
-            </ul>
-            <a class="btn btn-primary" href="https://iberianpacific.ca/estate-legacy-planning">Get Started</a>
-          </div>
-        </article>
-        <article class="service-card wide">
-          <div class="service-card-img-wrap">
-            <img class="service-card-img"
-              src="https://images.pexels.com/photos/3768146/pexels-photo-3768146.jpeg?auto=compress&cs=tinysrgb&w=1200"
-              alt="Education planning" />
-          </div>
-          <div class="service-card-body">
-            <h3>Education Planning &amp; Funding</h3>
-            <p>Funding a child’s education is one of the most rewarding goals a family can have. We coordinate the
-              strategy to ensure you maximize every available grant and tax advantage, so the money is there when they
-              need it most—without you ever having to dip into your own retirement.</p>
-            <ul>
-              <li>RESP Strategy &amp; Grant Optimization</li>
-              <li>Multi-child funding coordination</li>
-              <li>Tax-efficient saving structures</li>
-              <li>Strategic withdrawal sequencing</li>
-            </ul>
-            <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank">Get Started</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
+
   <!-- ═══════════════════════════════════════════════════════
      6. CTA & FOOTER
 ════════════════════════════════════════════════════════ -->
