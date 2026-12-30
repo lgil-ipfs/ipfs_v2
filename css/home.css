@@ -313,3 +313,247 @@
 @media (prefers-reduced-motion: reduce) {
   .hero-slide, .hero-slide.is-active { transition: none; transform: none; }
 }
+
+/* ── How we can help: the financial house ───────────────── */
+/* Brand colours only: maroon tints for asset management, deep
+   maroon-black tints for risk management, near-black foundation. */
+.fin-house {
+  --fh-gap: 6px;
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr);
+  grid-template-rows: auto 1fr auto;
+  column-gap: 14px;
+  max-width: 760px;
+  margin: 48px auto 0;
+}
+
+.fh-roof {
+  grid-column: 2;
+  position: relative;
+  margin: 0 -5% calc(var(--fh-gap) * -1 + 6px);
+  aspect-ratio: 1000 / 300;
+}
+
+.fh-roof svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.fh-roof-shape { fill: var(--maroon); }
+.fh-roof-trim { fill: var(--gold); }
+.fh-chimney, .fh-chimney-cap { fill: var(--maroon-deep); }
+
+.fh-crest {
+  position: absolute;
+  left: 50%;
+  top: 56%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  white-space: nowrap;
+}
+
+.fh-badge {
+  display: grid;
+  place-items: center;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  box-shadow: 0 0 0 3px var(--gold);
+}
+
+.fh-badge img { width: 40px; height: 40px; object-fit: contain; }
+
+.fh-name {
+  font-family: "Crimson Pro", Georgia, serif;
+  font-weight: 600;
+  font-size: clamp(18px, 3.2vw, 30px);
+  letter-spacing: .06em;
+  color: #FFFFFF;
+}
+
+.fh-body {
+  grid-column: 2;
+  grid-row: 2 / 4;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "nonreg  nonreg"
+    "edu     edu"
+    "retire  tax"
+    "protect debt"
+    "protect emerg"
+    "estate  estate"
+    "spend   spend";
+  grid-auto-rows: minmax(58px, auto);
+  gap: var(--fh-gap);
+  padding: var(--fh-gap);
+  background: var(--cream-mid);
+  border-radius: 0 0 6px 6px;
+}
+
+.fh-block {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 3px;
+  font: 700 15px/1.25 var(--font-body);
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  text-align: center;
+  color: #FFFFFF;
+  cursor: pointer;
+  transition: transform .2s ease, box-shadow .2s ease, filter .2s ease;
+}
+
+.fh-block:hover {
+  filter: brightness(1.12);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(19, 0, 0, .22);
+  position: relative;
+  z-index: 1;
+}
+
+.fh-block:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 2px;
+  position: relative;
+  z-index: 2;
+}
+
+/* Asset management: maroon, getting deeper toward the base */
+.fh-nonreg  { grid-area: nonreg;  background: color-mix(in srgb, var(--maroon) 68%, #FFFFFF); }
+.fh-edu     { grid-area: edu;     background: color-mix(in srgb, var(--maroon) 78%, #FFFFFF); }
+.fh-retire  { grid-area: retire;  background: color-mix(in srgb, var(--maroon) 88%, #FFFFFF); }
+.fh-tax     { grid-area: tax;     background: color-mix(in srgb, var(--maroon) 88%, #FFFFFF); }
+
+/* Risk management: deep maroon toward black */
+.fh-protect { grid-area: protect; background: color-mix(in srgb, var(--maroon) 55%, var(--black)); min-height: 122px; }
+.fh-debt    { grid-area: debt;    background: color-mix(in srgb, var(--maroon) 70%, var(--black)); }
+.fh-emerg   { grid-area: emerg;   background: color-mix(in srgb, var(--maroon) 70%, var(--black)); }
+
+.fh-estate  { grid-area: estate;  background: var(--maroon); }
+
+/* Foundation */
+.fh-spend {
+  grid-area: spend;
+  background: var(--black);
+  color: var(--gold);
+  font-size: 17px;
+  min-height: 66px;
+}
+
+/* Side labels, lined up with their rows by the script-free grid:
+   rows 1-3 of the body are asset management, rows 4-5 risk. */
+.fh-label {
+  grid-column: 1;
+  grid-row: 2;
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  justify-self: center;
+  font: 600 12px/1.2 var(--font-body);
+  letter-spacing: .16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  text-align: center;
+  border-left: 2px solid var(--gold);
+  padding-left: 8px;
+}
+
+/* Heights are set by the script to match the rows; these are fallbacks */
+.fh-label-asset { align-self: start; }
+.fh-label-risk { align-self: start; }
+
+/* Pop up */
+.fh-dialog {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  height: fit-content;
+  max-height: calc(100vh - 32px);
+  overflow: auto;
+  width: min(520px, calc(100vw - 32px));
+  border: 0;
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius-sm);
+  padding: 36px 32px 30px;
+  background: #FFFFFF;
+  box-shadow: 0 24px 60px rgba(19, 0, 0, .35);
+  color: var(--black);
+}
+
+.fh-dialog::backdrop { background: rgba(19, 0, 0, .55); }
+
+.fh-dialog h3 {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  line-height: 1.25;
+  color: var(--black);
+  margin: 0 0 12px;
+  padding-right: 24px;
+}
+
+.fh-dialog p {
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0 0 22px;
+}
+
+.fh-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  font-size: 28px;
+  line-height: 1;
+  color: var(--black);
+  cursor: pointer;
+}
+
+.fh-close:hover { background: var(--cream); }
+
+.fh-close:focus-visible,
+.fh-more:focus-visible { outline: 2px solid var(--maroon); outline-offset: 3px; }
+
+/* Learn More: maroon button, the rule for white backgrounds */
+.fh-dialog .fh-more {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: var(--maroon);
+  color: #FFFFFF !important;
+  font: 700 15px/1 var(--font-body);
+  text-decoration: none !important;
+  transition: background .2s ease;
+}
+
+.fh-dialog .fh-more:hover { background: var(--maroon-deep); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .fh-dialog[open] { animation: fh-pop .22s ease-out; }
+}
+
+@keyframes fh-pop {
+  from { opacity: 0; transform: translateY(10px) scale(.98); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (max-width: 600px) {
+  .fin-house { grid-template-columns: 22px minmax(0, 1fr); column-gap: 8px; --fh-gap: 4px; }
+  .fh-block { font-size: 12px; letter-spacing: .03em; padding: 8px; }
+  .fh-spend { font-size: 14px; }
+  .fh-protect { min-height: 104px; }
+  .fh-badge { width: 34px; height: 34px; box-shadow: 0 0 0 2px var(--gold); }
+  .fh-badge img { width: 24px; height: 24px; }
+  .fh-roof { aspect-ratio: 1000 / 380; }
+  .fh-crest { gap: 7px; top: 64%; }
+  .fh-name { font-size: 15px; letter-spacing: .04em; }
+  .fh-label { font-size: 10px; letter-spacing: .1em; padding-left: 5px; }
+  .fh-dialog { padding: 32px 22px 24px; }
+}
