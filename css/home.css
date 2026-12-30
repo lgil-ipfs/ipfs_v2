@@ -136,6 +136,11 @@
   .home-process-wheel .hub { font-size: 24px; }
 }
 
+/* Phones: no wheel. The numbered list carries every step. */
+@media (max-width: 767px) {
+  .home-process-wheel { display: none; }
+}
+
 /* ── Hero carousel ──────────────────────────────────────── */
 /* Static photo behind the overlay (replaces the old video) */
 .hero-carousel .hero-bg {
