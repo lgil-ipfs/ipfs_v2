@@ -2,211 +2,354 @@
 <html lang="en" data-wf-domain="www.iberianpacific.ca">
 
 <head>
-    <meta charset="utf-8" />
-    <title>Corporate & Employee Benefits | Iberian Pacific Financial Services</title>
-    <meta name="description"
-        content="Group health, dental, disability, and HSA plans for business owners and growing companies — cost-controlled and built to last." />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link href="https://iberianpacific.ca/employee-benefits-executive-compensation" rel="canonical" />
-    <link
-        href="/Assets/Logo-IPFS-colour.png"
-        rel="shortcut icon" type="image/x-icon" />
-    <link href="css/style.css" rel="stylesheet" />
-    <link href="css/core-services.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
-        rel="stylesheet" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <meta charset="utf-8" />
+  <title>Business | Group Benefits &amp; Business Planning | Iberian Pacific</title>
+  <meta content="Group benefits, health spending accounts, group retirement plans, key person and buy-sell insurance, and planning for incorporated business owners in Vancouver." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <link href="https://iberianpacific.ca/corporate-benefits" rel="canonical" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="shortcut icon" type="image/x-icon" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="apple-touch-icon" />
+  <!-- Shared site CSS -->
+  <link href="/css/style.css" rel="stylesheet" />
+  <link href="/css/audience.css" rel="stylesheet" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
   <link href="/css/theme.css" rel="stylesheet" />
 </head>
 
 <body class="on-light">
-    <div id="header-mount"></div>
-    <script>
-        fetch('components/header.html').then(r => r.text()).then(h => { document.getElementById('header-mount').innerHTML = h; });
-    </script>
+  <!-- Header -->
+  <div id="header-mount"></div>
+  <script>
+    fetch('/components/header.html')
+      .then(res => res.text())
+      .then(html => {
+        document.getElementById('header-mount').innerHTML = html;
+        if (window.Webflow && window.Webflow.ready) window.Webflow.ready();
+      })
+      .catch(err => console.error('Failed to load header:', err));
+  </script>
+  <!-- 1. HERO -->
+  <section aria-labelledby="fam-title" class="ip-hero cinematic on-dark fam-hero" data-ip-animate="" style="--hero-img: url('/Assets/business-hero.webp'); --hero-pos: center 30%;">
+    <!-- Photo: silverkblack, Pexels (pexels.com/photo/39205076), Pexels License -->
+    <div aria-hidden="true" class="fam-hero-bg"></div>
+    <div aria-hidden="true" class="ring"></div>
+    <div class="wrap">
+      <div class="kicker">Business</div>
+      <h1 id="fam-title">Group Benefits &amp; Business Planning</h1>
+      <p class="sub">Group benefits that help you attract and keep great people, plus specialized planning for incorporated business owners and professionals.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Free Consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+    </div>
+  </section>
 
-    <!-- HERO -->
-    <section class="ip-hero cinematic on-dark" aria-label="Corporate Benefits hero" data-ip-animate="">
-        <div class="bg-video" aria-hidden="true">
-            <video autoplay loop muted playsinline preload="auto">
-                <source src="https://www.pexels.com/download/video/3182763/" type="video/mp4" />
-            </video>
+  <!-- 2. WHY US -->
+  <section aria-labelledby="inv-fee-title" class="inv-fee sec-white" data-ip-animate="" id="why-us">
+    <div class="ip-container inv-fee-grid">
+      <div>
+        <div class="ip-services-header">
+          <div class="kicker">Why Work With Us</div>
+          <h2 id="inv-fee-title">One advisor for your team and your corporation.</h2>
+          <p class="ip-lead">Most businesses deal with separate people for benefits, insurance and investments. We bring it together, and we coordinate with your accountant.</p>
         </div>
-        <div class="ring" aria-hidden="true"></div>
-        <div class="wrap">
-            <div class="kicker">Corporate &amp; Employee Benefits</div>
-            <h1>Benefits that work as hard as the people they cover.</h1>
-            <p class="sub">A well-designed group benefits plan is one of the most powerful tools a business has for
-                attracting, retaining, and protecting its people. We build plans that are competitive, cost-controlled,
-                and actually used.</p>
-            <div class="cta-row">
-                <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank">Book a
-                    Conversation</a>
-                <a class="btn btn-secondary" href="#framework">See the Framework</a>
-            </div>
+      </div>
+      <ul class="inv-fee-list">
+        <li class="inv-fee-item">
+          <span class="fam-tile-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span>
+          <div><h3>Plans sized for small business</h3><p>Group plans can start with as few as two or three employees. We design coverage your team values, without paying for options nobody uses.</p></div>
+        </li>
+        <li class="inv-fee-item">
+          <span class="fam-tile-icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span>
+          <div><h3>Market comparison and renewals</h3><p>We compare multiple insurers and review every renewal, so costs stay under control as you grow.</p></div>
+        </li>
+        <li class="inv-fee-item">
+          <span class="fam-tile-icon"><i class="fa-solid fa-file-invoice-dollar" aria-hidden="true"></i></span>
+          <div><h3>Tax-efficient by design</h3><p>Benefit premiums paid by the business are generally a deductible expense. We structure plans so they work for the business and for your people.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. WHAT WE HELP WITH -->
+  <section aria-labelledby="fam-offer-title" class="ip-services fam-offer sec-cream" data-ip-animate="" id="services">
+    <div class="ip-container">
+        <div class="ip-services-header">
+          <div class="kicker">What We Help With</div>
+          <h2 id="fam-offer-title">Solutions for your team and your company.</h2>
+          <p class="ip-lead">From everyday benefits to protecting the business itself. Select any card to learn how it works.</p>
         </div>
-    </section>
+      <ul class="inv-accts">
+        <li>
+          <button type="button" class="inv-acct" data-acct="ehd" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-tooth"></i></span>
+            <span class="inv-acct-tag">Group Benefits</span>
+            <span class="inv-acct-name">Extended Health &amp; Dental</span>
+            <span class="inv-acct-short">The foundation of most group benefits plans.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Extended Health &amp; Dental</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="hsa" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-wallet"></i></span>
+            <span class="inv-acct-tag">Group Benefits</span>
+            <span class="inv-acct-name">Health Spending Account</span>
+            <span class="inv-acct-short">A set yearly amount for each employee's health costs.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Health Spending Account</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="lifedi" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-shield-heart"></i></span>
+            <span class="inv-acct-tag">Group Benefits</span>
+            <span class="inv-acct-name">Group Life &amp; Disability</span>
+            <span class="inv-acct-short">Protect employees and their families.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Group Life &amp; Disability</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="eap" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-comments"></i></span>
+            <span class="inv-acct-tag">Wellness</span>
+            <span class="inv-acct-name">Employee Assistance Program</span>
+            <span class="inv-acct-short">Confidential support for mental health and life challenges.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Employee Assistance Program</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="grouprrsp" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-piggy-bank"></i></span>
+            <span class="inv-acct-tag">Group Retirement</span>
+            <span class="inv-acct-name">Group RRSP &amp; DPSP</span>
+            <span class="inv-acct-short">Help your team save for retirement.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Group RRSP &amp; DPSP</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="keyperson" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-user-tie"></i></span>
+            <span class="inv-acct-tag">Business Protection</span>
+            <span class="inv-acct-name">Key Person Insurance</span>
+            <span class="inv-acct-short">Protect the business if someone essential is lost.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Key Person Insurance</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="buysell" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-handshake"></i></span>
+            <span class="inv-acct-tag">Business Protection</span>
+            <span class="inv-acct-name">Buy-Sell Funding</span>
+            <span class="inv-acct-short">Make sure an ownership change does not sink the business.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Buy-Sell Funding</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="owner" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span>
+            <span class="inv-acct-tag">Incorporated Owners</span>
+            <span class="inv-acct-name">Owner &amp; Corporate Planning</span>
+            <span class="inv-acct-short">Make your corporation work for your life.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Owner &amp; Corporate Planning</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+      </ul>
+      <div class="inv-disclaimer">
+        <p>Insurance products are distributed through Customplan Financial Advisors Inc. Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Coverage is subject to underwriting approval and to the terms of each plan or policy. Tax treatment depends on your situation; we coordinate with your accountant. Descriptions are summarized for educational purposes only.</p>
+      </div>
+    </div>
+  </section>
 
+  <dialog class="acct-dialog" id="acct-dialog" aria-labelledby="acct-dialog-title">
+    <button type="button" class="acct-close" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+    <div class="acct-dialog-body"></div>
+  </dialog>
+  <template id="acct-ehd">
+    <span class="inv-acct-tag">Group Benefits</span>
+    <h3>Extended Health &amp; Dental</h3>
+    <p>Extended health and dental coverage helps employees with costs like prescriptions, dental care, vision and paramedical services.</p>
+    <ul class="fam-quad-list">
+      <li>Coverage levels designed around what your team actually uses.</li>
+      <li>Group plans are usually easier to qualify for than individual coverage.</li>
+      <li>Premiums paid by the company are generally a deductible business expense.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Design a Benefits Plan<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-hsa">
+    <span class="inv-acct-tag">Group Benefits</span>
+    <h3>Health Spending Account (HSA)</h3>
+    <p>A Health Spending Account (HSA) gives each employee a set amount each year to spend on eligible health and dental expenses.</p>
+    <ul class="fam-quad-list">
+      <li>Contributions are generally a deductible business expense, and eligible claims are tax-free for employees.</li>
+      <li>Costs are predictable, because you set the annual amount.</li>
+      <li>It works on its own for very small businesses, or alongside a group plan.</li>
+      <li>In the right setup, incorporated owners may also use one for their own health costs.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Set Up an HSA<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-lifedi">
+    <span class="inv-acct-tag">Group Benefits</span>
+    <h3>Group Life &amp; Disability</h3>
+    <p>Group life and disability coverage protect your employees and their families if someone dies or cannot work because of illness or injury.</p>
+    <ul class="fam-quad-list">
+      <li>Short- and long-term disability options help keep employees financially stable.</li>
+      <li>Group rates are often lower than individual coverage.</li>
+      <li>Optional coverage lets employees add more for themselves and their families.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Talk About Group Coverage<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-eap">
+    <span class="inv-acct-tag">Wellness</span>
+    <h3>Employee Assistance Program (EAP)</h3>
+    <p>An Employee Assistance Program (EAP) gives employees and their families confidential access to counselling and support for mental health, family, financial and legal concerns.</p>
+    <ul class="fam-quad-list">
+      <li>Support is often available by phone, video or in person.</li>
+      <li>It helps with issues an extended health plan often does not cover.</li>
+      <li>It can be added to most group benefits plans.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Add an EAP<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-grouprrsp">
+    <span class="inv-acct-tag">Group Retirement</span>
+    <h3>Group RRSP and Deferred Profit Sharing Plan (DPSP)</h3>
+    <p>Group retirement plans help employees save for the future and help you attract and keep great people. A DPSP receives contributions from the employer only.</p>
+    <ul class="fam-quad-list">
+      <li>Employees can contribute through payroll, with tax savings on each paycheque.</li>
+      <li>Employers can match contributions.</li>
+      <li>DPSP contributions are deductible for the employer and are not taxed for employees until withdrawn.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Talk About a Group Plan<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing.</p>
+  </template>
+  <template id="acct-keyperson">
+    <span class="inv-acct-tag">Business Protection</span>
+    <h3>Key Person Insurance</h3>
+    <p>Key person insurance protects the business if an owner or essential employee dies or becomes critically ill.</p>
+    <ul class="fam-quad-list">
+      <li>The payout can replace lost revenue, repay debt or fund the search for a replacement.</li>
+      <li>The business owns the policy and receives the benefit.</li>
+      <li>Lenders and investors sometimes require it.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Protect Your Business<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-buysell">
+    <span class="inv-acct-tag">Business Protection</span>
+    <h3>Buy-Sell Agreement Funding</h3>
+    <p>A buy-sell agreement sets out what happens to an owner's shares if they die, become disabled or leave. Insurance makes sure the money is there to carry it out.</p>
+    <ul class="fam-quad-list">
+      <li>Remaining owners can buy the shares without draining the business.</li>
+      <li>The departing owner's family receives fair value.</li>
+      <li>We coordinate with your lawyer and accountant on the agreement and its structure.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Plan Your Buy-Sell<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-owner">
+    <span class="inv-acct-tag">Incorporated Owners</span>
+    <h3>Owner &amp; Corporate Planning</h3>
+    <p>For incorporated business owners and professionals, the corporation is often the biggest part of your wealth. We help you plan how it supports your life.</p>
+    <ul class="fam-quad-list">
+      <li>Corporate investment accounts for retained earnings.</li>
+      <li>Individual Pension Plans and salary and dividend planning, coordinated with your accountant.</li>
+      <li>Corporate-owned insurance and estate strategies.</li>
+      <li>Succession and exit planning.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Planning Session<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="fam-tile-link" href="/business-owners.html">For business owners <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing.</p>
+  </template>
 
-    <!-- WHAT WE DESIGN -->
-
-    <section class="coverage-section" id="framework" data-ip-animate="">
-        <div class="wrap">
-            <div class="section-intro">
-                <div class="kicker">What We Design</div>
-                <h2>A complete employee benefits framework.</h2>
-                <p>Coverage that your team actually values — structured to control costs, maximize tax efficiency, and
-                    adapt as you grow.</p>
-            </div>
-            <div class="coverage-grid">
-                <div class="coverage-item">
-                    <h3>Extended Health &amp; Dental</h3>
-                    <p>The foundation of any group plan. We structure coverage levels that employees actually value and
-                        use — not bloated with options nobody claims.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Group Life Insurance</h3>
-                    <p>Basic and optional life coverage for your team, often at rates unavailable to individuals on the
-                        open market.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Group Disability</h3>
-                    <p>Short and long-term disability coverage keeping your employees financially stable if they can't
-                        work — protecting your team and your business continuity.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Critical Illness</h3>
-                    <p>Group CI coverage adds a meaningful layer of protection at a fraction of the individual cost —
-                        particularly valuable for key employees.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Health Spending Accounts (HSA)</h3>
-                    <p>Flexible, tax-efficient accounts allowing employees to direct dollars toward their own health
-                        priorities — reducing the employer's exposure to claims volatility.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Employee Assistance Programs</h3>
-                    <p>Mental health, counselling, and support resources that address what extended health doesn't cover
-                        — increasingly valued by employees at every level.</p>
-                </div>
-            </div>
+  <!-- 4. QUESTIONS -->
+  <section aria-labelledby="inv-q-title" class="inv-questions sec-white" data-ip-animate="" id="questions">
+    <div class="ip-container inv-q-grid">
+      <div>
+        <div class="ip-services-header">
+          <div class="kicker">Common Questions</div>
+          <h2 id="inv-q-title">Straight answers.</h2>
+          <p class="ip-lead">Here is what business owners usually ask us first.</p>
         </div>
-    </section>
+        <p class="inv-q-more">More questions? Read our <a href="/faq.html">full FAQ</a> or see how we help <a href="/business-owners.html">business owners</a> and <a href="/incorporated-professionals.html">incorporated professionals</a>.</p>
+        <a class="fam-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Free Consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+      <div class="inv-faq">
+        <details open>
+          <summary>Can I offer benefits with only a few employees?</summary>
+          <p>Yes. Many insurers offer plans starting at two or three employees. For very small businesses, a Health Spending Account combined with individual coverage can provide good benefits at a predictable cost.</p>
+        </details>
+        <details>
+          <summary>What is a Health Spending Account and how does it work?</summary>
+          <p>An HSA is funded by the employer and used by employees to pay for eligible health expenses. Contributions are generally a deductible business expense, and eligible claims are tax-free for the employee.</p>
+        </details>
+        <details>
+          <summary>How do group benefits differ from individual coverage?</summary>
+          <p>Group plans are generally easier to qualify for and cost less per person, but they are tied to your job. Individual coverage stays with you wherever you work and can be tailored to your health and needs.</p>
+        </details>
+        <details>
+          <summary>Are group benefits a tax-deductible expense?</summary>
+          <p>Premiums the business pays for employee benefits are generally deductible. Some, such as employer-paid group life premiums, are a taxable benefit to employees, so we help you structure the plan correctly.</p>
+        </details>
+        <details>
+          <summary>What happens at renewal time?</summary>
+          <p>We review your renewal every year, explain any changes and compare the market when an increase is not justified.</p>
+        </details>
+        <details>
+          <summary>Do you help with my personal planning as an owner too?</summary>
+          <p>Yes. We look at the business and your personal finances together, from corporate investing and insurance to retirement and succession.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 
-    <!-- CORPORATE CALLOUT -->
-    <section class="callout-band on-dark" data-ip-animate="">
-        <div class="wrap">
-            <h2>Benefits are a tax-efficient compensation tool — if structured correctly.</h2>
-            <p>Premiums paid by a corporation for employee benefits are generally a deductible business expense. For
-                incorporated professionals and small business owners, this makes a well-structured benefits plan one of
-                the most tax-efficient ways to compensate yourself and your team. We make sure the structure reflects
-                that.</p>
-            <a href="contact.html">Talk to us about structuring your benefits correctly <i
-                    class="fa-solid fa-arrow-right"></i></a>
-        </div>
-    </section>
-
-    <!-- PROCESS -->
-    <section class="process-section" data-ip-animate="">
-        <div class="wrap">
-            <div class="section-intro">
-                <div class="kicker">Our Process</div>
-                <h2>What working with us looks like.</h2>
-            </div>
-            <div class="process-steps">
-                <div class="p-step">
-                    <div class="p-step-dot">1</div>
-                    <h3>Workforce Assessment</h3>
-                    <p>We understand your team size, demographics, and what your people actually value — before
-                        designing anything.</p>
-                </div>
-                <div class="p-step">
-                    <div class="p-step-dot">2</div>
-                    <h3>Plan Design</h3>
-                    <p>We build a benefits structure that balances comprehensiveness with cost — no padding, no gaps.
-                    </p>
-                </div>
-                <div class="p-step">
-                    <div class="p-step-dot">3</div>
-                    <h3>Carrier Selection</h3>
-                    <p>We go to market across multiple insurers to find the best combination of coverage scope and
-                        price.</p>
-                </div>
-                <div class="p-step">
-                    <div class="p-step-dot">4</div>
-                    <h3>Ongoing Management</h3>
-                    <p>Annual renewals reviewed proactively, utilization monitored, and plans adjusted as your team
-                        grows.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ TEASER -->
-    <section class="faq-teaser" data-ip-animate="">
-        <div class="wrap">
-            <div class="section-intro">
-                <div class="kicker">Common Questions</div>
-                <h2>Questions we hear most.</h2>
-            </div>
-            <div class="faq-accordion">
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>What is a Health Spending Account and how does it work?</span>
-                        <i class="fa-solid fa-plus faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>An HSA is a corporate account funded by the employer that employees use to pay for eligible
-                            health expenses. Contributions are a tax-deductible business expense, and claims are
-                            tax-free for the employee — making it one of the most efficient benefits tools available to
-                            small business owners.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>How do group benefits differ from individual coverage?</span>
-                        <i class="fa-solid fa-plus faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Group plans are generally easier to qualify for and less expensive per person than individual
-                            policies — but they're tied to your employment. Individual coverage stays with you
-                            regardless of where you work and can be structured with more precision for your specific
-                            health profile.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Can I offer benefits as a small business with only a few employees?</span>
-                        <i class="fa-solid fa-plus faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Yes. Many carriers offer plans starting at two or three employees. For very small businesses,
-                            a combination of individual coverage and an HSA can deliver competitive benefits at a
-                            predictable, controlled cost.</p>
-                    </div>
-                </div>
-            </div>
-            <a class="faq-link" href="faq.html">View all frequently asked questions <i
-                    class="fa-solid fa-arrow-right"></i></a>
-        </div>
-    </section>
-
-    <!-- CTA -->
-    <div id="cta-mount"></div>
+  <!-- ═══════════════════════════════════════════════════════
+     6. CTA & FOOTER
+════════════════════════════════════════════════════════ -->
+  <div id="cta-mount"></div>
     <script>
       fetch('/components/cta.html')
         .then(res => res.text())
         .then(html => document.getElementById('cta-mount').innerHTML = html)
         .catch(err => console.error('Failed to load call to action:', err));
     </script>
-
-    <div id="footer-mount"></div>
-    <script>fetch('components/footer.html').then(r => r.text()).then(h => document.getElementById('footer-mount').innerHTML = h);</script>
-    <script src="js/script.js"></script>
-    <script src="js/core-services.js"></script>
+  <!-- Footer Mount -->
+  <div id="footer-mount"></div>
+  <script>
+    fetch('/components/footer.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('footer-mount').innerHTML = html)
+      .catch(err => console.error('Failed to load footer:', err));
+  </script>
+  <!-- Scripts -->
+  <script src="/js/script.js"></script>
+  <script src="/js/account-dialog.js" defer></script>
 </body>
 
 </html>

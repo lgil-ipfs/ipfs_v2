@@ -2,213 +2,358 @@
 <html lang="en" data-wf-domain="www.iberianpacific.ca">
 
 <head>
-    <meta charset="utf-8" />
-    <title>Insurance & Individual Benefits | Iberian Pacific Financial Services</title>
-    <meta name="description"
-        content="Life, disability, critical illness, and mortgage protection — structured correctly for your situation, not off a product brochure." />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link href="https://iberianpacific.ca/insurance-and-benefits" rel="canonical" />
-    <link
-        href="/Assets/Logo-IPFS-colour.png"
-        rel="shortcut icon" type="image/x-icon" />
-    <link href="css/style.css" rel="stylesheet" />
-    <link href="css/core-services.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
-        rel="stylesheet" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <meta charset="utf-8" />
+  <title>Insurance | Iberian Pacific Financial Services</title>
+  <meta content="Independent insurance advice in Vancouver: term and permanent life, disability, critical illness, long-term care, mortgage protection and personal health and dental, compared across insurers." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <link href="https://iberianpacific.ca/insurance-benefits" rel="canonical" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="shortcut icon" type="image/x-icon" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="apple-touch-icon" />
+  <!-- Shared site CSS -->
+  <link href="/css/style.css" rel="stylesheet" />
+  <link href="/css/audience.css" rel="stylesheet" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
   <link href="/css/theme.css" rel="stylesheet" />
 </head>
 
 <body class="on-light">
-    <div id="header-mount"></div>
-    <script>
-        fetch('components/header.html').then(r => r.text()).then(h => { document.getElementById('header-mount').innerHTML = h; });
-    </script>
+  <!-- Header -->
+  <div id="header-mount"></div>
+  <script>
+    fetch('/components/header.html')
+      .then(res => res.text())
+      .then(html => {
+        document.getElementById('header-mount').innerHTML = html;
+        if (window.Webflow && window.Webflow.ready) window.Webflow.ready();
+      })
+      .catch(err => console.error('Failed to load header:', err));
+  </script>
+  <!-- 1. HERO -->
+  <section aria-labelledby="fam-title" class="ip-hero cinematic on-dark fam-hero" data-ip-animate="" style="--hero-img: url('/Assets/insurance-hero.webp'); --hero-pos: center 30%;">
+    <!-- Photo: MART PRODUCTION, Pexels (pexels.com/photo/7414939), Pexels License -->
+    <div aria-hidden="true" class="fam-hero-bg"></div>
+    <div aria-hidden="true" class="ring"></div>
+    <div class="wrap">
+      <div class="kicker">Insurance</div>
+      <h1 id="fam-title">Insurance That Protects What Matters</h1>
+      <p class="sub">From life insurance to critical illness and disability coverage, structured correctly from the start to protect your family and your plans.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Free Consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn-primary" href="https://amore.riskdx.ca/sales/quote/personal?agent=Lucas%20RodriguesoOjo&amp;ln=en" target="_blank" rel="noopener noreferrer">Get an Instant Quote<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+    </div>
+  </section>
 
-    <!-- HERO -->
-    <section class="ip-hero cinematic on-dark" aria-label="Insurance hero" data-ip-animate="">
-        <div class="bg-video" aria-hidden="true">
-            <video autoplay loop muted playsinline preload="auto">
-                <source src="https://www.pexels.com/download/video/8480199/" type="video/mp4" />
-            </video>
+  <!-- 2. WHY US -->
+  <section aria-labelledby="inv-fee-title" class="inv-fee sec-white" data-ip-animate="" id="our-approach">
+    <div class="ip-container inv-fee-grid">
+      <div>
+        <div class="ip-services-header">
+          <div class="kicker">Our Approach</div>
+          <h2 id="inv-fee-title">We don't sell policies. We build protection plans.</h2>
+          <p class="ip-lead">A policy is a product. A protection plan is the right coverage, in the right amount, structured correctly and reviewed as your life changes.</p>
         </div>
-        <div class="ring" aria-hidden="true"></div>
-        <div class="wrap">
-            <div class="kicker">Insurance &amp; Individual Benefits</div>
-            <h1>Protection built around your life, not a product brochure.</h1>
-            <p class="sub">The right coverage isn't the most expensive policy or the cheapest one. It's the one that
-                actually protects what matters — structured correctly from the start.</p>
-            <div class="cta-row">
-                <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank">Book a
-                    Conversation</a>
-                <a class="btn btn-secondary"
-                    href="https://amore.riskdx.ca/sales/quote/personal?agent=Lucas%20RodriguesoOjo&ln=en"
-                    target="_blank">Get an Instant Quote</a>
-            </div>
+      </div>
+      <ul class="inv-fee-list">
+        <li class="inv-fee-item">
+          <span class="fam-tile-icon"><i class="fa-solid fa-calculator" aria-hidden="true"></i></span>
+          <div><h3>Needs analysis first</h3><p>We work out what your family or business actually needs to be protected, not what generates the largest premium.</p></div>
+        </li>
+        <li class="inv-fee-item">
+          <span class="fam-tile-icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span>
+          <div><h3>Independent market comparison</h3><p>We compare multiple Canadian insurers to find the right terms for your health and your needs.</p></div>
+        </li>
+        <li class="inv-fee-item">
+          <span class="fam-tile-icon"><i class="fa-solid fa-rotate" aria-hidden="true"></i></span>
+          <div><h3>Reviewed as your life changes</h3><p>Coverage that made sense at 35 may need adjusting at 45. We review it with you over time.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. WHAT WE HELP WITH -->
+  <section aria-labelledby="fam-offer-title" class="ip-services fam-offer sec-cream" data-ip-animate="" id="services">
+    <div class="ip-container">
+        <div class="ip-services-header">
+          <div class="kicker">What We Cover</div>
+          <h2 id="fam-offer-title">Coverage for every part of your life.</h2>
+          <p class="ip-lead">Each type of coverage does a different job. Select any card to learn how it works.</p>
         </div>
-    </section>
+      <ul class="inv-accts">
+        <li>
+          <button type="button" class="inv-acct" data-acct="term" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-shield-heart"></i></span>
+            <span class="inv-acct-tag">Life</span>
+            <span class="inv-acct-name">Term Life Insurance</span>
+            <span class="inv-acct-short">Affordable coverage for the years your family depends on you.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Term Life Insurance</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="perm" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-infinity"></i></span>
+            <span class="inv-acct-tag">Life</span>
+            <span class="inv-acct-name">Permanent Life Insurance</span>
+            <span class="inv-acct-short">Lifelong coverage that can also build cash value.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Permanent Life Insurance</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="disability" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-briefcase-medical"></i></span>
+            <span class="inv-acct-tag">Income</span>
+            <span class="inv-acct-name">Disability Insurance</span>
+            <span class="inv-acct-short">Protect your income if illness or injury stops you working.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Disability Insurance</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="ci" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-heart-pulse"></i></span>
+            <span class="inv-acct-tag">Health</span>
+            <span class="inv-acct-name">Critical Illness Insurance</span>
+            <span class="inv-acct-short">A lump sum if you are diagnosed with a covered illness.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Critical Illness Insurance</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="ltc" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-hand-holding-medical"></i></span>
+            <span class="inv-acct-tag">Care</span>
+            <span class="inv-acct-name">Long-Term Care Insurance</span>
+            <span class="inv-acct-short">Help paying for care if you can no longer look after yourself.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Long-Term Care Insurance</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="mortgage" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-house-lock"></i></span>
+            <span class="inv-acct-tag">Home</span>
+            <span class="inv-acct-name">Mortgage Protection</span>
+            <span class="inv-acct-short">Make sure your family can keep the home.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Mortgage Protection</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="health" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-tooth"></i></span>
+            <span class="inv-acct-tag">Benefits</span>
+            <span class="inv-acct-name">Personal Health &amp; Dental</span>
+            <span class="inv-acct-short">Health and dental coverage when you do not have a group plan.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Personal Health &amp; Dental</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="declined" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-user-shield"></i></span>
+            <span class="inv-acct-tag">Specialty</span>
+            <span class="inv-acct-name">Been Declined Before?</span>
+            <span class="inv-acct-short">Coverage for complex health histories and high-risk jobs.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about Been Declined Before?</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+      </ul>
+      <div class="inv-disclaimer">
+        <p>Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. Tax treatment depends on your situation and how a policy is owned. Descriptions are summarized for educational purposes only.</p>
+      </div>
+    </div>
+  </section>
 
+  <dialog class="acct-dialog" id="acct-dialog" aria-labelledby="acct-dialog-title">
+    <button type="button" class="acct-close" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+    <div class="acct-dialog-body"></div>
+  </dialog>
+  <template id="acct-term">
+    <span class="inv-acct-tag">Life</span>
+    <h3>Term Life Insurance</h3>
+    <p>Term life insurance pays a lump sum to your beneficiaries if you die during the term. It is the most affordable way to protect your family while you have a mortgage, young children or other debts.</p>
+    <ul class="fam-quad-list">
+      <li>Common terms are 10, 20 or 30 years, or to age 65.</li>
+      <li>Premiums stay level for the term, then increase if you renew.</li>
+      <li>Many policies can be converted to permanent coverage without new medical questions.</li>
+      <li>The death benefit is generally paid tax-free.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Get Term Life Coverage<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="fam-tile-link" href="https://amore.riskdx.ca/sales/quote/personal?agent=Lucas%20RodriguesoOjo&amp;ln=en" target="_blank" rel="noopener noreferrer">Get an instant quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i><span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-perm">
+    <span class="inv-acct-tag">Life</span>
+    <h3>Permanent Life Insurance</h3>
+    <p>Permanent life insurance covers you for life, as long as premiums are paid. Whole life and universal life policies can also build cash value over time.</p>
+    <ul class="fam-quad-list">
+      <li>Often used in estate planning, for example to cover taxes on a cottage or investments.</li>
+      <li>It can be owned by a corporation as part of a business or tax strategy.</li>
+      <li>Premiums are higher than term, but the coverage does not expire.</li>
+      <li>Policy dividends and some cash values are not guaranteed, so we explain what is and what is not.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Talk About Permanent Coverage<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-disability">
+    <span class="inv-acct-tag">Income</span>
+    <h3>Disability Insurance</h3>
+    <p>Your ability to earn an income is likely your biggest asset. Disability insurance pays you a monthly benefit if illness or injury keeps you from working.</p>
+    <ul class="fam-quad-list">
+      <li>Benefits from a policy you own and pay for yourself are generally tax-free.</li>
+      <li>Group plans at work often cover only part of your income and may end if you change jobs.</li>
+      <li>Definitions of disability, waiting periods and benefit periods vary, and they matter.</li>
+      <li>Options are available for self-employed people and professionals.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Protect Your Income<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-ci">
+    <span class="inv-acct-tag">Health</span>
+    <h3>Critical Illness Insurance</h3>
+    <p>Critical illness insurance pays a lump sum if you are diagnosed with a covered condition, such as cancer, a heart attack or a stroke, and survive the waiting period.</p>
+    <ul class="fam-quad-list">
+      <li>Use the money however you need: treatment, time off work or keeping up with bills.</li>
+      <li>The benefit is generally paid tax-free.</li>
+      <li>Some policies offer a return of premium if you never claim.</li>
+      <li>Covered conditions and definitions differ between insurers.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Get Critical Illness Coverage<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-ltc">
+    <span class="inv-acct-tag">Care</span>
+    <h3>Long-Term Care Insurance</h3>
+    <p>Long-term care insurance helps pay for care at home or in a care facility if you can no longer manage everyday activities on your own because of age, illness or injury.</p>
+    <ul class="fam-quad-list">
+      <li>It protects your savings, and your family, from the cost of care.</li>
+      <li>Benefits usually start when you cannot perform a set number of daily living activities.</li>
+      <li>It is easier and less expensive to qualify when you are younger and healthy.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Talk About Long-Term Care<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-mortgage">
+    <span class="inv-acct-tag">Home</span>
+    <h3>Mortgage Protection</h3>
+    <p>Mortgage protection makes sure your mortgage can be paid off if you die, or become seriously ill or disabled, so your family can stay in the home.</p>
+    <ul class="fam-quad-list">
+      <li>Coverage you own personally stays with you, even if you change lenders.</li>
+      <li>You choose the beneficiary, and they decide how to use the money.</li>
+      <li>It can offer more flexibility than insurance arranged through your lender.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Protect Your Home<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-health">
+    <span class="inv-acct-tag">Benefits</span>
+    <h3>Personal Health &amp; Dental</h3>
+    <p>Personal health and dental plans help with costs like prescriptions, dental care, vision and paramedical services when you do not have benefits through work.</p>
+    <ul class="fam-quad-list">
+      <li>A good fit for self-employed people, early retirees and anyone between jobs.</li>
+      <li>Some plans do not require medical questions if you apply soon after leaving a group plan.</li>
+      <li>Plans range from basic to comprehensive coverage.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Find a Health Plan<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
+  <template id="acct-declined">
+    <span class="inv-acct-tag">Specialty</span>
+    <h3>Hard-to-Insure Coverage</h3>
+    <p>A decline from one insurer is not the end of the conversation. We help people the standard market struggles to cover, including complex medical histories and high-risk occupations.</p>
+    <ul class="fam-quad-list">
+      <li>We know which insurers are more flexible for different situations.</li>
+      <li>Rated or modified policies can still provide meaningful protection.</li>
+      <li>Simplified and guaranteed issue options are available when needed.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Talk to Us<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="fam-tile-link" href="/hard-to-insure.html">Learn about hard-to-insure coverage <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <p class="acct-note">Insurance products are distributed through Customplan Financial Advisors Inc. Coverage is subject to underwriting approval and to the terms, conditions and exclusions of each policy. This summary is for educational purposes only.</p>
+  </template>
 
-    <!-- COVERAGE TYPES -->
-
-    <section class="coverage-section" data-ip-animate="">
-        <div class="wrap">
-            <div class="section-intro">
-                <div class="kicker">What We Cover</div>
-                <h2>What we cover.</h2>
-                <p>Every type of coverage below serves a different purpose. We help you understand which ones apply to
-                    your situation and in what combination.</p>
-            </div>
-            <div class="coverage-grid">
-                <div class="coverage-item">
-                    <h3>Term Life Insurance</h3>
-                    <p>Affordable, straightforward coverage for a defined period. The foundation of most family
-                        protection plans.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Permanent Life Insurance</h3>
-                    <p>Lifelong coverage with cash value accumulation. Used for estate planning, corporate strategies,
-                        and long-term wealth transfer.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Disability Insurance</h3>
-                    <p>Your income is your most valuable asset. Personal disability coverage protects it if illness or
-                        injury takes you out of work.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Critical Illness Insurance</h3>
-                    <p>A tax-free lump sum if you're diagnosed with a covered condition. Covers the financial disruption
-                        a serious diagnosis creates.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Long-Term Care Insurance</h3>
-                    <p>Covers the cost of care if you're unable to care for yourself. Often overlooked until it's too
-                        late to qualify.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Mortgage Protection</h3>
-                    <p>Ensures your family keeps the home regardless of what happens to the income supporting it.</p>
-                </div>
-            </div>
+  <!-- 4. QUESTIONS -->
+  <section aria-labelledby="inv-q-title" class="inv-questions sec-white" data-ip-animate="" id="questions">
+    <div class="ip-container inv-q-grid">
+      <div>
+        <div class="ip-services-header">
+          <div class="kicker">Common Questions</div>
+          <h2 id="inv-q-title">Straight answers.</h2>
+          <p class="ip-lead">Insurance can feel complicated. Here is what people usually ask us first.</p>
         </div>
-    </section>
+        <p class="inv-q-more">Want a starting point? Try our <a href="/insurance-needs-analysis.html">Insurance Needs Analysis</a> or read our <a href="/faq.html">full FAQ</a>.</p>
+        <a class="fam-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Free Consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+      </div>
+      <div class="inv-faq">
+        <details open>
+          <summary>How much life insurance do I actually need?</summary>
+          <p>It depends on your income, debts, dependents and goals, not a generic formula like ten times your income. We run a proper needs analysis to find the amount that actually protects your family.</p>
+        </details>
+        <details>
+          <summary>What's the difference between term and permanent life insurance?</summary>
+          <p>Term insurance covers you for a set period at a lower cost, which suits income replacement while your children are young. Permanent insurance lasts your lifetime and can build cash value, which makes it useful for estate and corporate planning.</p>
+        </details>
+        <details>
+          <summary>Why do I need disability insurance if I have group benefits at work?</summary>
+          <p>Group disability plans often replace only part of your income, the benefits may be taxable, and the coverage usually ends when you leave the job. A personal policy stays with you and is designed around your occupation.</p>
+        </details>
+        <details>
+          <summary>I've been declined before. Can you still help?</summary>
+          <p>Often, yes. Different insurers assess health and occupations differently. We know where to look, and we explain your options honestly.</p>
+        </details>
+        <details>
+          <summary>Do you work with more than one insurance company?</summary>
+          <p>Yes. We compare options from multiple Canadian insurers so the recommendation fits you, not a single company.</p>
+        </details>
+        <details>
+          <summary>How often should I review my coverage?</summary>
+          <p>Whenever your life changes, such as a new home, a new child, a new job or a business, and at least every few years otherwise.</p>
+        </details>
+      </div>
+    </div>
+  </section>
 
-    <!-- HARD-TO-INSURE CALLOUT -->
-    <section class="callout-band on-dark" data-ip-animate="">
-        <div class="wrap">
-            <h2>Been declined before?</h2>
-            <p>A decline from one insurer is not the end of the conversation. We specialize in placing coverage for
-                clients the standard market struggles to accommodate — navigating rated policies, high-risk occupations,
-                and complex medical histories.</p>
-            <a href="hard-to-insure.html">Learn about our approach to hard-to-insure clients <i
-                    class="fa-solid fa-arrow-right"></i></a>
-        </div>
-    </section>
-
-    <!-- HOW WE APPROACH -->
-    <section class="approach-section" data-ip-animate="">
-        <div class="wrap">
-            <div class="approach-grid">
-                <div class="approach-left">
-                    <div class="kicker">Our Approach</div>
-                    <h2>We don't sell policies. We build protection plans.</h2>
-                    <p>The difference matters. A policy is a product. A protection plan is a deliberate structure — the
-                        right type of coverage, the right amount, owned and structured correctly, reviewed as your life
-                        evolves. We start with your situation and work backward to the solution.</p>
-                </div>
-                <div class="step-stack">
-                    <div class="step-item">
-                        <div class="step-num">1</div>
-                        <div class="step-body">
-                            <h3>Needs Analysis</h3>
-                            <p>We calculate exactly what your family or business needs to be protected — not what
-                                generates the largest premium.</p>
-                        </div>
-                    </div>
-                    <div class="step-item">
-                        <div class="step-num">2</div>
-                        <div class="step-body">
-                            <h3>Market Comparison</h3>
-                            <p>We shop across multiple insurers to find the best terms for your health profile and
-                                coverage needs.</p>
-                        </div>
-                    </div>
-                    <div class="step-item">
-                        <div class="step-num">3</div>
-                        <div class="step-body">
-                            <h3>Ongoing Review</h3>
-                            <p>Coverage that made sense at 35 may need adjustment at 45. We review proactively as your
-                                life evolves.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- FAQ TEASER -->
-    <section class="faq-teaser" data-ip-animate="">
-        <div class="wrap">
-            <div class="section-intro">
-                <div class="kicker">Common Questions</div>
-                <h2>Questions we hear most.</h2>
-            </div>
-            <div class="faq-accordion">
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>How much life insurance do I actually need?</span>
-                        <i class="fa-solid fa-plus faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>The real answer depends on your income, debts, dependents, and goals — not a generic 10x
-                            income formula. We run a proper needs analysis to find the number that actually protects
-                            your family.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>What's the difference between term and permanent life insurance?</span>
-                        <i class="fa-solid fa-plus faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Term insurance covers you for a set period at a lower cost — ideal for income replacement
-                            while dependents are young. Permanent insurance lasts your lifetime and builds cash value,
-                            making it a tool for estate planning and corporate strategies.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>Why do I need disability insurance if I have group benefits at work?</span>
-                        <i class="fa-solid fa-plus faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>Most group disability plans replace 60–70% of gross income, are taxable, and end if you
-                            change jobs. A personal disability policy stays with you, replaces more of your take-home
-                            income, and is designed around your specific occupation.</p>
-                    </div>
-                </div>
-            </div>
-            <a class="faq-link" href="faq.html">View all frequently asked questions <i
-                    class="fa-solid fa-arrow-right"></i></a>
-        </div>
-    </section>
-
-    <!-- CTA -->
-    <div id="cta-mount"></div>
+  <!-- ═══════════════════════════════════════════════════════
+     6. CTA & FOOTER
+════════════════════════════════════════════════════════ -->
+  <div id="cta-mount"></div>
     <script>
       fetch('/components/cta.html')
         .then(res => res.text())
         .then(html => document.getElementById('cta-mount').innerHTML = html)
         .catch(err => console.error('Failed to load call to action:', err));
     </script>
-
-    <div id="footer-mount"></div>
-    <script>fetch('components/footer.html').then(r => r.text()).then(h => document.getElementById('footer-mount').innerHTML = h);</script>
-    <script src="js/script.js"></script>
-    <script src="js/core-services.js"></script>
+  <!-- Footer Mount -->
+  <div id="footer-mount"></div>
+  <script>
+    fetch('/components/footer.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('footer-mount').innerHTML = html)
+      .catch(err => console.error('Failed to load footer:', err));
+  </script>
+  <!-- Scripts -->
+  <script src="/js/script.js"></script>
+  <script src="/js/account-dialog.js" defer></script>
 </body>
 
 </html>
