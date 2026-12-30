@@ -56,12 +56,12 @@
   var steps = house.querySelector('.fh-steps');
   var q = function (c) { return house.querySelector(c); };
   var rows = {
-    asset: [q('.fh-retire'), q('.fh-retire')],
-    risk: [q('.fh-protect'), q('.fh-protect')],
+    asset: [q('.fh-nonreg'), q('.fh-edu')],
+    risk: [q('.fh-will'), q('.fh-debt')],
     1: [q('.fh-emerg'), q('.fh-spend')],
-    2: [q('.fh-protect'), q('.fh-protect')],
-    3: [q('.fh-retire'), q('.fh-retire')],
-    4: [q('.fh-nonreg'), q('.fh-nonreg')]
+    2: [q('.fh-will'), q('.fh-debt')],
+    3: [q('.fh-nonreg'), q('.fh-edu')],
+    4: [q('.fh-legacy'), q('.fh-perm')]
   };
   var wide = window.matchMedia('(min-width: 901px)');
 

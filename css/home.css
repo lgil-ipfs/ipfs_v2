@@ -395,14 +395,18 @@
   grid-column: 2;
   grid-row: 2 / 4;
   display: grid;
-  grid-template-columns: repeat(6, 1fr);
+  grid-template-columns: 1fr 1fr;
   grid-template-areas:
-    "nonreg  nonreg  legacy  legacy  perm    perm"
-    "retire  retire  retire  edu     edu     edu"
-    "protect protect debt    debt    will    will"
-    "emerg   emerg   emerg   emerg   emerg   emerg"
-    "spend   spend   spend   spend   spend   spend";
-  grid-auto-rows: minmax(66px, auto);
+    "legacy  legacy"
+    "perm    perm"
+    "nonreg  nonreg"
+    "retire  disab"
+    "retire  edu"
+    "protect will"
+    "protect debt"
+    "emerg   emerg"
+    "spend   spend";
+  grid-auto-rows: minmax(60px, auto);
   gap: var(--fh-gap);
   padding: var(--fh-gap);
   background: var(--cream);
@@ -437,17 +441,18 @@
   z-index: 2;
 }
 
-/* Blocks, same three strengths as the wheel */
-.fh-nonreg  { grid-area: nonreg;  background: var(--fh-t72); }
+/* Blocks, same three strengths as the wheel; neighbours always differ */
 .fh-legacy  { grid-area: legacy;  background: var(--maroon); }
 .fh-perm    { grid-area: perm;    background: var(--fh-t85); }
-.fh-retire  { grid-area: retire;  background: var(--fh-t85); min-height: 96px; }
-.fh-edu     { grid-area: edu;     background: var(--fh-t72); min-height: 96px; }
-.fh-protect { grid-area: protect; background: var(--fh-t72); min-height: 112px; }
-.fh-debt    { grid-area: debt;    background: var(--maroon); min-height: 112px; }
-.fh-will    { grid-area: will;    background: var(--fh-t85); min-height: 112px; }
-.fh-emerg   { grid-area: emerg;   background: var(--fh-t85); }
-.fh-spend   { grid-area: spend;   background: var(--maroon); font-size: 19px; font-weight: 700; min-height: 70px; }
+.fh-nonreg  { grid-area: nonreg;  background: var(--fh-t72); }
+.fh-retire  { grid-area: retire;  background: var(--maroon); }
+.fh-disab   { grid-area: disab;   background: var(--fh-t85); }
+.fh-edu     { grid-area: edu;     background: var(--fh-t72); }
+.fh-protect { grid-area: protect; background: var(--fh-t85); }
+.fh-will    { grid-area: will;    background: var(--maroon); }
+.fh-debt    { grid-area: debt;    background: var(--fh-t72); }
+.fh-emerg   { grid-area: emerg;   background: var(--maroon); }
+.fh-spend   { grid-area: spend;   background: var(--fh-t85); font-size: 19px; font-weight: 700; min-height: 70px; }
 
 /* Steps on the right, read from the bottom up. The script lines each
    step up with its level of the house; without it they simply stack. */
@@ -614,7 +619,6 @@
   .fin-house { grid-template-columns: 28px minmax(0, 1fr); column-gap: 6px; --fh-gap: 4px; }
   .fh-block { font-size: 13.5px; padding: 8px; }
   .fh-spend { font-size: 15px; }
-  .fh-retire, .fh-edu, .fh-protect, .fh-debt, .fh-will { min-height: 80px; }
   .fh-body { grid-auto-rows: minmax(58px, auto); }
   .fh-roof { aspect-ratio: 1000 / 420; }
   .fh-crest { gap: 5px; top: 64%; }
