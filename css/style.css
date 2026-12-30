@@ -3658,9 +3658,6 @@ section.ip-cta.v4 h3 { text-shadow: none !important; }
   .ip-cta .btn { white-space: normal; text-align: center; }
 }
 
-/* Header: white links on the dark bar on every page. The scrolled
-   (white) bar keeps its dark links, where white would be unreadable. */
-.ip-header .mainbar:not(.scrolled) .nav > li > a { color: #FFFFFF; }
 
 /* ── Shared bottom call to action (components/cta.html) ── */
 .home-contact {
@@ -3691,4 +3688,71 @@ section.ip-cta.v4 h3 { text-shadow: none !important; }
   aspect-ratio: 4 / 3;
   object-fit: cover;
   border-radius: var(--radius);
+}
+
+/* ── Header: white bar on every page ───────────────────────
+   Brand black text, buttons follow the white-background rules
+   (maroon fill, or white with a maroon outline). The red top bar
+   stays visible while scrolling. */
+#header-mount { top: 0; }
+
+/* Some pages wrap #header-mount in a .w-nav block that is only as tall
+   as the header, which stops it sticking. Make that wrapper stick. */
+.w-nav:has(#header-mount) {
+  position: sticky;
+  top: 0;
+  z-index: 2000;
+}
+
+.ip-header .mainbar,
+.ip-header .mainbar.scrolled {
+  background: #FFFFFF !important;
+  border-bottom: 1px solid rgba(19, 0, 0, .08);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, .05) !important;
+}
+
+.ip-header .brand span,
+.ip-header .mainbar .brand span,
+.mainbar.scrolled .brand span { color: var(--black) !important; }
+
+.ip-header .nav > li > a,
+.ip-header .nav > li:hover > a,
+.mainbar.scrolled .nav > li > a { color: var(--black) !important; }
+
+.ip-header .hamburger { border-color: rgba(19, 0, 0, .25); }
+.ip-header .hamburger:hover { border-color: var(--black); }
+.ip-header .hamburger span.text { color: var(--black) !important; }
+.ip-header .burger-icon span { background: var(--black) !important; }
+
+:is(.on-light, .on-dark, #x#x#x#x) .ip-header .header-actions .cta:first-child,
+.ip-header .header-actions .cta:first-child {
+  background: var(--maroon) !important;
+  border: 1.5px solid var(--maroon) !important;
+  color: #FFFFFF !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+:is(.on-light, .on-dark, #x#x#x#x) .ip-header .header-actions .cta:first-child:hover,
+.ip-header .header-actions .cta:first-child:hover {
+  background: var(--maroon-deep) !important;
+  border-color: var(--maroon-deep) !important;
+}
+
+.ip-header .header-actions .cta:last-child {
+  background: #FFFFFF !important;
+  color: var(--maroon) !important;
+  border: 1.5px solid var(--maroon) !important;
+}
+
+.ip-header .header-actions .cta:last-child:hover {
+  background: var(--cream) !important;
+  color: var(--maroon) !important;
+}
+
+.ip-header .cta:focus-visible,
+.ip-header .nav > li > a:focus-visible,
+.ip-header .hamburger:focus-visible {
+  outline: 2px solid var(--maroon);
+  outline-offset: 3px;
 }

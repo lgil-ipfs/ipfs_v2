@@ -31,8 +31,8 @@
 /* 2. SEARCH & FILTERS */
 .insights-controls {
     position: sticky;
-    top: 78px;
-    /* Sticks precisely below the sticky header when scrolled (78px height) */
+    top: calc(78px + var(--nav-top-h));
+    /* Sticks below the sticky header (red top bar + 78px white bar) */
     background: #FFF;
     z-index: 1000;
     padding: 15px 0;
