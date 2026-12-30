@@ -288,10 +288,16 @@
           <div class="fin-house">
             <div class="fh-roof" aria-hidden="true">
               <svg viewBox="0 0 1000 300" preserveAspectRatio="none" focusable="false">
-                <rect class="fh-chimney" x="130" y="70" width="64" height="140" />
-                <rect class="fh-chimney-cap" x="119" y="58" width="86" height="20" />
+                <defs>
+                  <linearGradient id="fh-roof-grad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" style="stop-color: var(--maroon)" />
+                    <stop offset="1" style="stop-color: color-mix(in srgb, var(--maroon) 70%, var(--black))" />
+                  </linearGradient>
+                </defs>
+                <rect class="fh-chimney" x="760" y="62" width="52" height="150" />
+                <rect class="fh-chimney-cap" x="750" y="54" width="72" height="12" />
                 <polygon class="fh-roof-shape" points="500,0 1000,300 0,300" />
-                <polygon class="fh-roof-trim" points="500,0 1000,300 975,300 500,20 25,300 0,300" />
+                <polygon class="fh-roof-trim" points="500,0 1000,300 976,300 500,16 24,300 0,300" />
               </svg>
               <div class="fh-crest">
                 <span class="fh-badge"><img src="/Assets/Logo-IPFS-colour.png" alt="" width="44" height="44" /></span>
