@@ -4,7 +4,7 @@
 <head>
     <meta charset="utf-8" />
     <title>Contact Us | Iberian Pacific Financial Services</title>
-    <meta content="Connect with Iberian Pacific to simplify your financial complexity." name="description" />
+    <meta content="Contact Iberian Pacific in downtown Vancouver. Book a free consultation, call 604-916-8819, email info@iberianpacific.ca or visit us at 1090 West Georgia Street, Suite 1160." name="description" />
     <meta content="width=device-width, initial-scale=1" name="viewport" />
     <link href="https://iberianpacific.ca/contact" rel="canonical" />
     <link
@@ -22,64 +22,6 @@
         rel="stylesheet" />
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
 
-    <style>
-        /* ── Form state styles ── */
-        .form-success,
-        .form-error {
-            display: none;
-            padding: 1rem 1.4rem;
-            border-radius: 6px;
-            font-size: 0.9rem;
-            margin-bottom: 1.2rem;
-            line-height: 1.5;
-        }
-
-        .form-success {
-            background: #f0faf4;
-            border: 1px solid #a3d9b1;
-            color: #1e5c34;
-        }
-
-        .form-error {
-            background: #fdf3f3;
-            border: 1px solid #e8a9a9;
-            color: #7a1414;
-        }
-
-        .form-success.visible,
-        .form-error.visible {
-            display: block;
-        }
-
-        /* Button loading state */
-        .btn-primary[disabled] {
-            opacity: 0.65;
-            cursor: not-allowed;
-            pointer-events: none;
-        }
-
-        .btn-primary .btn-spinner {
-            display: none;
-            width: 14px;
-            height: 14px;
-            border: 2px solid rgba(255, 255, 255, 0.4);
-            border-top-color: #fff;
-            border-radius: 50%;
-            animation: spin 0.7s linear infinite;
-            margin-right: 0.5rem;
-            vertical-align: middle;
-        }
-
-        .btn-primary.loading .btn-spinner {
-            display: inline-block;
-        }
-
-        @keyframes spin {
-            to {
-                transform: rotate(360deg);
-            }
-        }
-    </style>
   <link href="/css/theme.css" rel="stylesheet" />
 </head>
 
@@ -95,112 +37,173 @@
             });
     </script>
 
+    <main id="main">
     <!-- 1. HERO -->
-    <section class="contact-hero" data-ip-animate="">
-        <div class="wrap">
-            <span class="kicker">Get in Touch</span>
-            <h1>Let's start the conversation.</h1>
-            <p>Whether you're ready to optimize your corporate structure or just have a question about your portfolio,
-                we're here to help.</p>
+    <section class="ct-hero" aria-labelledby="ct-title">
+        <div class="wrap ct-hero-grid">
+            <div class="ct-hero-text">
+                <span class="kicker">Get in Touch</span>
+                <h1 id="ct-title">Let's start the conversation.</h1>
+                <p class="ct-lead">Whether you're planning for your family, your corporation or your retirement, or you
+                    just have a question about your portfolio, we're here to help. The first conversation is
+                    complimentary.</p>
+                <div class="ct-actions">
+                    <a class="ct-btn" href="https://cal.com/iberian-pacific" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-regular fa-calendar" aria-hidden="true"></i> Book a Free Consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+                    <a class="ct-btn ct-btn-outline" href="tel:+16049168819">
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i> Call 604-916-8819</a>
+                </div>
+            </div>
+            <figure class="ct-hero-media">
+                <!-- Photo: Luke Lawreszuk, Pexels (pexels.com/photo/29072584), Pexels License -->
+                <img src="/Assets/vancouver-mountains.webp" width="1400" height="935"
+                    alt="Downtown Vancouver skyline with the North Shore mountains behind it" />
+                <figcaption class="ct-hero-badge">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <span><strong>Downtown Vancouver</strong> 1090 West Georgia Street</span>
+                </figcaption>
+            </figure>
         </div>
     </section>
 
-    <!-- 2. CONTACT MAIN -->
-    <section class="contact-main">
+    <!-- 2. WAYS TO REACH US -->
+    <section class="ct-ways" aria-labelledby="ct-ways-title">
         <div class="wrap">
-            <div class="contact-grid">
+            <h2 id="ct-ways-title" class="visually-hidden">Ways to reach us</h2>
+            <ul class="ct-ways-grid">
+                <li class="ct-way">
+                    <span class="ct-way-icon"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i></span>
+                    <h3>Book a consultation</h3>
+                    <p>A relaxed 20 to 30 minute chat about your picture and goals, at a time that suits you.</p>
+                    <a href="https://cal.com/iberian-pacific" target="_blank" rel="noopener noreferrer">Choose a time<span class="visually-hidden"> (opens in a new tab)</span></a>
+                </li>
+                <li class="ct-way">
+                    <span class="ct-way-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+                    <h3>Call us</h3>
+                    <p>Speak with our team directly.</p>
+                    <a href="tel:+16049168819">604-916-8819</a>
+                </li>
+                <li class="ct-way">
+                    <span class="ct-way-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+                    <h3>Email us</h3>
+                    <p>Send us a note and we'll reply within one business day.</p>
+                    <a href="mailto:info@iberianpacific.ca">info@iberianpacific.ca</a>
+                </li>
+                <li class="ct-way">
+                    <span class="ct-way-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+                    <h3>Visit us</h3>
+                    <p>1090 West Georgia Street, Suite 1160<br />Vancouver, BC V6E 3V7</p>
+                    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=1090+West+Georgia+Street+Vancouver+BC+V6E+3V7" target="_blank" rel="noopener noreferrer">Get directions<span class="visually-hidden"> (opens Google Maps in a new tab)</span></a>
+                </li>
+            </ul>
+        </div>
+    </section>
 
-                <!-- Left: Info -->
-                <div class="contact-info" data-ip-animate="">
-                    <div class="contact-item">
-                        <div class="icon"><i class="fa-solid fa-phone"></i></div>
-                        <div>
-                            <h3>Call Us</h3>
-                            <a href="tel:+16049168819">(604) 916-8819</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="icon"><i class="fa-solid fa-envelope"></i></div>
-                        <div>
-                            <h3>Email Us</h3>
-                            <a href="mailto:info@iberianpacific.ca">info@iberianpacific.ca</a>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
-                        <div>
-                            <h3>Location</h3>
-                            <p>1090 West Georgia, Suite 1160<br>Vancouver, BC V6E 3V7</p>
-                        </div>
-                    </div>
-                    <div class="contact-item">
-                        <div class="icon"><i class="fa-solid fa-hashtag"></i></div>
-                        <div>
-                            <h3>Follow Us</h3>
-                            <div class="social-links">
-                                <a href="https://www.linkedin.com/company/iberian-pacific/" class="social-btn"
-                                    target="_blank"><i class="fa-brands fa-linkedin-in"></i></a>
-                            </div>
-                        </div>
-                    </div>
+    <!-- 3. FORM + DETAILS -->
+    <section class="ct-main" aria-labelledby="ct-form-title">
+        <div class="wrap ct-main-grid">
+            <div class="ct-form-card">
+                <h2 id="ct-form-title">Send us a message</h2>
+                <p class="ct-form-intro">Tell us a little about what you're looking for and we'll get back to you within
+                    one business day.</p>
+
+                <div class="form-success" id="form-success" role="status">
+                    <strong>Message received.</strong> We'll be in touch within one business day.
+                </div>
+                <div class="form-error" id="form-error" role="alert">
+                    Something went wrong. Please try again or email us directly at <a
+                        href="mailto:info@iberianpacific.ca">info@iberianpacific.ca</a>.
                 </div>
 
-                <!-- Right: Form -->
-                <div class="contact-form-card" data-ip-animate="">
-
-                    <div class="form-success" id="form-success">
-                        <strong>Message received.</strong> We'll be in touch within one business day.
-                    </div>
-                    <div class="form-error" id="form-error">
-                        Something went wrong. Please try again or email us directly at <a
-                            href="mailto:info@iberianpacific.ca">info@iberianpacific.ca</a>.
-                    </div>
-
-                    <form id="contact-form" action="https://formspree.io/f/mojkvzry" method="POST" novalidate>
+                <form id="contact-form" action="https://formspree.io/f/mojkvzry" method="POST" novalidate>
+                    <div class="ct-row">
                         <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" name="name" placeholder="E.g. John Doe" required>
+                            <label for="name">Full name <span class="ct-req">(required)</span></label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
                         </div>
                         <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" name="email" placeholder="E.g. john@company.com" required>
+                            <label for="email">Email address <span class="ct-req">(required)</span></label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </div>
+                    </div>
+                    <div class="ct-row">
+                        <div class="form-group">
+                            <label for="phone">Phone <span class="ct-opt">(optional)</span></label>
+                            <input type="tel" id="phone" name="phone" autocomplete="tel">
                         </div>
                         <div class="form-group">
                             <label for="category">How can we help?</label>
                             <select id="category" name="category">
-                                <option value="general">General Inquiry</option>
-                                <option value="business">Business Owner Strategy</option>
-                                <option value="professional">Incorporated Professional</option>
-                                <option value="family">Individual & Family Planning</option>
+                                <option value="general">General inquiry</option>
+                                <option value="investments">Investments</option>
+                                <option value="insurance">Insurance</option>
+                                <option value="business">Business owner planning</option>
+                                <option value="professional">Incorporated professional</option>
+                                <option value="family">Individual &amp; family planning</option>
+                                <option value="literacy">Financial literacy sessions</option>
                                 <option value="other">Other</option>
                             </select>
                         </div>
-                        <div class="form-group">
-                            <label for="message">Your Message</label>
-                            <textarea id="message" name="message" rows="5"
-                                placeholder="Tell us a bit about your situation..." required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary" id="submit-btn">
-                            <span class="btn-spinner"></span>
-                            <span class="btn-label">Send Message</span>
-                        </button>
-                    </form>
-                </div>
-
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your message <span class="ct-req">(required)</span></label>
+                        <textarea id="message" name="message" rows="5"
+                            placeholder="Tell us a bit about your situation" required></textarea>
+                    </div>
+                    <button type="submit" class="ct-btn ct-submit" id="submit-btn">
+                        <span class="btn-spinner" aria-hidden="true"></span>
+                        <span class="btn-label">Send Message</span>
+                    </button>
+                    <p class="ct-privacy">Please don't include account numbers or other sensitive details. See our
+                        <a href="/privacy.html">privacy policy</a>.</p>
+                </form>
             </div>
+
+            <aside class="ct-side" aria-label="More ways we can help">
+                <div class="ct-panel">
+                    <h2>What happens next</h2>
+                    <ol class="ct-steps">
+                        <li><strong>We reply</strong> within one business day.</li>
+                        <li><strong>A short first conversation</strong> about your picture and goals, at no cost.</li>
+                        <li><strong>A clear plan</strong>, with your options explained in plain language.</li>
+                    </ol>
+                </div>
+                <div class="ct-panel">
+                    <h2>Already a client?</h2>
+                    <p>View your accounts any time through the Monarch client portal.</p>
+                    <a class="ct-link" href="https://www.monarchsystems.online/myportfolio/" target="_blank" rel="noopener noreferrer">Monarch Client Login<span class="visually-hidden"> (opens in a new tab)</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+                </div>
+                <div class="ct-panel">
+                    <h2>Looking for something else?</h2>
+                    <ul class="ct-quick">
+                        <li><a href="/faq.html">Frequently asked questions</a></li>
+                        <li><a href="/resources.html">Client resources and calculators</a></li>
+                        <li><a href="/our-team.html">Meet our team</a></li>
+                        <li><a href="https://www.linkedin.com/company/iberian-pacific/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> Follow us on LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a></li>
+                    </ul>
+                </div>
+            </aside>
         </div>
     </section>
 
-    <!-- 3. CTA & BOOKING -->
-    <div id="book">
-    <div id="cta-mount"></div>
-    <script>
-      fetch('/components/cta.html')
-        .then(res => res.text())
-        .then(html => document.getElementById('cta-mount').innerHTML = html)
-        .catch(err => console.error('Failed to load call to action:', err));
-    </script>
-    </div>
+    <!-- 4. MAP -->
+    <section class="ct-map" aria-labelledby="ct-map-title">
+        <div class="wrap">
+            <div class="ct-map-head">
+                <div>
+                    <span class="kicker">Our Office</span>
+                    <h2 id="ct-map-title">Find us in downtown Vancouver</h2>
+                </div>
+                <address>1090 West Georgia Street, Suite 1160<br />Vancouver, BC V6E 3V7</address>
+            </div>
+            <div class="ct-map-frame">
+                <iframe title="Map showing Iberian Pacific at 1090 West Georgia Street, Vancouver"
+                    src="https://www.google.com/maps?q=1090+West+Georgia+Street,+Vancouver,+BC+V6E+3V7&amp;output=embed"
+                    loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+    </main>
 
     <!-- Footer Mount -->
     <div id="footer-mount"></div>
