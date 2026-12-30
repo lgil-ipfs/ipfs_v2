@@ -785,3 +785,67 @@
   .inv-accts { grid-template-columns: 1fr; }
   .acct-dialog { padding: 32px 22px 22px; }
 }
+
+/* RDSP explainer: four visible steps */
+.rdsp-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+  counter-reset: rstep;
+}
+.rdsp-step {
+  counter-increment: rstep;
+  background: #FFFFFF;
+  border: 1px solid var(--cream-mid);
+  border-top: 4px solid var(--maroon);
+  border-radius: var(--radius-sm);
+  padding: 30px 28px 26px;
+}
+.rdsp-step-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.rdsp-step-head::before {
+  content: counter(rstep);
+  flex-shrink: 0;
+  width: 40px; height: 40px; border-radius: 50%;
+  display: grid; place-items: center;
+  background: var(--maroon); color: #FFFFFF;
+  font: 700 16px/1 var(--font-body);
+}
+.rdsp-step h3 { font-size: 1.35rem !important; line-height: 1.25 !important; margin: 0; }
+.rdsp-step p { font-size: 15.5px; line-height: 1.65 !important; margin: 0 0 14px; }
+.rdsp-step .fam-quad-list { margin: 0 0 4px; }
+.rdsp-step .fam-quad-list li { font-size: 15px; }
+.rdsp-table { width: 100%; border-collapse: collapse; margin: 4px 0 16px; font-size: 14.5px; }
+.rdsp-table caption { text-align: left; font: 700 12px/1.4 var(--font-body); letter-spacing: .12em; text-transform: uppercase; color: var(--dark-red); padding-bottom: 8px; }
+.rdsp-table th, .rdsp-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid var(--cream-mid); vertical-align: top; }
+.rdsp-table thead th { background: var(--cream); font-weight: 700; color: var(--black); }
+.rdsp-example {
+  background: var(--gold-pale);
+  border-left: 4px solid var(--gold);
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin: 0 0 14px;
+  font-size: 15px !important;
+}
+
+/* Closing call to action */
+.rdsp-cta { background: var(--cream); padding: 80px 0; text-align: center; }
+.rdsp-cta .ip-services-header { margin: 0 auto 28px; max-width: 720px; text-align: center; }
+.rdsp-cta .ip-services-header .kicker { justify-content: center; }
+.rdsp-cta .fam-btn { font-size: 16px; padding: 16px 34px; }
+
+@media (min-width: 901px) {
+  .rdsp-steps { align-items: start; grid-template-rows: auto 1fr auto; }
+  .rdsp-step:nth-child(1) { grid-column: 1; grid-row: 1; }
+  .rdsp-step:nth-child(2) { grid-column: 2; grid-row: 1 / span 2; }
+  .rdsp-step:nth-child(3) { grid-column: 1; grid-row: 2; }
+  .rdsp-step:nth-child(4) { grid-column: 1 / -1; grid-row: 3; }
+}
+@media (max-width: 900px) { .rdsp-steps { grid-template-columns: 1fr; } }
+@media (max-width: 620px) {
+  .rdsp-step { padding: 24px 20px 20px; }
+  .rdsp-table th, .rdsp-table td { padding: 8px; }
+  .rdsp-cta { padding: 60px 0; }
+}
