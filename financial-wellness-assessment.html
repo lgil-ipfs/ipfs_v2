@@ -2,299 +2,231 @@
 <html lang="en" data-wf-domain="www.iberianpacific.ca">
 
 <head>
-    <meta charset="utf-8" />
-    <title>Financial Wellness Assessment | Iberian Pacific Financial Services</title>
-    <meta name="description"
-        content="A complimentary, CFP-aligned financial wellness assessment from Iberian Pacific. Discover your wellness score, investor profile, and a personalized action plan in under 7 minutes." />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link href="https://iberianpacific.ca/financial-wellness-assessment" rel="canonical" />
-    <link
-        href="/Assets/Logo-IPFS-colour.png"
-        rel="shortcut icon" type="image/x-icon" />
-    <link
-        href="/Assets/Logo-IPFS-colour.png"
-        rel="apple-touch-icon" />
-    <link href="css/style.css" rel="stylesheet" />
-    <link href="css/financial-wellness-assessment.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
-        rel="stylesheet" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <meta charset="utf-8" />
+  <title>Financial Wellness Assessment | Iberian Pacific Financial Services</title>
+  <meta content="A free, CFP-aligned financial wellness assessment from Iberian Pacific. Get your wellness score, investor profile and a personal action plan in under 7 minutes." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <link href="https://iberianpacific.ca/financial-wellness-assessment" rel="canonical" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="shortcut icon" type="image/x-icon" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="apple-touch-icon" />
+  <!-- Shared site CSS -->
+  <link href="/css/style.css" rel="stylesheet" />
+  <link href="/css/audience.css" rel="stylesheet" />
+  <link href="/css/financial-wellness-assessment.css" rel="stylesheet" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
   <link href="/css/theme.css" rel="stylesheet" />
 </head>
 
 <body class="on-light">
-    <!-- Header -->
-    <div id="header-mount"></div>
-    <script>
-        fetch('components/header.html')
-            .then(r => r.text())
-            .then(h => { document.getElementById('header-mount').innerHTML = h; })
-            .catch(e => console.error('Error loading header:', e));
-    </script>
+  <!-- Header -->
+  <div id="header-mount"></div>
+  <script>
+    fetch('/components/header.html')
+      .then(res => res.text())
+      .then(html => {
+        document.getElementById('header-mount').innerHTML = html;
+        if (window.Webflow && window.Webflow.ready) window.Webflow.ready();
+      })
+      .catch(err => console.error('Failed to load header:', err));
+  </script>
+  <!-- 1. HERO -->
+  <section aria-labelledby="fam-title" class="ip-hero cinematic on-dark fam-hero" data-ip-animate="" style="--hero-img: url('/Assets/vancouver-mountains.webp'); --hero-pos: center 55%;">
+    <div aria-hidden="true" class="fam-hero-bg"></div>
+    <div aria-hidden="true" class="ring"></div>
+    <div class="wrap">
+      <div class="kicker">Financial Wellness Assessment</div>
+      <h1 id="fam-title">Know Where You Stand</h1>
+      <p class="sub">Answer 25 questions across five areas of your financial life and get your wellness score, investor profile and a personal action plan.</p>
+      <ul class="fwa-facts" aria-label="About this assessment">
+        <li><i class="fa-solid fa-list-check" aria-hidden="true"></i>25 questions</li>
+        <li><i class="fa-solid fa-clock" aria-hidden="true"></i>Under 7 minutes</li>
+        <li><i class="fa-solid fa-lock" aria-hidden="true"></i>100% private</li>
+        <li><i class="fa-solid fa-tag" aria-hidden="true"></i>Free</li>
+      </ul>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#fwa-assessment">Start the Assessment</a>
+      </div>
+    </div>
+  </section>
 
-    <!-- HERO -->
-    <section class="ip-hero cinematic on-dark" aria-label="Financial Wellness Assessment hero" data-ip-animate="">
-        <div class="bg-video" aria-hidden="true">
-            <video autoplay loop muted playsinline preload="auto">
-                <source src="https://www.pexels.com/download/video/3129957/" type="video/mp4" />
-            </video>
+  <!-- 2. ASSESSMENT -->
+  <section aria-label="Assessment" class="sec-cream fwa" id="fwa-assessment">
+    <div class="ip-container">
+      <div class="fwa-app" id="assessment-anchor">
+
+        <ol class="fwa-steps" id="section-progress" aria-label="Assessment sections">
+          <li class="step-item"><span class="step-circle" id="step-0" aria-hidden="true">1</span><span class="step-label" id="step-label-0">Cash Flow</span><span class="step-connector" id="connector-0" aria-hidden="true"></span></li>
+          <li class="step-item"><span class="step-circle" id="step-1" aria-hidden="true">2</span><span class="step-label" id="step-label-1">Debt &amp; Credit</span><span class="step-connector" id="connector-1" aria-hidden="true"></span></li>
+          <li class="step-item"><span class="step-circle" id="step-2" aria-hidden="true">3</span><span class="step-label" id="step-label-2">Savings</span><span class="step-connector" id="connector-2" aria-hidden="true"></span></li>
+          <li class="step-item"><span class="step-circle" id="step-3" aria-hidden="true">4</span><span class="step-label" id="step-label-3">Goals</span><span class="step-connector" id="connector-3" aria-hidden="true"></span></li>
+          <li class="step-item"><span class="step-circle" id="step-4" aria-hidden="true">5</span><span class="step-label" id="step-label-4">Mindset</span></li>
+        </ol>
+
+        <!-- Intro -->
+        <div id="screen-intro" class="assessment-screen active">
+          <div class="fwa-card fwa-center">
+            <div class="kicker">Free and Private</div>
+            <h2 tabindex="-1">Your Financial Wellness Assessment</h2>
+            <p class="fwa-lead">Honest answers give the most useful results. The questions cover budgeting, borrowing, saving and investing, planning ahead, and how money makes you feel. No personal information is required.</p>
+            <ul class="fwa-modules" aria-label="The five areas">
+              <li><span class="fwa-mod-icon" aria-hidden="true"><i class="fa-solid fa-wallet"></i></span><span>Cash Flow &amp; Budgeting</span></li>
+              <li><span class="fwa-mod-icon" aria-hidden="true"><i class="fa-solid fa-credit-card"></i></span><span>Debt &amp; Credit</span></li>
+              <li><span class="fwa-mod-icon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></span><span>Savings &amp; Investing</span></li>
+              <li><span class="fwa-mod-icon" aria-hidden="true"><i class="fa-solid fa-bullseye"></i></span><span>Financial Goals</span></li>
+              <li><span class="fwa-mod-icon" aria-hidden="true"><i class="fa-solid fa-brain"></i></span><span>Money Mindset</span></li>
+            </ul>
+            <button class="fam-btn" id="start-btn" type="button">Start the Assessment <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            <p class="intro-meta"><i class="fa-solid fa-lock" aria-hidden="true"></i> Your answers stay in your browser. No account required.</p>
+          </div>
         </div>
-        <div class="ring" aria-hidden="true"></div>
-        <div class="wrap">
-            <div class="kicker">Interactive Tool</div>
-            <h1>Know Where You Stand.</h1>
-            <p class="sub">A complimentary assessment that evaluates your financial health across 5 key areas and gives you a personalized action plan, grounded in the same CFP-aligned framework our advisors use with clients.</p>
-            <div class="assessment-features">
-                <span class="assessment-feature-pill">5 Key Areas</span>
-                <span class="assessment-feature-pill">25 Questions</span>
-                <span class="assessment-feature-pill">Under 7 Minutes</span>
-                <span class="assessment-feature-pill">100% Private</span>
-                <span class="assessment-feature-pill">No Cost</span>
-            </div>
+
+        <!-- Section intro -->
+        <div id="screen-section-intro" class="assessment-screen">
+          <div class="fwa-card fwa-center">
+            <div class="section-badge" id="si-badge">Section 1 of 5</div>
+            <h2 id="si-title" tabindex="-1">Cash Flow &amp; Budgeting</h2>
+            <p class="fwa-lead" id="si-description">We will start with how you manage your day-to-day money, the foundation of financial wellness.</p>
+            <button class="fam-btn" id="begin-section-btn" type="button">Begin This Section <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+          </div>
         </div>
-    </section>
 
-    <!-- ASSESSMENT APP -->
-    <section class="tool-section" id="fwa-assessment">
-        <div class="wrap" id="assessment-anchor">
-
-            <!-- Section Progress Stepper -->
-            <div class="section-progress" id="section-progress">
-                <div class="step-item">
-                    <div class="step-circle" id="step-0">1</div>
-                    <div class="step-label" id="step-label-0">Cash Flow</div>
-                </div>
-                <div class="step-connector" id="connector-0"></div>
-                <div class="step-item">
-                    <div class="step-circle" id="step-1">2</div>
-                    <div class="step-label" id="step-label-1">Debt &amp; Credit</div>
-                </div>
-                <div class="step-connector" id="connector-1"></div>
-                <div class="step-item">
-                    <div class="step-circle" id="step-2">3</div>
-                    <div class="step-label" id="step-label-2">Savings</div>
-                </div>
-                <div class="step-connector" id="connector-2"></div>
-                <div class="step-item">
-                    <div class="step-circle" id="step-3">4</div>
-                    <div class="step-label" id="step-label-3">Goals</div>
-                </div>
-                <div class="step-connector" id="connector-3"></div>
-                <div class="step-item">
-                    <div class="step-circle" id="step-4">5</div>
-                    <div class="step-label" id="step-label-4">Mindset</div>
-                </div>
+        <!-- Question -->
+        <div id="screen-question" class="assessment-screen">
+          <div class="fwa-card question-card">
+            <div class="question-meta">
+              <span class="question-section-badge" id="q-section-badge">Cash Flow &amp; Budgeting</span>
+              <span class="question-counter" id="q-counter">Question 1 of 5</span>
             </div>
-
-            <!-- Screen: Intro -->
-            <div id="screen-intro" class="assessment-screen active">
-                <div class="intro-card">
-                    <h2>Your Financial Wellness Assessment</h2>
-                    <p>Answer 25 honest questions across 5 areas of your financial life — covering budgeting, saving,
-                        borrowing, investing, insurance, and planning ahead for tax, retirement, and estate goals.
-                        You'll receive your wellness score, investor profile, and a personalized action plan — all
-                        in under 7 minutes. No personal information required.</p>
-
-                    <div class="intro-modules">
-                        <div class="module-pill">
-                            <p>Cash Flow &amp; Budgeting</p>
-                        </div>
-                        <div class="module-pill">
-                            <p>Debt &amp; Credit Health</p>
-                        </div>
-                        <div class="module-pill">
-                            <p>Savings &amp; Investing</p>
-                        </div>
-                        <div class="module-pill">
-                            <p>Financial Goals</p>
-                        </div>
-                        <div class="module-pill">
-                            <p>Money Mindset &amp; Wellness</p>
-                        </div>
-                    </div>
-
-                    <button class="btn btn-primary" id="start-btn" style="font-size: 1.05rem; padding: 16px 40px;">Start
-                        the Assessment &rarr;</button>
-                    <p class="intro-meta">Results stay in your browser &middot; No account required</p>
-                </div>
+            <div class="question-progress-bar" aria-hidden="true"><div class="question-progress-fill" id="q-progress-fill" style="width: 0%;"></div></div>
+            <h2 class="question-text" id="q-text" tabindex="-1">Loading question...</h2>
+            <div class="options-list" id="q-options" role="group" aria-labelledby="q-text"></div>
+            <div class="question-nav">
+              <button class="btn-nav btn-back" id="prev-btn" type="button"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back</button>
+              <button class="btn-nav btn-next" id="next-btn" type="button" aria-disabled="true">Continue &rarr;</button>
             </div>
-
-            <!-- Screen: Section Intro -->
-            <div id="screen-section-intro" class="assessment-screen">
-                <div class="section-intro-card">
-                    <div class="section-badge" id="si-badge">Section 1 of 5</div>
-                    <h2 id="si-title">Cash Flow &amp; Budgeting</h2>
-                    <p id="si-description">We'll start by looking at how you manage your day-to-day money — the
-                        foundation of all financial wellness.</p>
-                    <button class="btn btn-primary" id="begin-section-btn"
-                        style="font-size: 1rem; padding: 15px 36px;">Begin This Section &rarr;</button>
-                </div>
-            </div>
-
-            <!-- Screen: Question -->
-            <div id="screen-question" class="assessment-screen">
-                <div class="question-card">
-                    <div class="question-meta">
-                        <span class="question-section-badge" id="q-section-badge">Cash Flow &amp; Budgeting</span>
-                        <span class="question-counter" id="q-counter">Question 1 of 5</span>
-                    </div>
-                    <div class="question-progress-bar">
-                        <div class="question-progress-fill" id="q-progress-fill" style="width: 0%;"></div>
-                    </div>
-                    <p class="question-text" id="q-text">Loading question...</p>
-                    <div class="options-list" id="q-options"></div>
-                    <div class="question-nav">
-                        <button class="btn-nav btn-back" id="prev-btn">&larr; Back</button>
-                        <button class="btn-nav btn-next" id="next-btn">Continue &rarr;</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Screen: Results -->
-            <div id="screen-results" class="assessment-screen">
-
-                <div class="results-header">
-                    <div class="kicker" style="justify-content:center;">Your Results</div>
-                    <h2 id="results-headline">Your Financial Wellness Results</h2>
-                    <p>Based on your answers across all 5 areas of financial wellness.</p>
-                </div>
-
-                <!-- Score Ring -->
-                <div class="results-score-section">
-                    <div class="score-ring-container">
-                        <div class="score-ring">
-                            <svg viewBox="0 0 180 180" width="180" height="180">
-                                <circle class="score-ring-bg" cx="90" cy="90" r="80" />
-                                <circle class="score-ring-fill" id="score-ring-fill" cx="90" cy="90" r="80" />
-                            </svg>
-                            <div class="score-number" id="score-number">0</div>
-                        </div>
-                        <div class="wellness-badge" id="wellness-badge">Calculating...</div>
-                        <p style="font-size:0.88rem; color:#666; margin-top:8px;">out of 100</p>
-                    </div>
-                </div>
-
-                <!-- Investor Profile + Section Breakdown -->
-                <div class="results-grid">
-
-                    <div class="investor-profile-card on-dark">
-                        <div class="profile-tag">Your Investor Profile</div>
-                        <span class="investor-type-name" id="investor-type-name">Balanced</span>
-                        <p id="investor-description">Loading profile...</p>
-                        <div class="risk-meter">
-                            <div class="risk-meter-fill" id="risk-meter-fill"></div>
-                        </div>
-                        <div class="risk-labels">
-                            <span>Conservative</span>
-                            <span>Aggressive</span>
-                        </div>
-                        <p class="investor-edu-disclaimer" id="investor-edu-disclaimer"></p>
-                    </div>
-
-                    <div class="section-breakdown-card">
-                        <h3>Your Score by Area</h3>
-                        <div id="section-bars"></div>
-                    </div>
-
-                </div>
-
-                <!-- Strengths -->
-                <div class="strengths-card">
-                    <h3>Your Strengths</h3>
-                    <p>The areas where your habits are already working in your favour:</p>
-                    <div id="strengths-list" class="strengths-list"></div>
-                </div>
-
-                <!-- Money Mindset Card -->
-                <div class="mindset-wellbeing-card">
-                    <div class="mindset-level-badge" id="mindset-level-badge">Money Mindset</div>
-                    <h3>Your Money Mindset &amp; Wellness</h3>
-                    <div class="mindset-score-bar">
-                        <div class="mindset-score-fill" id="mindset-score-fill"></div>
-                    </div>
-                    <p id="mindset-description">Loading mindset analysis...</p>
-                </div>
-
-                <!-- Personalized Action Plan -->
-                <div class="action-plan-section">
-                    <h3>Your Personalized Action Plan</h3>
-                    <p>Based on your results, here are the highest-impact steps you can take right now:</p>
-                    <div class="tips-grid" id="tips-grid"></div>
-                </div>
-
-                <!-- Wellness Level Box -->
-                <div class="wellness-level-box">
-                    <h3 id="wellness-level-title">Financial Wellness Level</h3>
-                    <p id="wellness-description"></p>
-                </div>
-
-                <!-- CTA -->
-                <div class="results-cta on-dark">
-                    <h3>Ready to take the next step?</h3>
-                    <p>This is a starting point, not a verdict. Bring your results to a complimentary conversation
-                        with an Iberian Pacific advisor — we'll walk through them together and build a plan around
-                        what matters to you.</p>
-                    <div class="results-cta-btns">
-                        <a href="https://cal.com/iberian-pacific" target="_blank" rel="noopener noreferrer"
-                            class="btn btn-secondary">Talk Through Your Results With Us</a>
-                        <a href="resources.html" class="btn-white-outline">Explore More Resources</a>
-                        <button class="btn-white-outline" id="retake-btn">Retake Assessment</button>
-                    </div>
-                </div>
-
-                <!-- Newsletter opt-in -->
-                <div class="results-newsletter-optin">
-                    <h4>Want insights based on your results?</h4>
-                    <p>We can send you practical content tailored to the areas that matter most to you.</p>
-                    <label class="results-optin-check">
-                        <input type="checkbox" id="results-share-category" />
-                        <span>Include my financial wellness category so the insights I receive can be more
-                            relevant. This is optional — you can subscribe without sharing it.</span>
-                    </label>
-                    <button type="button" class="btn-white-outline js-newsletter-trigger"
-                        id="results-newsletter-trigger" data-source-context="assessment_results">Get insights for
-                        your next step</button>
-                </div>
-
-                <!-- How scores are calculated -->
-                <div class="score-methodology">
-                    <h4>How your score is calculated</h4>
-                    <p>This assessment covers <strong>5 areas of financial wellness</strong> with 5 questions each (25
-                        total). Every answer is scored from <strong>0 to 4</strong> based on indicators aligned with
-                        CFP (Certified Financial Planner) standards — 0 reflecting the least financially healthy
-                        response and 4 the most. Your section score is the sum of your 5 answers (max 20 per
-                        section). Your <strong>overall score out of 100</strong> is your total points expressed as a
-                        percentage of the maximum possible (100 points). Your <strong>investor profile</strong> is
-                        derived separately from 4 behavioural questions in the Savings &amp; Investing section, which
-                        measure your attitude toward risk, loss, and time horizon.</p>
-                </div>
-
-                <p class="assessment-disclaimer">This assessment is for educational purposes only. It is not
-                    individualized financial, tax, legal, insurance, or investment advice, and does not take into
-                    account your complete personal or financial circumstances. Results are based on your
-                    self-reported answers and should not replace personalized guidance from a licensed financial
-                    professional.</p>
-
-            </div>
-            <!-- End Results Screen -->
-
+          </div>
         </div>
-    </section>
 
-    <!-- Footer -->
-    <div id="footer-mount"></div>
-    <script>
-        fetch('components/footer.html')
-            .then(r => r.text())
-            .then(h => document.getElementById('footer-mount').innerHTML = h)
-            .catch(e => console.error('Error loading footer:', e));
-    </script>
+        <!-- Results -->
+        <div id="screen-results" class="assessment-screen">
+          <div class="results-header">
+            <div class="kicker">Your Results</div>
+            <h2 id="results-headline" tabindex="-1">Your Financial Wellness Results</h2>
+            <p>Based on your answers across all five areas.</p>
+          </div>
 
-    <script src="js/script.js"></script>
-    <script src="js/financial-wellness-assessment.js"></script>
+          <div class="fwa-card fwa-score">
+            <div class="score-ring-container">
+              <div class="score-ring">
+                <svg viewBox="0 0 180 180" width="180" height="180" aria-hidden="true">
+                  <circle class="score-ring-bg" cx="90" cy="90" r="80" />
+                  <circle class="score-ring-fill" id="score-ring-fill" cx="90" cy="90" r="80" />
+                </svg>
+                <div class="score-number"><span id="score-number">0</span><span class="score-of">out of 100</span></div>
+              </div>
+            </div>
+            <div class="wellness-level-box">
+              <div class="wellness-badge" id="wellness-badge">Calculating...</div>
+              <h3 id="wellness-level-title">Financial Wellness Level</h3>
+              <p id="wellness-description"></p>
+            </div>
+          </div>
+
+          <div class="results-grid">
+            <div class="fwa-card section-breakdown-card">
+              <h3>Your Score by Area</h3>
+              <div id="section-bars"></div>
+            </div>
+            <div class="investor-profile-card on-dark">
+              <div class="fwa-profile-tag">Your Investor Profile</div>
+              <span class="investor-type-name" id="investor-type-name">Balanced</span>
+              <p id="investor-description">Loading profile...</p>
+              <div class="risk-meter" aria-hidden="true"><div class="risk-meter-fill" id="risk-meter-fill"></div></div>
+              <div class="risk-labels" aria-hidden="true"><span>Conservative</span><span>Growth</span></div>
+              <p class="investor-edu-disclaimer" id="investor-edu-disclaimer"></p>
+            </div>
+          </div>
+
+          <div class="results-grid">
+            <div class="fwa-card strengths-card">
+              <h3>Your Strengths</h3>
+              <p>Where your habits are already working in your favour:</p>
+              <div id="strengths-list" class="strengths-list"></div>
+            </div>
+            <div class="fwa-card mindset-wellbeing-card">
+              <div class="mindset-level-badge" id="mindset-level-badge">Money Mindset</div>
+              <h3>Your Money Mindset</h3>
+              <div class="mindset-score-bar" aria-hidden="true"><div class="mindset-score-fill" id="mindset-score-fill"></div></div>
+              <p id="mindset-description">Loading mindset analysis...</p>
+            </div>
+          </div>
+
+          <div class="action-plan-section">
+            <h3>Your Personal Action Plan</h3>
+            <p>Based on your results, these are the steps likely to make the biggest difference right now.</p>
+            <div class="tips-grid" id="tips-grid"></div>
+          </div>
+
+          <div class="results-cta on-dark">
+            <h3>Ready for the next step?</h3>
+            <p>This is a starting point, not a verdict. Bring your results to a free conversation with an Iberian Pacific advisor and we will build a plan around what matters to you.</p>
+            <div class="results-cta-btns">
+              <a href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Talk Through Your Results<span class="visually-hidden"> (opens in a new tab)</span></a>
+              <a href="/resources.html" class="btn-white-outline">Explore Resources</a>
+              <button class="btn-white-outline" id="retake-btn" type="button">Retake Assessment</button>
+            </div>
+          </div>
+
+          <div class="fwa-card results-newsletter-optin">
+            <h4>Want insights based on your results?</h4>
+            <p>We can send practical content focused on the areas that matter most to you.</p>
+            <label class="results-optin-check">
+              <input type="checkbox" id="results-share-category" />
+              <span>Include my financial wellness category so the insights are more relevant. This is optional, and you can subscribe without sharing it.</span>
+            </label>
+            <button type="button" class="fam-btn fam-btn-outline js-newsletter-trigger" id="results-newsletter-trigger" data-source-context="assessment_results">Get insights for my next step</button>
+          </div>
+
+          <div class="inv-faq fwa-method">
+            <details>
+              <summary>How your score is calculated</summary>
+              <div class="fwa-method-body">
+                <p>The assessment covers <strong>five areas of financial wellness</strong> with five questions each (25 in total). Each answer is scored from <strong>0 to 4</strong> using indicators aligned with Certified Financial Planner (CFP) standards, where 0 is the least financially healthy response and 4 the most. Each area is scored out of 20, and your <strong>overall score out of 100</strong> is the total of all five areas. Your <strong>investor profile</strong> comes separately from four questions in the Savings &amp; Investing section about your attitude to risk, loss and time horizon.</p>
+              </div>
+            </details>
+          </div>
+
+          <p class="assessment-disclaimer">This assessment is for educational purposes only. It is not individualized financial, tax, legal, insurance or investment advice and does not consider your complete personal or financial circumstances. Results are based on your self-reported answers and should not replace personalized guidance from a licensed financial professional.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════
+     6. CTA & FOOTER
+════════════════════════════════════════════════════════ -->
+  <!-- Footer Mount -->
+  <div id="footer-mount"></div>
+  <script>
+    fetch('/components/footer.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('footer-mount').innerHTML = html)
+      .catch(err => console.error('Failed to load footer:', err));
+  </script>
+  <!-- Scripts -->
+  <script src="/js/script.js"></script>
+  <script src="/js/financial-wellness-assessment.js"></script>
 </body>
 
 </html>

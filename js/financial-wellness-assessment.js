@@ -1,35 +1,35 @@
-// Financial Wellness Assessment — Iberian Pacific Financial Services
+// Financial Wellness Assessment: Iberian Pacific Financial Services
 // CFP-aligned scoring across 5 financial wellness dimensions
 
 const sections = [
   {
-    id: 'cashflow', title: 'Cash Flow & Budgeting', color: '#6B2737',
-    description: "We'll start by looking at how you manage your day-to-day money — the foundation of all financial wellness.",
+    id: 'cashflow', title: 'Cash Flow & Budgeting', color: '#6B0F11',
+    description: "We'll start by looking at how you manage your day-to-day money, the foundation of all financial wellness.",
     questions: [
       {
         text: 'How often do you actively track your income and spending?',
         options: [
-          { text: 'Never — I avoid looking at my finances', score: 0 },
+          { text: 'Never: I avoid looking at my finances', score: 0 },
           { text: "Rarely, only when I'm worried about money", score: 1 },
-          { text: 'Sometimes — maybe once a month or less', score: 2 },
+          { text: 'Sometimes: maybe once a month or less', score: 2 },
           { text: 'Most months, though not perfectly consistently', score: 3 },
-          { text: 'Every week or more — I have a solid system', score: 4 }
+          { text: 'Every week or more: I have a solid system', score: 4 }
         ]
       },
       {
         text: 'Do you have a written or digital budget that you actively use?',
         options: [
-          { text: 'No — I just try not to overspend', score: 0 },
+          { text: 'No: I just try not to overspend', score: 0 },
           { text: 'I have a rough idea in my head but nothing formal', score: 1 },
           { text: "I've made one but I rarely look at it", score: 2 },
           { text: 'I have a budget and check it occasionally', score: 3 },
-          { text: 'Yes — I follow an active, up-to-date budget', score: 4 }
+          { text: 'Yes: I follow an active, up-to-date budget', score: 4 }
         ]
       },
       {
         text: 'How much do you have in an emergency fund (money set aside for unexpected costs)?',
         options: [
-          { text: 'Nothing — I have no savings at all', score: 0 },
+          { text: 'Nothing: I have no savings at all', score: 0 },
           { text: 'Less than $1,000', score: 1 },
           { text: '$1,000–$5,000', score: 2 },
           { text: '1–2 months of living expenses', score: 3 },
@@ -41,7 +41,7 @@ const sections = [
         options: [
           { text: 'I regularly go into overdraft or debt just to get by', score: 0 },
           { text: 'I almost always come up short', score: 1 },
-          { text: "It's 50/50 — some months yes, some no", score: 2 },
+          { text: "It's 50/50: some months yes, some no", score: 2 },
           { text: 'I usually have a little left but it varies', score: 3 },
           { text: 'I consistently have money left to save or invest', score: 4 }
         ]
@@ -59,13 +59,13 @@ const sections = [
     ]
   },
   {
-    id: 'debt', title: 'Debt & Credit', color: '#A8562F',
+    id: 'debt', title: 'Debt & Credit', color: '#6B0F11',
     description: "Understanding your debt and credit health is critical for long-term financial stability. Let's see where you stand.",
     questions: [
       {
         text: 'Do you know your current credit score?',
         options: [
-          { text: "No idea — I've never checked", score: 0 },
+          { text: "No idea: I've never checked", score: 0 },
           { text: "I know credit scores exist, but I don't know mine", score: 1 },
           { text: "I've checked once or twice but don't monitor it", score: 2 },
           { text: 'I checked within the last 6 months', score: 3 },
@@ -85,17 +85,17 @@ const sections = [
       {
         text: 'How comfortable are you with your current total debt situation?',
         options: [
-          { text: "I feel completely overwhelmed — I don't see a way out", score: 0 },
+          { text: "I feel completely overwhelmed: I don't see a way out", score: 0 },
           { text: "I'm very stressed and avoid thinking about it", score: 1 },
           { text: "I'm a bit worried but think I'll figure it out", score: 2 },
-          { text: "I'm managing — I have a rough plan in place", score: 3 },
+          { text: "I'm managing: I have a rough plan in place", score: 3 },
           { text: 'I feel in control with a clear repayment strategy', score: 4 }
         ]
       },
       {
         text: 'Do you know the exact interest rates on your loans, lines of credit, or credit cards?',
         options: [
-          { text: 'No idea — I try not to think about it', score: 0 },
+          { text: 'No idea: I try not to think about it', score: 0 },
           { text: 'I know rates exist but not the specific numbers', score: 1 },
           { text: 'I know the general range but not exactly', score: 2 },
           { text: "I know my rates but haven't calculated total interest costs", score: 3 },
@@ -115,17 +115,17 @@ const sections = [
     ]
   },
   {
-    id: 'savings', title: 'Savings & Investing', color: '#C9A84C',
+    id: 'savings', title: 'Savings & Investing', color: '#6B0F11',
     description: "Saving and investing are how you build wealth over time. We'll also assess your risk tolerance to identify your investor profile.",
     questions: [
       {
         text: 'Do you have a TFSA (Tax-Free Savings Account)?',
         options: [
-          { text: "No — I don't know what that is", score: 0 },
+          { text: "No: I don't know what that is", score: 0 },
           { text: "I know what a TFSA is, but haven't opened one", score: 1 },
           { text: 'I plan to open one soon', score: 2 },
           { text: 'Yes, but I contribute to it irregularly', score: 3 },
-          { text: 'Yes — I contribute regularly and understand the limits', score: 4 }
+          { text: 'Yes: I contribute regularly and understand the limits', score: 4 }
         ]
       },
       {
@@ -141,21 +141,21 @@ const sections = [
       {
         text: 'You invest $20,000 and after 6 months it drops to $14,000 (a 30% loss). What do you do?',
         options: [
-          { text: 'Sell everything immediately — losing money is unacceptable to me', score: 0 },
+          { text: 'Sell everything immediately: losing money is unacceptable to me', score: 0 },
           { text: 'Sell most of it and keep a small amount invested, just in case', score: 1 },
           { text: "Hold on, but I'd be very stressed and checking daily", score: 2 },
-          { text: 'Hold on — I know markets fluctuate and I trust the long term', score: 3 },
-          { text: "Buy more — I see it as a discount and a long-term opportunity", score: 4 }
+          { text: 'Hold on: I know markets fluctuate and I trust the long term', score: 3 },
+          { text: "Buy more: I see it as a discount and a long-term opportunity", score: 4 }
         ]
       },
       {
         text: 'Which best describes your primary investment goal?',
         options: [
-          { text: 'Protect my money above all — even if returns are low or zero', score: 0 },
+          { text: 'Protect my money above all: even if returns are low or zero', score: 0 },
           { text: 'Earn modest, steady returns with minimal risk', score: 1 },
-          { text: 'Balanced growth — some ups and downs are okay', score: 2 },
-          { text: 'Strong growth — I can handle significant ups and downs', score: 3 },
-          { text: 'Maximum long-term growth — I can handle major market swings', score: 4 }
+          { text: 'Balanced growth: some ups and downs are okay', score: 2 },
+          { text: 'Strong growth: I can handle significant ups and downs', score: 3 },
+          { text: 'Maximum long-term growth: I can handle major market swings', score: 4 }
         ]
       },
       {
@@ -171,13 +171,13 @@ const sections = [
     ]
   },
   {
-    id: 'goals', title: 'Financial Goals & Planning', color: '#3D5A6C',
+    id: 'goals', title: 'Financial Goals & Planning', color: '#6B0F11',
     description: "Good financial planning means setting clear goals and a roadmap to reach them. Let's explore how future-focused your financial thinking is.",
     questions: [
       {
         text: 'Do you have clearly defined financial goals?',
         options: [
-          { text: "No — I haven't thought seriously about financial goals", score: 0 },
+          { text: "No: I haven't thought seriously about financial goals", score: 0 },
           { text: 'I have vague ideas but nothing specific', score: 1 },
           { text: "I have goals in mind but they're not written down", score: 2 },
           { text: 'I have written goals but no concrete action plan', score: 3 },
@@ -187,7 +187,7 @@ const sections = [
       {
         text: "How well do you understand Canada's retirement income landscape (CPP, OAS, RRSP)?",
         options: [
-          { text: 'Not at all — retirement feels far away and overwhelming', score: 0 },
+          { text: 'Not at all: retirement feels far away and overwhelming', score: 0 },
           { text: "I know they exist but don't understand how they work", score: 1 },
           { text: 'I have a basic understanding of one or two of these', score: 2 },
           { text: "I understand all three and have thought about how they'll apply to me", score: 3 },
@@ -207,7 +207,7 @@ const sections = [
       {
         text: 'When you picture your finances 5 years from now, what do you see?',
         options: [
-          { text: "I try not to think about it — it's too stressful or uncertain", score: 0 },
+          { text: "I try not to think about it: it's too stressful or uncertain", score: 0 },
           { text: 'I hope things will be better but I have no specific vision', score: 1 },
           { text: "I see myself more stable but I'm not sure how to get there", score: 2 },
           { text: 'I have a clear vision and am starting to take concrete steps', score: 3 },
@@ -217,47 +217,47 @@ const sections = [
       {
         text: 'How proactively do you seek out financial education or professional advice?',
         options: [
-          { text: "I don't — financial topics feel overwhelming or not relevant yet", score: 0 },
-          { text: 'Rarely — only when a financial crisis forces me to', score: 1 },
-          { text: 'Occasionally — when something specific comes up', score: 2 },
-          { text: 'Regularly — I read articles, listen to podcasts, or take courses', score: 3 },
-          { text: 'Actively — I have an advisor and stay on top of new information', score: 4 }
+          { text: "I don't: financial topics feel overwhelming or not relevant yet", score: 0 },
+          { text: 'Rarely: only when a financial crisis forces me to', score: 1 },
+          { text: 'Occasionally: when something specific comes up', score: 2 },
+          { text: 'Regularly: I read articles, listen to podcasts, or take courses', score: 3 },
+          { text: 'Actively: I have an advisor and stay on top of new information', score: 4 }
         ]
       }
     ]
   },
   {
-    id: 'mindset', title: 'Money Mindset & Wellness', color: '#6B4E71',
-    description: "Money stress is one of the most common (and least discussed) barriers to a good life. This section explores your emotional relationship with money — just as important as the numbers.",
+    id: 'mindset', title: 'Money Mindset & Wellness', color: '#6B0F11',
+    description: "Money stress is one of the most common (and least discussed) barriers to a good life. This section explores your emotional relationship with money, which is just as important as the numbers.",
     questions: [
       {
         text: 'How often does thinking about money cause you noticeable stress or anxiety?',
         options: [
-          { text: 'Almost constantly — it significantly affects my daily life', score: 0 },
-          { text: 'Very often — several times a week at least', score: 1 },
-          { text: 'Occasionally — maybe a few times a month', score: 2 },
-          { text: 'Rarely — I feel generally okay about my finances', score: 3 },
-          { text: 'Almost never — I feel calm and in control', score: 4 }
+          { text: 'Almost constantly: it significantly affects my daily life', score: 0 },
+          { text: 'Very often: several times a week at least', score: 1 },
+          { text: 'Occasionally: maybe a few times a month', score: 2 },
+          { text: 'Rarely: I feel generally okay about my finances', score: 3 },
+          { text: 'Almost never: I feel calm and in control', score: 4 }
         ]
       },
       {
         text: 'Do you avoid checking your bank account, opening bills, or looking at financial statements?',
         options: [
-          { text: "Yes, almost always — I genuinely can't bring myself to look", score: 0 },
-          { text: 'Often — I only check when I absolutely have to', score: 1 },
-          { text: 'Sometimes — I procrastinate but eventually do it', score: 2 },
-          { text: 'Rarely — I sometimes delay but usually stay on top of it', score: 3 },
-          { text: 'Never — I check proactively and feel okay doing so', score: 4 }
+          { text: "Yes, almost always: I genuinely can't bring myself to look", score: 0 },
+          { text: 'Often: I only check when I absolutely have to', score: 1 },
+          { text: 'Sometimes: I procrastinate but eventually do it', score: 2 },
+          { text: 'Rarely: I sometimes delay but usually stay on top of it', score: 3 },
+          { text: 'Never: I check proactively and feel okay doing so', score: 4 }
         ]
       },
       {
         text: 'Have money issues ever significantly affected your sleep, relationships, or mental health?',
         options: [
-          { text: 'Yes — it has been a major source of mental health struggles for me', score: 0 },
-          { text: 'Yes — it noticeably affects my relationships or sleep regularly', score: 1 },
-          { text: 'Sometimes — it occasionally impacts my mood or ability to focus', score: 2 },
-          { text: "Rarely — I've had moments but generally manage it okay", score: 3 },
-          { text: "No — I manage financial stress well and it doesn't bleed into other areas", score: 4 }
+          { text: 'Yes: it has been a major source of mental health struggles for me', score: 0 },
+          { text: 'Yes: it noticeably affects my relationships or sleep regularly', score: 1 },
+          { text: 'Sometimes: it occasionally impacts my mood or ability to focus', score: 2 },
+          { text: "Rarely: I've had moments but generally manage it okay", score: 3 },
+          { text: "No: I manage financial stress well and it doesn't bleed into other areas", score: 4 }
         ]
       },
       {
@@ -265,7 +265,7 @@ const sections = [
         options: [
           { text: 'I shut down, avoid everything, or feel completely paralyzed', score: 0 },
           { text: 'I worry about it but rarely take any concrete action', score: 1 },
-          { text: "I try to distract myself — it doesn't really help", score: 2 },
+          { text: "I try to distract myself: it doesn't really help", score: 2 },
           { text: 'I talk to someone I trust or research what I can do', score: 3 },
           { text: 'I take concrete action and have healthy coping strategies that work for me', score: 4 }
         ]
@@ -274,7 +274,7 @@ const sections = [
         text: 'How do you feel about discussing money or asking for financial help?',
         options: [
           { text: 'I feel a lot of shame around money and would never discuss it', score: 0 },
-          { text: "It feels too personal or embarrassing — I rarely bring it up", score: 1 },
+          { text: "It feels too personal or embarrassing: I rarely bring it up", score: 1 },
           { text: "I sometimes talk about it with close friends or family but it's uncomfortable", score: 2 },
           { text: "I'm fairly open about money and wouldn't hesitate to ask for help", score: 3 },
           { text: 'I actively normalize money conversations and know when to seek professional advice', score: 4 }
@@ -286,74 +286,74 @@ const sections = [
 
 const wellnessLevels = [
   {
-    min: 0, max: 30, label: 'Financial Distress', color: '#A8562F', bg: '#FBF1EC',
-    description: "You're in a genuinely challenging place right now — and acknowledging that takes real courage. The financial stress you're feeling is valid and completely understandable. This is exactly where a judgment-free conversation with a professional can make the biggest difference. You don't have to figure this out alone, and you don't need to have it all together before reaching out."
+    min: 0, max: 30, label: 'Financial Distress', color: '#6B0F11', bg: '#F9EFD8',
+    description: "You're in a genuinely challenging place right now, and acknowledging that takes real courage. The financial stress you're feeling is valid and completely understandable. This is exactly where a judgment-free conversation with a professional can make the biggest difference. You don't have to figure this out alone, and you don't need to have it all together before reaching out."
   },
   {
-    min: 31, max: 50, label: 'Financial Fragility', color: '#C9A84C', bg: '#FBF6E9',
-    description: "Your finances have some real gaps that are creating stress in your day-to-day life. The good news: you're at a stage where a few targeted, consistent changes can build meaningful stability relatively quickly. You have a foundation to work from — it just needs strengthening. Start with one area at a time, and don't try to fix everything at once."
+    min: 31, max: 50, label: 'Financial Fragility', color: '#6B0F11', bg: '#F9EFD8',
+    description: "Your finances have some real gaps that are creating stress in your day-to-day life. The good news: you're at a stage where a few targeted, consistent changes can build meaningful stability relatively quickly. You have a foundation to work from. It just needs strengthening. Start with one area at a time, and don't try to fix everything at once."
   },
   {
-    min: 51, max: 65, label: 'Financial Stability', color: '#3D5A6C', bg: '#EEF2F4',
-    description: "You've built a reasonable financial foundation — you're covering your basics and have some self-awareness about your money. There's significant room to grow, and you may not yet be making the most of key Canadian tools like TFSAs, RRSPs, or optimized debt repayment strategies. With some focused planning, you can move from stability to security."
+    min: 51, max: 65, label: 'Financial Stability', color: '#6B0F11', bg: '#F9EFD8',
+    description: "You've built a reasonable financial foundation. You're covering your basics and have some self-awareness about your money. There's significant room to grow, and you may not yet be making the most of key Canadian tools like TFSAs, RRSPs, or optimized debt repayment strategies. With some focused planning, you can move from stability to security."
   },
   {
-    min: 66, max: 80, label: 'Financial Security', color: '#4F8267', bg: '#EEF5F1',
-    description: "You're in a genuinely strong position. You've developed good money habits and are thinking ahead with real intention. Your next phase is about optimizing — investing more strategically, setting clearer long-term goals, and proactively managing the stress that still shows up. You're building real momentum."
+    min: 66, max: 80, label: 'Financial Security', color: '#6B0F11', bg: '#F9EFD8',
+    description: "You're in a genuinely strong position. You've developed good money habits and are thinking ahead with real intention. Your next phase is about optimizing: investing more strategically, setting clearer long-term goals, and proactively managing the stress that still shows up. You're building real momentum."
   },
   {
-    min: 81, max: 100, label: 'Financial Confidence', color: '#6B2737', bg: '#F5EDEF',
-    description: "You demonstrate excellent financial wellness — this is genuinely impressive. You think ahead, manage your money with intention, and have developed healthy habits and perspectives. Your focus now should be on optimizing: maximizing TFSA/RRSP contributions, investing with purpose, and integrating tax, estate, and legacy planning into the picture."
+    min: 81, max: 100, label: 'Financial Confidence', color: '#6B0F11', bg: '#F9EFD8',
+    description: "You demonstrate excellent financial wellness. This is genuinely impressive. You think ahead, manage your money with intention, and have developed healthy habits and perspectives. Your focus now should be on optimizing: maximizing TFSA/RRSP contributions, investing with purpose, and integrating tax, estate, and legacy planning into the picture."
   }
 ];
 
 const investorTypes = [
   {
     min: 0, max: 4, label: 'The Protector', riskWidth: '12%',
-    description: "Above all else, you want to know your money is safe. You'd rather accept lower returns than risk losing what you've worked hard to save. This mindset makes a lot of sense — especially if you're still building financial stability or may need access to your money on short notice. A licensed financial advisor can help you explore whether any growth-oriented options genuinely fit your situation."
+    description: "Above all else, you want to know your money is safe. You'd rather accept lower returns than risk losing what you've worked hard to save. This mindset makes a lot of sense, especially if you're still building financial stability or may need access to your money on short notice. A licensed financial advisor can help you explore whether any growth-oriented options genuinely fit your situation."
   },
   {
     min: 5, max: 8, label: 'The Careful Builder', riskWidth: '32%',
-    description: "You're cautious but curious — open to some growth, but not at the expense of your peace of mind. You prefer slow and steady over exciting but unpredictable. You make deliberate decisions and don't take financial risks lightly. That thoughtfulness is genuinely valuable. A licensed financial professional can help you find the right balance between protecting and growing your money."
+    description: "You're cautious but curious: open to some growth, but not at the expense of your peace of mind. You prefer slow and steady over exciting but unpredictable. You make deliberate decisions and don't take financial risks lightly. That thoughtfulness is genuinely valuable. A licensed financial professional can help you find the right balance between protecting and growing your money."
   },
   {
     min: 9, max: 11, label: 'The Steady Planner', riskWidth: '54%',
-    description: "You think long-term and accept that some ups and downs come with the territory. You don't panic when things shift — you stay the course. This calm, measured approach is one of the most powerful qualities a person can develop around money. You're well-positioned to benefit from working with a licensed financial advisor to turn that mindset into a concrete, personalized plan."
+    description: "You think long-term and accept that some ups and downs come with the territory. You don't panic when things shift. You stay the course. This calm, measured approach is one of the most powerful qualities a person can develop around money. You're well-positioned to benefit from working with a licensed financial advisor to turn that mindset into a concrete, personalized plan."
   },
   {
     min: 12, max: 14, label: 'The Growth Seeker', riskWidth: '76%',
-    description: "You're future-focused and willing to accept short-term discomfort in exchange for stronger long-term results. You understand that building real wealth takes patience and discipline — you're not checking prices daily and you trust the process. Working with a licensed financial professional can help make sure your strategy genuinely matches your risk tolerance, timeline, and life goals."
+    description: "You're future-focused and willing to accept short-term discomfort in exchange for stronger long-term results. You understand that building real wealth takes patience and discipline, and you're not checking prices daily and you trust the process. Working with a licensed financial professional can help make sure your strategy genuinely matches your risk tolerance, timeline, and life goals."
   },
   {
     min: 15, max: 16, label: 'The Long-Game Player', riskWidth: '96%',
-    description: "You think in decades, not months. Market swings don't scare you — you see them as part of the journey, not a reason to change course. Your patience and high comfort with uncertainty are potentially powerful financial traits. That said, this approach needs to genuinely match your real time horizon and financial situation — a licensed advisor can help confirm it does and build accordingly."
+    description: "You think in decades, not months. Market swings don't scare you. You see them as part of the journey, not a reason to change course. Your patience and high comfort with uncertainty are potentially powerful financial traits. That said, this approach needs to genuinely match your real time horizon and financial situation. A licensed advisor can help confirm it does and build accordingly."
   }
 ];
 
 const tipLibrary = {
   cashflow: {
-    low:  { sectionLabel: 'Cash Flow', title: 'Start With a Simple Budget', body: "You don't need a complex system. Start by tracking just your top 5 expenses this week. The awareness alone changes behaviour — and it's the first thing we'll want to understand together.", link: 'contact.html', linkText: 'Talk to an Advisor' },
+    low:  { sectionLabel: 'Cash Flow', title: 'Start With a Simple Budget', body: "You don't need a complex system. Start by tracking just your top 5 expenses this week. The awareness alone changes behaviour, and it's the first thing we'll want to understand together.", link: 'contact.html', linkText: 'Talk to an Advisor' },
     mid:  { sectionLabel: 'Cash Flow', title: 'Build Your Emergency Buffer', body: "Even a modest amount set aside changes everything psychologically and practically. A high-interest savings account or short-term GIC is a common place to build this cushion.", link: 'gic-rates.html', linkText: 'See Current GIC Rates' },
     high: { sectionLabel: 'Cash Flow', title: 'Optimize Your Cash Flow System', body: "You're doing great. Consider automating your savings, and revisiting how your surplus cash flow is allocated across investment accounts.", link: 'investment-management.html', linkText: 'Explore Investments' }
   },
   debt: {
-    low:  { sectionLabel: 'Debt & Credit', title: 'Know What You Owe — Today', body: "The scariest step is writing down every debt with its interest rate. Do it this week, then bring it to a conversation with an advisor who can help you build a realistic repayment plan.", link: 'contact.html', linkText: 'Talk to an Advisor' },
-    mid:  { sectionLabel: 'Debt & Credit', title: 'Check Your Credit Score (Free)', body: "Equifax and TransUnion both offer free credit reports in Canada. Knowing your score is the first step to improving it — and it takes less than 5 minutes.", link: 'resources.html', linkText: 'Explore More Resources' },
+    low:  { sectionLabel: 'Debt & Credit', title: 'Know What You Owe Today', body: "The scariest step is writing down every debt with its interest rate. Do it this week, then bring it to a conversation with an advisor who can help you build a realistic repayment plan.", link: 'contact.html', linkText: 'Talk to an Advisor' },
+    mid:  { sectionLabel: 'Debt & Credit', title: 'Check Your Credit Score (Free)', body: "Equifax and TransUnion both offer free credit reports in Canada. Knowing your score is the first step to improving it, and it takes less than 5 minutes.", link: 'resources.html', linkText: 'Explore More Resources' },
     high: { sectionLabel: 'Debt & Credit', title: 'Accelerate Your Debt Freedom', body: "You're in control. If a mortgage or major loan is part of the picture, a structured payoff strategy can shave years and thousands in interest off your timeline.", link: 'financial-literacy.html', linkText: 'Build a Debt Payoff Plan' }
   },
   savings: {
     low:  { sectionLabel: 'Savings & Investing', title: 'Open a TFSA This Week', body: "A TFSA is one of the most powerful savings tools available to Canadians. Every year you don't use your contribution room is an opportunity cost you can't recover.", link: 'investment-calculator.html', linkText: 'Compare FHSA / TFSA / RRSP' },
-    mid:  { sectionLabel: 'Savings & Investing', title: 'Understand the Power of Compounding', body: "The single biggest driver of long-term growth isn't the size of your contributions — it's how long they've had to compound. Starting now, even modestly, matters more than waiting to start big.", link: 'investment-calculator.html', linkText: 'Model Your Growth' },
-    high: { sectionLabel: 'Savings & Investing', title: 'Make the Most of Your Registered Accounts', body: "You're building strong savings habits — now make sure your TFSA, RRSP, and non-registered accounts are working together as efficiently as possible for your tax situation.", link: 'investment-management.html', linkText: 'Explore Investments' }
+    mid:  { sectionLabel: 'Savings & Investing', title: 'Understand the Power of Compounding', body: "The single biggest driver of long-term growth isn't the size of your contributions. It's how long they've had to compound. Starting now, even modestly, matters more than waiting to start big.", link: 'investment-calculator.html', linkText: 'Model Your Growth' },
+    high: { sectionLabel: 'Savings & Investing', title: 'Make the Most of Your Registered Accounts', body: "You're building strong savings habits. Now make sure your TFSA, RRSP, and non-registered accounts are working together as efficiently as possible for your tax situation.", link: 'investment-management.html', linkText: 'Explore Investments' }
   },
   goals: {
-    low:  { sectionLabel: 'Financial Goals', title: 'Set One Clear Financial Goal', body: "Pick one goal — just one — and write it down with a dollar amount and a date. That specificity changes everything, and it's exactly where a first conversation with an advisor is most useful.", link: 'contact.html', linkText: 'Book a Conversation' },
+    low:  { sectionLabel: 'Financial Goals', title: 'Set One Clear Financial Goal', body: "Pick one goal (just one) and write it down with a dollar amount and a date. That specificity changes everything, and it's exactly where a first conversation with an advisor is most useful.", link: 'contact.html', linkText: 'Book a Conversation' },
     mid:  { sectionLabel: 'Financial Goals', title: "Learn How CPP, OAS, and RRSPs Work Together", body: "These three pieces work together to fund retirement. The earlier you understand how they fit your specific situation, the more intentionally you can build toward it.", link: 'individuals-families.html', linkText: 'Explore Planning for Individuals & Families' },
     high: { sectionLabel: 'Financial Goals', title: 'Consider Estate & Legacy Planning', body: "As your plan matures, protecting and structuring what you've built matters more. A will, insurance review, and estate plan safeguard everything you're building for the people who matter to you.", link: 'estate-planning.html', linkText: 'Explore Estate & Legacy Planning' }
   },
   mindset: {
-    low:  { sectionLabel: 'Money Mindset', title: 'You Don’t Have to Carry This Alone', body: "Money stress at this level is genuinely heavy and can affect everything — sleep, relationships, focus. A complimentary, judgment-free conversation with an advisor is often the first real relief.", link: 'contact.html', linkText: 'Reach Out — No Cost', isMindset: true },
-    mid:  { sectionLabel: 'Money Mindset', title: 'Break the Avoidance Cycle', body: "Avoiding financial information increases anxiety rather than reduces it. Try a 10-minute 'money check-in' once a week: just you, your accounts, and no pressure to fix anything — just to look.", link: 'contact.html', linkText: 'Talk to an Advisor', isMindset: true },
+    low:  { sectionLabel: 'Money Mindset', title: 'You Don’t Have to Carry This Alone', body: "Money stress at this level is genuinely heavy and can affect everything: sleep, relationships, focus. A complimentary, judgment-free conversation with an advisor is often the first real relief.", link: 'contact.html', linkText: 'Reach Out at No Cost', isMindset: true },
+    mid:  { sectionLabel: 'Money Mindset', title: 'Break the Avoidance Cycle', body: "Avoiding financial information increases anxiety rather than reduces it. Try a 10-minute 'money check-in' once a week: just you, your accounts, and no pressure to fix anything, just to look.", link: 'contact.html', linkText: 'Talk to an Advisor', isMindset: true },
     high: { sectionLabel: 'Money Mindset', title: 'Normalize Money Conversations', body: "You have a healthy money mindset. Sharing what works with people in your life is one of the most effective ways to reduce the shame that often surrounds money.", link: 'resources.html', linkText: 'Explore More Resources', isMindset: true }
   }
 };
@@ -395,7 +395,10 @@ function showScreen(id) {
   const el = document.getElementById(id);
   if (el) el.classList.add('active');
   const anchor = document.getElementById('assessment-anchor');
-  if (anchor) anchor.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (anchor) anchor.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+  const heading = el && el.querySelector('[tabindex="-1"]');
+  if (heading) heading.focus({ preventScroll: true });
 }
 
 // ── Navigation ─────────────────────────────────────────────────────
@@ -455,6 +458,8 @@ function updateStepper(currentSection) {
     if (!circle) continue;
     circle.classList.remove('active', 'completed');
     if (label) label.classList.remove('active', 'completed');
+    if (i === currentSection) circle.parentNode.setAttribute('aria-current', 'step');
+    else circle.parentNode.removeAttribute('aria-current');
     if (i < currentSection) {
       circle.classList.add('completed');
       circle.textContent = '✓';
@@ -511,8 +516,11 @@ function renderQuestion() {
 
   question.options.forEach((opt, idx) => {
     const btn = document.createElement('button');
-    btn.className = 'option-btn' + (saved !== null && saved.optionIndex === idx ? ' selected' : '');
-    btn.innerHTML = `<span class="option-letter">${letters[idx]}</span><span>${opt.text}</span>`;
+    const isSel = saved !== null && saved.optionIndex === idx;
+    btn.type = 'button';
+    btn.className = 'option-btn' + (isSel ? ' selected' : '');
+    btn.setAttribute('aria-pressed', isSel ? 'true' : 'false');
+    btn.innerHTML = `<span class="option-letter" aria-hidden="true">${letters[idx]}</span><span>${opt.text}</span>`;
     btn.addEventListener('click', () => selectOption(idx, opt.score));
     optionsList.appendChild(btn);
   });
@@ -521,6 +529,7 @@ function renderQuestion() {
   const isLastQ = qi === section.questions.length - 1;
   const isLastS = si === sections.length - 1;
 
+  nextBtn.setAttribute('aria-disabled', saved !== null ? 'false' : 'true');
   if (saved !== null) {
     nextBtn.classList.add('enabled');
     nextBtn.textContent = isLastQ && isLastS ? 'See My Results →' : isLastQ ? 'Next Section →' : 'Continue →';
@@ -543,10 +552,12 @@ function selectOption(optionIndex, score) {
 
   document.querySelectorAll('.option-btn').forEach((btn, idx) => {
     btn.classList.toggle('selected', idx === optionIndex);
+    btn.setAttribute('aria-pressed', idx === optionIndex ? 'true' : 'false');
   });
 
   const nextBtn = document.getElementById('next-btn');
   nextBtn.classList.add('enabled');
+  nextBtn.setAttribute('aria-disabled', 'false');
   const isLastQ = qi === sections[si].questions.length - 1;
   const isLastS = si === sections.length - 1;
   nextBtn.textContent = isLastQ && isLastS ? 'See My Results →' : isLastQ ? 'Next Section →' : 'Continue →';
@@ -636,7 +647,7 @@ function renderResults() {
   document.getElementById('investor-edu-disclaimer').textContent =
     'Any investment-related terms used here are for general educational awareness only and do not constitute investment advice. Please consult a licensed financial advisor or portfolio manager before making any investment decisions.';
 
-  // Strengths — highest-scoring area(s)
+  // Strengths: highest-scoring area(s)
   const strengthsList = document.getElementById('strengths-list');
   if (strengthsList) {
     strengthsList.innerHTML = '';
@@ -667,16 +678,16 @@ function renderResults() {
   let mindsetLevel, mindsetDesc;
   if (mindsetPct < 30) {
     mindsetLevel = 'High Financial Stress';
-    mindsetDesc  = "Your results suggest significant money-related stress that is affecting your day-to-day life. This is more common than you might think — and it is something you can work through. Please consider speaking with a professional or booking a complimentary conversation with our team. You deserve real support, not just financial advice.";
+    mindsetDesc  = "Your results suggest significant money-related stress that is affecting your day-to-day life. This is more common than you might think, and it is something you can work through. Please consider speaking with a professional or booking a complimentary conversation with our team. You deserve real support, not just financial advice.";
   } else if (mindsetPct < 50) {
     mindsetLevel = 'Moderate Financial Stress';
-    mindsetDesc  = "You're experiencing a meaningful level of financial anxiety that occasionally bleeds into other areas of your life. The number one antidote to financial anxiety is clarity — building even a basic picture of your finances tends to reduce stress significantly within weeks.";
+    mindsetDesc  = "You're experiencing a meaningful level of financial anxiety that occasionally bleeds into other areas of your life. The number one antidote to financial anxiety is clarity: building even a basic picture of your finances tends to reduce stress significantly within weeks.";
   } else if (mindsetPct < 70) {
     mindsetLevel = 'Mild Financial Stress';
     mindsetDesc  = "You manage money stress reasonably well most of the time, though it still shows up occasionally. Small, regular financial check-ins can help you feel more in control and prevent stress from building up.";
   } else {
     mindsetLevel = 'Healthy Money Mindset';
-    mindsetDesc  = "You demonstrate a genuinely healthy relationship with money and financial stress. You're open, proactive rather than avoidant, and have good coping strategies. This mindset is a massive advantage — it lets you take action when money gets hard instead of shutting down.";
+    mindsetDesc  = "You demonstrate a genuinely healthy relationship with money and financial stress. You're open, proactive rather than avoidant, and have good coping strategies. This mindset is a massive advantage. It lets you take action when money gets hard instead of shutting down.";
   }
 
   document.getElementById('mindset-level-badge').textContent  = mindsetLevel;
