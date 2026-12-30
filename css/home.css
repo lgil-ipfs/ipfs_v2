@@ -318,6 +318,14 @@
 /* Palette matches the How We Work wheel: maroon at 100%, 85% and
    72% strength on the cream background, white text, cream gaps.
    Neighbouring blocks always use a different strength.            */
+.fh-hint {
+  text-align: center;
+  margin: 40px 0 0;
+  font-size: 18px;
+}
+
+:is(.on-light, #x#x#x#x) .fh-hint strong { color: var(--maroon) !important; font-weight: 700; }
+
 .fin-house {
   --fh-gap: 6px;
   --fh-t85: color-mix(in srgb, var(--maroon) 85%, var(--cream));
@@ -327,7 +335,7 @@
   grid-template-rows: auto 1fr auto;
   column-gap: 14px;
   max-width: 760px;
-  margin: 48px auto 0;
+  margin: 24px auto 0;
 }
 
 .fh-roof {
