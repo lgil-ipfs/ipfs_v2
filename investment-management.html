@@ -2,220 +2,304 @@
 <html lang="en" data-wf-domain="www.iberianpacific.ca">
 
 <head>
-    <meta charset="utf-8" />
-    <title>Investment Management | Iberian Pacific Financial Services</title>
-    <meta name="description"
-        content="Evidence-based, tax-aware portfolio management for RRSPs, TFSAs, corporate accounts, and more — always anchored to your goals." />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link href="https://iberianpacific.ca/investment-management" rel="canonical" />
-    <link
-        href="/Assets/Logo-IPFS-colour.png"
-        rel="shortcut icon" type="image/x-icon" />
-    <link href="css/style.css" rel="stylesheet" />
-    <link href="css/core-services.css" rel="stylesheet" />
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
-        rel="stylesheet" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <meta charset="utf-8" />
+  <title>Investments | Iberian Pacific Financial Services</title>
+  <meta content="Investment advice in Vancouver for RRSPs, TFSAs, FHSAs, RRIFs, non-registered and corporate accounts. Diversified, tax-aware portfolios built around your goals and reviewed at least annually." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <link href="https://iberianpacific.ca/investment-management" rel="canonical" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="shortcut icon" type="image/x-icon" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="apple-touch-icon" />
+  <!-- Shared site CSS -->
+  <link href="/css/style.css" rel="stylesheet" />
+  <link href="/css/audience.css" rel="stylesheet" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
   <link href="/css/theme.css" rel="stylesheet" />
 </head>
 
 <body class="on-light">
-    <div id="header-mount"></div>
-    <script>
-        fetch('components/header.html').then(r => r.text()).then(h => { document.getElementById('header-mount').innerHTML = h; });
-    </script>
+  <!-- Header -->
+  <div id="header-mount"></div>
+  <script>
+    fetch('/components/header.html')
+      .then(res => res.text())
+      .then(html => {
+        document.getElementById('header-mount').innerHTML = html;
+        if (window.Webflow && window.Webflow.ready) window.Webflow.ready();
+      })
+      .catch(err => console.error('Failed to load header:', err));
+  </script>
+  <!-- 1. HERO -->
+  <section aria-labelledby="fam-title" class="ip-hero cinematic on-dark fam-hero" data-ip-animate="" style="--hero-img: url('/Assets/investments-hero.webp'); --hero-pos: center 30%;">
+    <!-- Photo: Kampus Production, Pexels (pexels.com/photo/8441820), Pexels License -->
+    <div aria-hidden="true" class="fam-hero-bg"></div>
+    <div aria-hidden="true" class="ring"></div>
+    <div class="wrap">
+      <div class="kicker">Investments</div>
+      <h1 id="fam-title">Growing wealth that lasts.</h1>
+      <p class="sub">Markets move and life changes. We build portfolios designed to hold up through both, anchored to where you're going, not where the market is today.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Free Consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn-primary" href="/investment-calculator.html">Try the Investment Calculator</a>
+      </div>
+    </div>
+  </section>
 
-    <!-- HERO -->
-    <section class="ip-hero cinematic on-dark" aria-label="Investment Management hero" data-ip-animate="">
-        <div class="bg-video" aria-hidden="true">
-            <video autoplay loop muted playsinline preload="auto">
-                <source src="https://www.pexels.com/download/video/8539882/" type="video/mp4" />
-            </video>
-        </div>
-        <div class="ring" aria-hidden="true"></div>
-        <div class="wrap">
-            <div class="kicker">Investment Management</div>
-            <h1>Growing wealth that actually lasts.</h1>
-            <p class="sub">Markets move. Life changes. We build portfolios designed to hold up through both — always
-                anchored to where you're going, not where the market is today.</p>
-            <div class="cta-row">
-                <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank">Book a
-                    Conversation</a>
-                <a class="btn btn-secondary" href="#what-we-manage">Explore the Approach</a>
-            </div>
-        </div>
-    </section>
+  <!-- 2. WHAT WE OFFER -->
+  <section aria-labelledby="fam-offer-title" class="ip-services fam-offer" data-ip-animate="" id="services">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">What We Offer</div>
+        <h2 id="fam-offer-title">The right account for every goal.</h2>
+        <p class="ip-lead">Where you hold an investment matters as much as what you hold. We help you use each account for the job it does best.</p>
+      </div>
+      <ul class="fam-quads">
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-umbrella-beach" aria-hidden="true"></i></span>
+            <h3>Retirement Savings</h3>
+          </div>
+          <p>Build retirement savings now and plan how you will draw on them later.</p>
+          <ul class="fam-quad-list">
+              <li>RRSPs for tax-deferred growth</li>
+              <li>RRIFs for retirement income, timed with CPP and OAS</li>
+              <li>Withdrawal planning to lower lifetime tax</li>
+          </ul>
+          <a class="fam-tile-link" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Plan your retirement <i class="fa-solid fa-arrow-right" aria-hidden="true"></i><span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i></span>
+            <h3>Tax-Free &amp; First Home</h3>
+          </div>
+          <p>Let your savings compound tax-free and get into your first home sooner.</p>
+          <ul class="fam-quad-list">
+              <li>TFSAs used strategically, not just as savings accounts</li>
+              <li>FHSAs for first-time home buyers</li>
+              <li>Choosing the right investments for each account</li>
+          </ul>
+          <a class="fam-tile-link" href="/investment-calculator.html">Try the investment calculator <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </li>
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-people-roof" aria-hidden="true"></i></span>
+            <h3>Non-Registered &amp; Family</h3>
+          </div>
+          <p>Invest beyond your contribution limits and plan for the people you care about.</p>
+          <ul class="fam-quad-list">
+              <li>Tax-efficient non-registered investing</li>
+              <li>Asset location and capital gains planning</li>
+              <li>RESPs for education and RDSPs for disability savings</li>
+          </ul>
+          <a class="fam-tile-link" href="/rdsp-disability-tax-credit.html">Learn about the RDSP <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </li>
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-building" aria-hidden="true"></i></span>
+            <h3>Corporate Investing</h3>
+          </div>
+          <p>Put retained earnings to work inside your corporation.</p>
+          <ul class="fam-quad-list">
+              <li>Corporate investment accounts</li>
+              <li>Managing passive income rules</li>
+              <li>Planning how money comes out of the corporation</li>
+          </ul>
+          <a class="fam-tile-link" href="/incorporated-professionals.html">For incorporated professionals <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- WHAT WE MANAGE -->
-    <section class="coverage-section" id="what-we-manage" data-ip-animate="">
-        <div class="wrap">
-            <div class="section-intro">
-                <div class="kicker">Every Account. One Strategy.</div>
-                <h2>Every account. One strategy.</h2>
-                <p>We don't manage accounts in isolation. Every vehicle is coordinated as part of a single plan.</p>
-            </div>
-            <div class="coverage-grid">
-                <div class="coverage-item">
-                    <h3>RRSP</h3>
-                    <p>Tax-deferred growth and strategic withdrawal planning for retirement — sequenced to minimize your
-                        lifetime tax burden.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>TFSA</h3>
-                    <p>Tax-free compounding used strategically, not just as a savings account. Asset selection inside a
-                        TFSA matters significantly.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>FHSA</h3>
-                    <p>First Home Savings Account planning for eligible clients working toward ownership — combining
-                        RRSP-deductibility with TFSA withdrawal flexibility.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>RRIF</h3>
-                    <p>Retirement income sequencing and drawdown strategy — coordinated with CPP, OAS, and other income
-                        sources to minimize tax.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Non-Registered Accounts</h3>
-                    <p>Tax-efficient investing beyond registered limits — with deliberate asset location and attention
-                        to capital gains exposure.</p>
-                </div>
-                <div class="coverage-item">
-                    <h3>Corporate Investment Accounts</h3>
-                    <p>Retained earnings deployed strategically inside your corporation — balancing passive income rules
-                        and future extraction plans.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- 2b. HOW WE INVEST -->
+  <section aria-labelledby="fam-principles-title" class="fam-principles-section on-dark" data-ip-animate="" id="how-we-invest">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">How We Invest</div>
+        <h2 id="fam-principles-title">Simple principles, applied with discipline.</h2>
+        <p class="ip-lead">Good investing is less about predicting markets and more about a few habits done well, year after year.</p>
+      </div>
+      <ul class="fam-principles">
+        <li class="fam-principle">
+          <span class="fam-tile-icon"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i></span>
+          <h3>The recipe matters most</h3>
+          <p>Your overall mix of investments has a bigger effect on results than any single pick. We get the mix right first.</p>
+        </li>
+        <li class="fam-principle">
+          <span class="fam-tile-icon"><i class="fa-solid fa-globe" aria-hidden="true"></i></span>
+          <h3>Spread your bets</h3>
+          <p>Instead of betting on one company or country, we diversify across thousands of companies around the world.</p>
+        </li>
+        <li class="fam-principle">
+          <span class="fam-tile-icon"><i class="fa-solid fa-piggy-bank" aria-hidden="true"></i></span>
+          <h3>Keep what you earn</h3>
+          <p>High fees and avoidable taxes quietly drain returns over time. We keep both in check.</p>
+        </li>
+        <li class="fam-principle">
+          <span class="fam-tile-icon"><i class="fa-solid fa-volume-xmark" aria-hidden="true"></i></span>
+          <h3>Ignore the noise</h3>
+          <p>Daily headlines make investing feel urgent. A steady plan you stick with beats reacting to every swing.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- PHILOSOPHY (light background) -->
-    <section class="philosophy-section philosophy-light" data-ip-animate="">
-        <div class="wrap">
-            <div class="philosophy-grid">
-                <div class="philosophy-left">
-                    <div class="kicker">Our Philosophy</div>
-                    <h2>How we think about your money.</h2>
-                    <p>We follow a strict, institutional-grade approach, but we believe in explaining it simply. Think of building wealth like getting in shape: consistency, avoiding major mistakes, and following a proven system matters way more than finding a "secret" shortcut.</p>
-                </div>
-                <div class="principle-stack">
-                    <div class="principle-card">
-                        <h3>The Recipe Matters Most</h3>
-                        <p>Instead of trying to guess the absolute best single stock (like searching for one magic ingredient), we focus on the recipe. The overall mix of what you own matters way more than any single investment.</p>
-                    </div>
-                    <div class="principle-card">
-                        <h3>Don't Bet on One Team</h3>
-                        <p>If you put all your money into one company and they mess up, you lose. We spread your money across thousands of companies worldwide. If one player gets injured, the team still wins the championship.</p>
-                    </div>
-                    <div class="principle-card">
-                        <h3>Keep What You Earn</h3>
-                        <p>Making money doesn't matter if you lose it to high fees and taxes. Think of fees like a leaky bucket—we patch the holes and manage your taxes so more of your money actually stays in your pocket.</p>
-                    </div>
-                    <div class="principle-card">
-                        <h3>Ignore the Drama</h3>
-                        <p>The stock market is like social media: lots of drama and noise every single day. We ignore the daily freak-outs and focus on your long-term goals. When it comes to growing wealth, "boring" is a good thing.</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- 3. HOW WE WORK -->
+  <section aria-labelledby="fam-stages-title" class="fam-stages-section" data-ip-animate="" id="how-we-help">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">How We Work</div>
+        <h2 id="fam-stages-title">A clear process, from first meeting to ongoing review.</h2>
+        <p class="ip-lead">No jargon and no pressure. You will always know what we are doing with your money and why.</p>
+      </div>
+      <ol class="fam-stages fam-stages-4">
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">1</span>
+            <h3>Discovery</h3>
+            <ul><li>Your goals, timeline and comfort with risk</li><li>What you own today and what it costs</li><li>The accounts available to you</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">2</span>
+            <h3>Strategy design</h3>
+            <ul><li>An investment mix built for your goals</li><li>Which accounts to use, and in what order</li><li>A plan you can understand and explain</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">3</span>
+            <h3>Implementation</h3>
+            <ul><li>Open or transfer accounts</li><li>Invest according to the plan</li><li>Set up regular contributions</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">4</span>
+            <h3>Ongoing review</h3>
+            <ul><li>Meet at least once a year</li><li>Rebalance when the mix drifts</li><li>Adjust when your life changes</li></ul>
+          </li>
+      </ol>
+    </div>
+  </section>
 
-    <!-- PROCESS -->
-    <section class="process-section" data-ip-animate="">
-        <div class="wrap">
-            <div class="section-intro">
-                <div class="kicker">The Process</div>
-                <h2>What working with us looks like.</h2>
-            </div>
-            <div class="process-steps">
-                <div class="p-step">
-                    <div class="p-step-dot">1</div>
-                    <h3>Discovery</h3>
-                    <p>We understand your full picture before recommending anything — income, goals, existing accounts,
-                        tax situation, and timeline.</p>
-                </div>
-                <div class="p-step">
-                    <div class="p-step-dot">2</div>
-                    <h3>Strategy Design</h3>
-                    <p>We build a coordinated investment plan across all relevant accounts with tax efficiency built in
-                        from the start.</p>
-                </div>
-                <div class="p-step">
-                    <div class="p-step-dot">3</div>
-                    <h3>Implementation</h3>
-                    <p>We put the plan into motion, selecting the right vehicles and structuring each account
-                        appropriately.</p>
-                </div>
-                <div class="p-step">
-                    <div class="p-step-dot">4</div>
-                    <h3>Ongoing Review</h3>
-                    <p>We review at least annually and adjust proactively when your life changes — not just when markets
-                        do.</p>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- 4. COMMON QUESTIONS -->
+  <section aria-labelledby="fam-q-title" class="ip-services fam-questions" data-ip-animate="">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">Questions We Hear Most</div>
+        <h2 id="fam-q-title">Straight answers to common questions.</h2>
+        <p class="ip-lead">Investing should not feel like a mystery. Here is what people usually ask us first.</p>
+      </div>
+      <ul class="fam-qs">
+          <li class="fam-q">
+            <span class="fam-q-tag">Philosophy</span>
+            <h3>"What is your investment philosophy?"</h3>
+            <p>We use an institutional-grade, evidence-based approach and explain it in plain language: broad diversification, low costs and a long-term view.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Accounts</span>
+            <h3>"Which accounts do you manage?"</h3>
+            <p>RRSPs, TFSAs, FHSAs, RRIFs, RESPs, RDSPs, non-registered and corporate investment accounts.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Reviews</span>
+            <h3>"How often will we review my portfolio?"</h3>
+            <p>At least once a year, and sooner when something changes, like a new job, a move or a new family member.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Second Opinion</span>
+            <h3>"Can you look at the investments I already have?"</h3>
+            <p>Yes. We start by reviewing what you own, what it costs and whether it still fits your goals.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Coordination</span>
+            <h3>"Will you work with my accountant?"</h3>
+            <p>Yes. Investment and tax decisions work best together, so we coordinate with your accountant when it helps your plan.</p>
+          </li>
+          <li class="fam-q fam-q-feature on-dark">
+            <h3>Have a question we did not cover?</h3>
+            <p>Read our <a href="/faq.html">full FAQ</a>, or book a free, no-obligation conversation and ask us directly.</p>
+            <a class="btn btn-primary" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Conversation<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- FAQ TEASER -->
-    <section class="faq-teaser" data-ip-animate="">
-        <div class="wrap">
-            <div class="section-intro">
-                <div class="kicker">Common Questions</div>
-                <h2>Questions we hear most.</h2>
-            </div>
-            <div class="faq-accordion">
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>What is your investment philosophy?</span>
-                        <i class="fa-solid fa-plus faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>We follow an institutional-grade, CFA-style approach, but we explain it simply. We focus on getting your overall investment mix right, diversifying globally, minimizing taxes and fees, and ignoring short-term market drama to focus on your long-term goals.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>What accounts do you manage?</span>
-                        <i class="fa-solid fa-plus faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>We manage RRSPs, TFSAs, FHSAs, RRIFs, non-registered accounts, and corporate investment
-                            accounts. Every account is coordinated as part of one integrated strategy.</p>
-                    </div>
-                </div>
-                <div class="faq-item">
-                    <button class="faq-question">
-                        <span>How often will we review my portfolio?</span>
-                        <i class="fa-solid fa-plus faq-icon"></i>
-                    </button>
-                    <div class="faq-answer">
-                        <p>We conduct formal reviews at least annually, but we proactively reach out whenever there's a
-                            meaningful change in markets, legislation, or your personal situation that warrants
-                            attention.</p>
-                    </div>
-                </div>
-            </div>
-            <a class="faq-link" href="faq.html">View all frequently asked questions <i
-                    class="fa-solid fa-arrow-right"></i></a>
+  <!-- 5. RESOURCES -->
+  <section aria-labelledby="fam-res-title" class="fam-resources" data-ip-animate="" id="resources">
+    <div class="ip-container">
+      <div class="fam-res-head">
+        <div class="ip-services-header">
+          <div class="kicker">Free Resources</div>
+          <h2 id="fam-res-title">Tools to get you started.</h2>
+          <p class="ip-lead">Free calculators, rates and guides you can use on your own.</p>
         </div>
-    </section>
+        <a class="fam-btn fam-btn-outline" href="/resources.html">View All Resources</a>
+      </div>
+      <ul class="fam-res-grid">
+          <li class="fam-res">
+            <span class="fam-res-cat">Calculator</span>
+            <h3>Investment Calculator</h3>
+            <p>See how regular contributions could grow over time.</p>
+            <a class="fam-res-link" href="/investment-calculator.html">Open<span class="visually-hidden"> Investment Calculator</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Rates</span>
+            <h3>GIC Rates</h3>
+            <p>Compare current guaranteed investment certificate rates.</p>
+            <a class="fam-res-link" href="/gic-rates.html">Open<span class="visually-hidden"> GIC Rates</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Article</span>
+            <h3>TFSA or RRSP: Which First?</h3>
+            <p>A plain-language look at which account to use first.</p>
+            <a class="fam-res-link" href="https://studentfinancial.ca/article-tfsa-vs-rrsp" target="_blank" rel="noopener noreferrer">Open<span class="visually-hidden"> TFSA or RRSP: Which First?</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i><span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Assessment</span>
+            <h3>Financial Wellness Assessment</h3>
+            <p>About 5 minutes. A quick check on your financial health.</p>
+            <a class="fam-res-link" href="/financial-wellness-assessment.html">Open<span class="visually-hidden"> Financial Wellness Assessment</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Template</span>
+            <h3>Budgeting Template</h3>
+            <p>Find the money to invest each month with a simple budget.</p>
+            <a class="fam-res-link" href="/budgeting-template.html">Open<span class="visually-hidden"> Budgeting Template</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Articles</span>
+            <h3>Insights</h3>
+            <p>Practical articles on investing, tax and planning from our team.</p>
+            <a class="fam-res-link" href="/insights.html">Open<span class="visually-hidden"> Insights</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- CTA -->
-    <div id="cta-mount"></div>
+  <!-- ═══════════════════════════════════════════════════════
+     6. CTA & FOOTER
+════════════════════════════════════════════════════════ -->
+  <div id="cta-mount"></div>
     <script>
       fetch('/components/cta.html')
         .then(res => res.text())
         .then(html => document.getElementById('cta-mount').innerHTML = html)
         .catch(err => console.error('Failed to load call to action:', err));
     </script>
-
-    <div id="footer-mount"></div>
-    <script>fetch('components/footer.html').then(r => r.text()).then(h => document.getElementById('footer-mount').innerHTML = h);</script>
-    <script src="js/script.js"></script>
-    <script src="js/core-services.js"></script>
+  <!-- Footer Mount -->
+  <div id="footer-mount"></div>
+  <script>
+    fetch('/components/footer.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('footer-mount').innerHTML = html)
+      .catch(err => console.error('Failed to load footer:', err));
+  </script>
+  <!-- Scripts -->
+  <script src="/js/script.js"></script>
 </body>
 
 </html>

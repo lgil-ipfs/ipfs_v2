@@ -334,7 +334,7 @@ const tipLibrary = {
   cashflow: {
     low:  { sectionLabel: 'Cash Flow', title: 'Start With a Simple Budget', body: "You don't need a complex system. Start by tracking just your top 5 expenses this week. The awareness alone changes behaviour — and it's the first thing we'll want to understand together.", link: 'contact.html', linkText: 'Talk to an Advisor' },
     mid:  { sectionLabel: 'Cash Flow', title: 'Build Your Emergency Buffer', body: "Even a modest amount set aside changes everything psychologically and practically. A high-interest savings account or short-term GIC is a common place to build this cushion.", link: 'gic-rates.html', linkText: 'See Current GIC Rates' },
-    high: { sectionLabel: 'Cash Flow', title: 'Optimize Your Cash Flow System', body: "You're doing great. Consider automating your savings, and revisiting how your surplus cash flow is allocated across investment accounts.", link: 'investment-management.html', linkText: 'Explore Investment Management' }
+    high: { sectionLabel: 'Cash Flow', title: 'Optimize Your Cash Flow System', body: "You're doing great. Consider automating your savings, and revisiting how your surplus cash flow is allocated across investment accounts.", link: 'investment-management.html', linkText: 'Explore Investments' }
   },
   debt: {
     low:  { sectionLabel: 'Debt & Credit', title: 'Know What You Owe — Today', body: "The scariest step is writing down every debt with its interest rate. Do it this week, then bring it to a conversation with an advisor who can help you build a realistic repayment plan.", link: 'contact.html', linkText: 'Talk to an Advisor' },
@@ -344,7 +344,7 @@ const tipLibrary = {
   savings: {
     low:  { sectionLabel: 'Savings & Investing', title: 'Open a TFSA This Week', body: "A TFSA is one of the most powerful savings tools available to Canadians. Every year you don't use your contribution room is an opportunity cost you can't recover.", link: 'investment-calculator.html', linkText: 'Compare FHSA / TFSA / RRSP' },
     mid:  { sectionLabel: 'Savings & Investing', title: 'Understand the Power of Compounding', body: "The single biggest driver of long-term growth isn't the size of your contributions — it's how long they've had to compound. Starting now, even modestly, matters more than waiting to start big.", link: 'investment-calculator.html', linkText: 'Model Your Growth' },
-    high: { sectionLabel: 'Savings & Investing', title: 'Make the Most of Your Registered Accounts', body: "You're building strong savings habits — now make sure your TFSA, RRSP, and non-registered accounts are working together as efficiently as possible for your tax situation.", link: 'investment-management.html', linkText: 'Explore Investment Management' }
+    high: { sectionLabel: 'Savings & Investing', title: 'Make the Most of Your Registered Accounts', body: "You're building strong savings habits — now make sure your TFSA, RRSP, and non-registered accounts are working together as efficiently as possible for your tax situation.", link: 'investment-management.html', linkText: 'Explore Investments' }
   },
   goals: {
     low:  { sectionLabel: 'Financial Goals', title: 'Set One Clear Financial Goal', body: "Pick one goal — just one — and write it down with a dollar amount and a date. That specificity changes everything, and it's exactly where a first conversation with an advisor is most useful.", link: 'contact.html', linkText: 'Book a Conversation' },
