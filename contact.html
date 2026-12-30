@@ -48,8 +48,8 @@
                     just have a question about your portfolio, we're here to help. The first conversation is
                     complimentary.</p>
                 <div class="ct-actions">
-                    <a class="ct-btn" href="https://cal.com/iberian-pacific" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-regular fa-calendar" aria-hidden="true"></i> Book a Free Consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+                    <a class="ct-btn" href="#book">
+                        <i class="fa-regular fa-calendar" aria-hidden="true"></i> Book a Free Consultation</a>
                     <a class="ct-btn ct-btn-outline" href="tel:+16049168819">
                         <i class="fa-solid fa-phone" aria-hidden="true"></i> Call 604-916-8819</a>
                 </div>
@@ -74,8 +74,8 @@
                 <li class="ct-way">
                     <span class="ct-way-icon"><i class="fa-regular fa-calendar-check" aria-hidden="true"></i></span>
                     <h3>Book a consultation</h3>
-                    <p>A relaxed 20 to 30 minute chat about your picture and goals, at a time that suits you.</p>
-                    <a href="https://cal.com/iberian-pacific" target="_blank" rel="noopener noreferrer">Choose a time<span class="visually-hidden"> (opens in a new tab)</span></a>
+                    <p>A no-cost introductory conversation about your goals, at a time that suits you.</p>
+                    <a href="#book">Choose a time</a>
                 </li>
                 <li class="ct-way">
                     <span class="ct-way-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
@@ -102,70 +102,24 @@
     <!-- 3. FORM + DETAILS -->
     <section class="ct-main" aria-labelledby="ct-form-title">
         <div class="wrap ct-main-grid">
-            <div class="ct-form-card">
-                <h2 id="ct-form-title">Send us a message</h2>
-                <p class="ct-form-intro">Tell us a little about what you're looking for and we'll get back to you within
-                    one business day.</p>
-
-                <div class="form-success" id="form-success" role="status">
-                    <strong>Message received.</strong> We'll be in touch within one business day.
-                </div>
-                <div class="form-error" id="form-error" role="alert">
-                    Something went wrong. Please try again or email us directly at <a
-                        href="mailto:info@iberianpacific.ca">info@iberianpacific.ca</a>.
-                </div>
-
-                <form id="contact-form" action="https://formspree.io/f/mojkvzry" method="POST" novalidate>
-                    <div class="ct-row">
-                        <div class="form-group">
-                            <label for="name">Full name <span class="ct-req">(required)</span></label>
-                            <input type="text" id="name" name="name" autocomplete="name" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email">Email address <span class="ct-req">(required)</span></label>
-                            <input type="email" id="email" name="email" autocomplete="email" required>
-                        </div>
-                    </div>
-                    <div class="ct-row">
-                        <div class="form-group">
-                            <label for="phone">Phone <span class="ct-opt">(optional)</span></label>
-                            <input type="tel" id="phone" name="phone" autocomplete="tel">
-                        </div>
-                        <div class="form-group">
-                            <label for="category">How can we help?</label>
-                            <select id="category" name="category">
-                                <option value="general">General inquiry</option>
-                                <option value="investments">Investments</option>
-                                <option value="insurance">Insurance</option>
-                                <option value="business">Business owner planning</option>
-                                <option value="professional">Incorporated professional</option>
-                                <option value="family">Individual &amp; family planning</option>
-                                <option value="literacy">Financial literacy sessions</option>
-                                <option value="other">Other</option>
-                            </select>
-                        </div>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Your message <span class="ct-req">(required)</span></label>
-                        <textarea id="message" name="message" rows="5"
-                            placeholder="Tell us a bit about your situation" required></textarea>
-                    </div>
-                    <button type="submit" class="ct-btn ct-submit" id="submit-btn">
-                        <span class="btn-spinner" aria-hidden="true"></span>
-                        <span class="btn-label">Send Message</span>
-                    </button>
-                    <p class="ct-privacy">Please don't include account numbers or other sensitive details. See our
-                        <a href="/privacy.html">privacy policy</a>.</p>
-                </form>
+            <div class="ct-form-card ct-cal-card" id="book">
+                <h2 id="ct-form-title">Book your free consultation</h2>
+                <p class="ct-form-intro">Choose a day, a time and a length (15, 30 or 45 minutes) for a no-cost introductory
+                    conversation about your goals. You'll get a confirmation by email right away.</p>
+                <div class="ct-cal" id="ct-cal-inline" aria-label="Booking calendar"></div>
+                <p class="ct-cal-fallback">Calendar not loading? <a href="https://cal.com/iberian-pacific/introduction" target="_blank"
+                        rel="noopener noreferrer">Book on cal.com<span class="visually-hidden"> (opens in a new tab)</span></a>,
+                    call <a href="tel:+16049168819">604-916-8819</a> or email
+                    <a href="mailto:info@iberianpacific.ca">info@iberianpacific.ca</a>.</p>
             </div>
 
             <aside class="ct-side" aria-label="More ways we can help">
                 <div class="ct-panel">
                     <h2>What happens next</h2>
                     <ol class="ct-steps">
-                        <li><strong>We reply</strong> within one business day.</li>
-                        <li><strong>A short first conversation</strong> about your picture and goals, at no cost.</li>
-                        <li><strong>A clear plan</strong>, with your options explained in plain language.</li>
+                        <li><strong>Pick a time</strong> in the calendar above.</li>
+                        <li><strong>Check your inbox</strong> for a confirmation with the meeting details.</li>
+                        <li><strong>We meet</strong>, talk through your goals and agree on clear next steps.</li>
                     </ol>
                 </div>
                 <div class="ct-panel">
@@ -215,7 +169,22 @@
 
     <script src="js/script.js"></script>
 
-    <script src="js/contact.js"></script>
+    <!-- Cal.com inline booking calendar (official embed) -->
+    <script type="text/javascript">
+        (function (C, A, L) { let p = function (a, ar) { a.q.push(ar); }; let d = C.document; C.Cal = C.Cal || function () { let cal = C.Cal; let ar = arguments; if (!cal.loaded) { cal.ns = {}; cal.q = cal.q || []; d.head.appendChild(d.createElement("script")).src = A; cal.loaded = true; } if (ar[0] === L) { const api = function () { p(api, arguments); }; const namespace = ar[1]; api.q = api.q || []; if (typeof namespace === "string") { cal.ns[namespace] = cal.ns[namespace] || api; p(cal.ns[namespace], ar); p(cal, ["initNamespace", namespace]); } else p(cal, ar); return; } p(cal, ar); }; })(window, "https://app.cal.com/embed/embed.js", "init");
+        Cal("init", "ipcontact", { origin: "https://app.cal.com" });
+        Cal.ns.ipcontact("inline", {
+            elementOrSelector: "#ct-cal-inline",
+            calLink: "iberian-pacific/introduction",
+            config: { layout: "month_view" }
+        });
+        Cal.ns.ipcontact("ui", {
+            cssVarsPerTheme: { light: { "cal-brand": "#6B0F11" }, dark: { "cal-brand": "#DEAA31" } },
+            hideEventTypeDetails: false,
+            layout: "month_view",
+            theme: "light"
+        });
+    </script>
 
 </body>
 
