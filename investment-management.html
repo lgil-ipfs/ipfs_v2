@@ -86,64 +86,311 @@
         <div class="ip-services-header">
           <div class="kicker">What We Help With</div>
           <h2 id="fam-offer-title">The right account for every goal.</h2>
-          <p class="ip-lead">Where you hold an investment matters as much as what you hold. We help you use each account for the job it does best.</p>
+          <p class="ip-lead">Where you hold an investment matters as much as what you hold. Select any account to learn how it works.</p>
         </div>
-      <ul class="fam-quads">
-        <li class="fam-quad">
-          <div class="fam-quad-head">
-            <span class="fam-tile-icon"><i class="fa-solid fa-umbrella-beach" aria-hidden="true"></i></span>
-            <h3>Retirement &amp; Pensions</h3>
-          </div>
-          <p>Build retirement savings and turn them into income that lasts.</p>
-          <ul class="fam-quad-list">
-              <li>RRSPs and RRIFs</li>
-              <li>Workplace pensions, LIRAs and LIFs</li>
-              <li>Retirement income timed with CPP and OAS</li>
-          </ul>
-          <a class="fam-tile-link" href="#questions">Pension questions <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+      <ul class="inv-accts">
+        <li>
+          <button type="button" class="inv-acct" data-acct="rrsp" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-piggy-bank"></i></span>
+            <span class="inv-acct-tag">Retirement</span>
+            <span class="inv-acct-name">RRSP</span>
+            <span class="inv-acct-short">Save for retirement and lower your taxes today.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the RRSP</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
         </li>
-        <li class="fam-quad">
-          <div class="fam-quad-head">
-            <span class="fam-tile-icon"><i class="fa-solid fa-house-chimney" aria-hidden="true"></i></span>
-            <h3>Tax-Free &amp; First Home</h3>
-          </div>
-          <p>Let your savings grow tax-free and get into your first home sooner.</p>
-          <ul class="fam-quad-list">
-              <li>TFSAs used strategically</li>
-              <li>FHSAs for first-time buyers</li>
-              <li>The right investments in each account</li>
-          </ul>
-          <a class="fam-tile-link" href="/investment-calculator.html">Try the investment calculator <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <li>
+          <button type="button" class="inv-acct" data-acct="spousal" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-user-group"></i></span>
+            <span class="inv-acct-tag">Retirement</span>
+            <span class="inv-acct-name">Spousal RRSP</span>
+            <span class="inv-acct-short">Balance retirement income with your spouse or partner.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the Spousal RRSP</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
         </li>
-        <li class="fam-quad">
-          <div class="fam-quad-head">
-            <span class="fam-tile-icon"><i class="fa-solid fa-people-roof" aria-hidden="true"></i></span>
-            <h3>Education &amp; Disability Savings</h3>
-          </div>
-          <p>Make the most of the government grants available to your family.</p>
-          <ul class="fam-quad-list">
-              <li>RESPs for a child's education</li>
-              <li>RDSPs for a loved one with a disability</li>
-              <li>Claiming the grants you are entitled to</li>
-          </ul>
-          <a class="fam-tile-link" href="/rdsp-disability-tax-credit.html">Learn about the RDSP <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <li>
+          <button type="button" class="inv-acct" data-acct="tfsa" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-seedling"></i></span>
+            <span class="inv-acct-tag">Tax-Free</span>
+            <span class="inv-acct-name">TFSA</span>
+            <span class="inv-acct-short">Grow your savings tax-free and withdraw any time.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the TFSA</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
         </li>
-        <li class="fam-quad">
-          <div class="fam-quad-head">
-            <span class="fam-tile-icon"><i class="fa-solid fa-building" aria-hidden="true"></i></span>
-            <h3>Corporate Investing</h3>
-          </div>
-          <p>Put retained earnings to work inside your corporation.</p>
-          <ul class="fam-quad-list">
-              <li>Corporate investment accounts</li>
-              <li>Managing passive income rules</li>
-              <li>Getting money out tax-efficiently</li>
-          </ul>
-          <a class="fam-tile-link" href="/incorporated-professionals.html">For incorporated professionals <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        <li>
+          <button type="button" class="inv-acct" data-acct="fhsa" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-house-chimney"></i></span>
+            <span class="inv-acct-tag">First Home</span>
+            <span class="inv-acct-name">FHSA</span>
+            <span class="inv-acct-short">Save for your first home with a deduction and tax-free withdrawal.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the FHSA</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="resp" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-graduation-cap"></i></span>
+            <span class="inv-acct-tag">Education</span>
+            <span class="inv-acct-name">RESP</span>
+            <span class="inv-acct-short">Save for a child's education with government grants.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the RESP</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="rdsp" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-hand-holding-heart"></i></span>
+            <span class="inv-acct-tag">Disability</span>
+            <span class="inv-acct-name">RDSP</span>
+            <span class="inv-acct-short">Long-term savings for a person with a disability.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the RDSP</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="nonreg" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-chart-line"></i></span>
+            <span class="inv-acct-tag">Taxable</span>
+            <span class="inv-acct-name">Non-Registered</span>
+            <span class="inv-acct-short">Invest with no limits on contributions or withdrawals.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the Non-Registered</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="corp" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-building"></i></span>
+            <span class="inv-acct-tag">Corporate</span>
+            <span class="inv-acct-name">Corporate Investment Account</span>
+            <span class="inv-acct-short">Invest retained earnings inside your corporation.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the Corporate Investment Account</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="lira" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-lock"></i></span>
+            <span class="inv-acct-tag">Pension</span>
+            <span class="inv-acct-name">LIRA</span>
+            <span class="inv-acct-short">Hold pension money when you leave an employer.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the LIRA</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="rrif" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-money-bill-wave"></i></span>
+            <span class="inv-acct-tag">Retirement Income</span>
+            <span class="inv-acct-name">RRIF &amp; LIF</span>
+            <span class="inv-acct-short">Turn your savings into retirement income.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the RRIF &amp; LIF</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="ipp" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-briefcase"></i></span>
+            <span class="inv-acct-tag">Business Owners</span>
+            <span class="inv-acct-name">Individual Pension Plan</span>
+            <span class="inv-acct-short">A personal pension plan for incorporated owners.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the Individual Pension Plan</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="inv-acct" data-acct="group" aria-haspopup="dialog">
+            <span class="fam-tile-icon" aria-hidden="true"><i class="fa-solid fa-people-group"></i></span>
+            <span class="inv-acct-tag">Workplace</span>
+            <span class="inv-acct-name">Group RRSP &amp; DPSP</span>
+            <span class="inv-acct-short">Retirement savings plans for your team.</span>
+            <span class="inv-acct-more">Learn More<span class="visually-hidden"> about the Group RRSP &amp; DPSP</span> <i class="fa-solid fa-plus" aria-hidden="true"></i></span>
+          </button>
         </li>
       </ul>
+      <div class="inv-disclaimer">
+        <p>Mutual funds and ETFs offered through Monarch Wealth Corporation. Commissions, trailing commissions, management fees, and expenses may all be associated with mutual fund investments. Investment returns are not guaranteed: mutual funds and ETFs fluctuate in value and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules and limits shown are summarized for educational purposes, can change, and may not apply to your situation.</p>
+      </div>
     </div>
   </section>
+
+  <dialog class="acct-dialog" id="acct-dialog" aria-labelledby="acct-dialog-title">
+    <button type="button" class="acct-close" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+    <div class="acct-dialog-body"></div>
+  </dialog>
+  <template id="acct-rrsp">
+    <span class="inv-acct-tag">Retirement</span>
+    <h3>Registered Retirement Savings Plan (RRSP)</h3>
+    <p>An RRSP helps you save for retirement. Contributions are tax-deductible, so they can lower your tax bill today, and your investments grow tax-deferred until you withdraw them.</p>
+    <ul class="fam-quad-list">
+      <li>You can contribute up to 18% of last year's earned income, to an annual maximum. Unused room carries forward.</li>
+      <li>Withdrawals are taxed as income, ideally in retirement when your tax rate may be lower.</li>
+      <li>The Home Buyers' Plan and Lifelong Learning Plan let you borrow from your RRSP for a first home or for education.</li>
+      <li>You must convert it to a RRIF or an annuity by the end of the year you turn 71.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Open an RRSP<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-spousal">
+    <span class="inv-acct-tag">Retirement</span>
+    <h3>Spousal RRSP</h3>
+    <p>A spousal RRSP lets the higher-earning spouse or common-law partner contribute to an RRSP in the other partner's name. The contributor gets the tax deduction, and the savings are later taxed in the lower earner's hands.</p>
+    <ul class="fam-quad-list">
+      <li>Contributions use the contributor's own RRSP room.</li>
+      <li>It can help balance retirement income between partners and lower your combined tax.</li>
+      <li>Money withdrawn within three years of a contribution may be taxed back to the contributor.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Open a Spousal RRSP<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-tfsa">
+    <span class="inv-acct-tag">Tax-Free</span>
+    <h3>Tax-Free Savings Account (TFSA)</h3>
+    <p>A TFSA lets your investments grow tax-free. You don't get a deduction when you contribute, but growth and withdrawals are not taxed.</p>
+    <ul class="fam-quad-list">
+      <li>Contribution room builds every year from age 18, and unused room carries forward.</li>
+      <li>Withdrawals are added back to your room at the start of the next year.</li>
+      <li>It can hold investments, not just cash, which is where it really pays off.</li>
+      <li>Over-contributing triggers a monthly penalty, so keep track of your room.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Open a TFSA<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-fhsa">
+    <span class="inv-acct-tag">First Home</span>
+    <h3>First Home Savings Account (FHSA)</h3>
+    <p>The FHSA combines the best of an RRSP and a TFSA for first-time home buyers. Contributions are tax-deductible, and qualifying withdrawals to buy your first home are tax-free.</p>
+    <ul class="fam-quad-list">
+      <li>Contribute up to $8,000 a year, to a lifetime limit of $40,000.</li>
+      <li>You must be a Canadian resident, at least 18 and a first-time home buyer.</li>
+      <li>The account can stay open for up to 15 years.</li>
+      <li>Savings you do not use for a home can move to your RRSP without using RRSP room.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Open an FHSA<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-resp">
+    <span class="inv-acct-tag">Education</span>
+    <h3>Registered Education Savings Plan (RESP)</h3>
+    <p>An RESP helps you save for a child's education after high school. Growth is tax-sheltered, and the government adds grants to your contributions.</p>
+    <ul class="fam-quad-list">
+      <li>The Canada Education Savings Grant adds 20% on the first $2,500 you contribute each year, up to $500 a year and $7,200 per child.</li>
+      <li>Lower-income families may receive the Canada Learning Bond, and children in B.C. may qualify for the one-time B.C. Training and Education Savings Grant.</li>
+      <li>Family plans can cover brothers and sisters together.</li>
+      <li>Grants and growth are taxed in the student's hands when withdrawn, often at a low rate.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Open an RESP<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-rdsp">
+    <span class="inv-acct-tag">Disability</span>
+    <h3>Registered Disability Savings Plan (RDSP)</h3>
+    <p>An RDSP helps a person who qualifies for the Disability Tax Credit save for the long term. Growth is tax-sheltered, and the government can add grants and bonds.</p>
+    <ul class="fam-quad-list">
+      <li>The Canada Disability Savings Grant can add up to $3,500 a year, to a lifetime maximum of $70,000, depending on family income.</li>
+      <li>Lower-income beneficiaries may receive the Canada Disability Savings Bond, up to $1,000 a year, with no contribution required.</li>
+      <li>Contributions are allowed until the end of the year the beneficiary turns 59, up to $200,000 in total.</li>
+      <li>Grants and bonds may need to be repaid if money is withdrawn within 10 years.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Open an RDSP<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="fam-tile-link" href="/rdsp-disability-tax-credit.html">Learn about the RDSP and DTC <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-nonreg">
+    <span class="inv-acct-tag">Taxable</span>
+    <h3>Non-Registered Account</h3>
+    <p>A non-registered account is a regular investment account with no contribution limits and no restrictions on withdrawals. It is often the next step once your registered accounts are full.</p>
+    <ul class="fam-quad-list">
+      <li>Interest, dividends and realized capital gains are taxed in the year you earn them.</li>
+      <li>Canadian dividends and capital gains generally get better tax treatment than interest.</li>
+      <li>Holding the right investments in the right accounts can lower your overall tax.</li>
+      <li>It can be held in your own name or jointly.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Open a Non-Registered Account<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-corp">
+    <span class="inv-acct-tag">Corporate</span>
+    <h3>Corporate Investment Account</h3>
+    <p>A corporate investment account lets incorporated business owners and professionals invest surplus cash held in the corporation, instead of leaving it in a low-interest bank account.</p>
+    <ul class="fam-quad-list">
+      <li>Investment income in a corporation is taxed differently from active business income.</li>
+      <li>Passive investment income above $50,000 a year can reduce your small business deduction.</li>
+      <li>The capital dividend account can let you take part of your capital gains out of the corporation tax-free.</li>
+      <li>We coordinate with your accountant so investing and withdrawals fit your tax plan.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Open a Corporate Account<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="fam-tile-link" href="/incorporated-professionals.html">For incorporated professionals <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-lira">
+    <span class="inv-acct-tag">Pension</span>
+    <h3>Locked-In Retirement Account (LIRA)</h3>
+    <p>A LIRA holds pension money transferred out of an employer's pension plan, usually when you leave a job. You invest it much like an RRSP, but the money is locked in for retirement.</p>
+    <ul class="fam-quad-list">
+      <li>Generally you cannot withdraw from a LIRA until you convert it to retirement income.</li>
+      <li>When you are ready for income, you convert it to a Life Income Fund (LIF) or buy an annuity.</li>
+      <li>Some rules, including when part of it can be unlocked, depend on whether your pension is provincially or federally regulated.</li>
+      <li>We help you compare transferring the commuted value with keeping your pension before you decide.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Pension Review<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-rrif">
+    <span class="inv-acct-tag">Retirement Income</span>
+    <h3>Registered Retirement Income Fund (RRIF) and Life Income Fund (LIF)</h3>
+    <p>A RRIF turns your RRSP into a steady retirement income. A LIF does the same for locked-in pension money from a LIRA.</p>
+    <ul class="fam-quad-list">
+      <li>You must convert your RRSP to a RRIF or an annuity by the end of the year you turn 71, and you can do it earlier.</li>
+      <li>Each year you must withdraw at least a minimum amount, based on your age.</li>
+      <li>A LIF also has a maximum yearly withdrawal, which helps the money last through retirement.</li>
+      <li>Withdrawals are taxed as income, so timing them with CPP and OAS matters.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Plan Your Retirement Income<span class="visually-hidden"> (opens in a new tab)</span></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-ipp">
+    <span class="inv-acct-tag">Business Owners</span>
+    <h3>Individual Pension Plan (IPP)</h3>
+    <p>An IPP is a defined benefit pension plan set up by your corporation, usually for a business owner or key employee. It can allow larger tax-deductible contributions than an RRSP, especially from your 40s onward.</p>
+    <ul class="fam-quad-list">
+      <li>Contributions are made and deducted by your corporation.</li>
+      <li>It is best suited to owners who pay themselves a steady salary.</li>
+      <li>It provides a predictable retirement income.</li>
+      <li>It has actuarial and administration requirements, so we help you decide whether it is worth it.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Ask About an IPP<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="fam-tile-link" href="/business-owners.html">For business owners <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
+  <template id="acct-group">
+    <span class="inv-acct-tag">Workplace</span>
+    <h3>Group RRSP and Deferred Profit Sharing Plan (DPSP)</h3>
+    <p>Group plans let employers help employees save for retirement. A Group RRSP is an RRSP set up through work, and a DPSP receives contributions from the employer only.</p>
+    <ul class="fam-quad-list">
+      <li>Employees can contribute through payroll, with tax savings on each paycheque.</li>
+      <li>Employers can match contributions to attract and keep great people.</li>
+      <li>DPSP contributions are deductible for the employer and are not taxed for employees until withdrawn.</li>
+      <li>We help businesses set up and review group plans.</li>
+    </ul>
+    <div class="acct-actions">
+      <a class="acct-btn" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Talk About a Group Plan<span class="visually-hidden"> (opens in a new tab)</span></a>
+      <a class="fam-tile-link" href="/corporate-benefits.html">Corporate &amp; employee benefits <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+    </div>
+    <p class="acct-note">Mutual funds and ETFs offered through Monarch Wealth Corporation. Investment returns are not guaranteed. Values fluctuate and past performance may not be repeated. Please read the prospectus/fund facts before investing. Account rules are summarized for education and can change.</p>
+  </template>
 
   <!-- 4. QUESTIONS -->
   <section aria-labelledby="inv-q-title" class="inv-questions sec-white" data-ip-animate="" id="questions">
@@ -206,6 +453,7 @@
   </script>
   <!-- Scripts -->
   <script src="/js/script.js"></script>
+  <script src="/js/account-dialog.js" defer></script>
 </body>
 
 </html>
