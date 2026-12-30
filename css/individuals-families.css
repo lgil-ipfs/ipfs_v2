@@ -338,3 +338,81 @@
   .fam-stages-section,
   .fam-resources { padding: 56px 0; }
 }
+
+/* ── What we offer: four quadrants ──────────────────────── */
+.fam-quads {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.fam-quad {
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  border: 1px solid var(--cream-mid);
+  border-top: 4px solid var(--maroon);
+  border-radius: var(--radius-sm);
+  padding: 32px 32px 28px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.fam-quad:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(19, 0, 0, .08);
+}
+
+.fam-quad-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.fam-quad-head .fam-tile-icon { margin: 0; flex-shrink: 0; }
+
+.fam-quad h3 {
+  font-size: 1.4rem !important;
+  line-height: 1.25 !important;
+  margin: 0;
+}
+
+.fam-quad > p {
+  font-size: 16.5px;
+  line-height: 1.6 !important;
+  margin: 0 0 16px;
+}
+
+.fam-quad-list {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  flex-grow: 1;
+}
+
+.fam-quad-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 15.5px;
+  line-height: 1.55 !important;
+  margin-bottom: 8px;
+}
+
+.fam-quad-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: .6em;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+@media (max-width: 760px) {
+  .fam-quads { grid-template-columns: 1fr; }
+  .fam-quad { padding: 26px 22px 24px; }
+}
