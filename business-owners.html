@@ -2,391 +2,271 @@
 <html lang="en" data-wf-domain="www.iberianpacific.ca">
 
 <head>
-    <meta charset="utf-8" />
-    <title>Business Owners | Iberian Pacific Financial Services</title>
-    <meta content="Financial strategies designed for Canadian business owners — corporate insurance, tax efficiency, and succession planning." name="description" />
-    <meta content="width=device-width, initial-scale=1" name="viewport" />
-    <link href="https://iberianpacific.ca" rel="canonical" />
-    <link
-        href="/Assets/Logo-IPFS-colour.png"
-        rel="shortcut icon" type="image/x-icon" />
-    <link
-        href="/Assets/Logo-IPFS-colour.png"
-        rel="apple-touch-icon" />
-    <!-- Shared site CSS -->
-    <link href="/css/style.css" rel="stylesheet" />
-    <link href="/css/business-owners.css" rel="stylesheet" />
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
-        rel="stylesheet" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <meta charset="utf-8" />
+  <title>Business Owners | Iberian Pacific Financial Services</title>
+  <meta content="Financial planning for Canadian business owners: group benefits, key person and owner protection, tax-efficient wealth and succession planning, coordinated with your accountant." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <link href="https://iberianpacific.ca/business-owners" rel="canonical" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="shortcut icon" type="image/x-icon" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="apple-touch-icon" />
+  <!-- Shared site CSS -->
+  <link href="/css/style.css" rel="stylesheet" />
+  <link href="/css/audience.css" rel="stylesheet" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
   <link href="/css/theme.css" rel="stylesheet" />
 </head>
 
 <body class="on-light">
-    <!-- Header -->
-    <div id="header-mount"></div>
-    <script>
-        fetch('/components/header.html')
-            .then(res => res.text())
-            .then(html => {
-                document.getElementById('header-mount').innerHTML = html;
-                if (window.Webflow && window.Webflow.ready) window.Webflow.ready();
-            })
-            .catch(err => console.error('Failed to load header:', err));
-    </script>
+  <!-- Header -->
+  <div id="header-mount"></div>
+  <script>
+    fetch('/components/header.html')
+      .then(res => res.text())
+      .then(html => {
+        document.getElementById('header-mount').innerHTML = html;
+        if (window.Webflow && window.Webflow.ready) window.Webflow.ready();
+      })
+      .catch(err => console.error('Failed to load header:', err));
+  </script>
+  <!-- 1. HERO -->
+  <section aria-labelledby="fam-title" class="ip-hero cinematic on-dark fam-hero" data-ip-animate="" style="--hero-img: url('/Assets/business-owners-hero.webp'); --hero-pos: center 30%;">
+    <!-- Photo: fauxels, Pexels (pexels.com/photo/3184296), Pexels License -->
+    <div aria-hidden="true" class="fam-hero-bg"></div>
+    <div aria-hidden="true" class="ring"></div>
+    <div class="wrap">
+      <div class="kicker">Business Owners</div>
+      <h1 id="fam-title">Protecting your life's work.</h1>
+      <p class="sub">Your business is more than an asset. It's your legacy. We help you look after your team, protect the people the business depends on, and make sure your wealth works as hard as you do.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Free Consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn-primary" href="/corporate-benefits.html">Explore Group Benefits</a>
+      </div>
+    </div>
+  </section>
 
-    <!-- 1. HERO -->
-    <section aria-label="Business Owners hero" class="ip-hero cinematic on-dark" data-ip-animate="">
-        <div aria-hidden="true" class="bg-video">
-            <video autoplay loop muted playsinline preload="auto">
-                <source src="https://www.pexels.com/download/video/2865276/" type="video/mp4" />
-            </video>
-        </div>
-        <div aria-hidden="true" class="ring"></div>
-        <div class="wrap">
-            <div class="kicker">Business Owners</div>
-            <h1>Protecting your life's work.</h1>
-            <p class="sub">Your business is more than an asset—it's your legacy. We help you navigate complex corporate
-                tax structures, protect your key people, and ensure your wealth works as hard as you do.</p>
-            <div class="cta-row">
-                <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank">Book a
-                    Consultation</a>
-                <a class="btn btn-secondary" href="#framework">Explore Our Framework</a>
-            </div>
-        </div>
-    </section>
+  <!-- 2. WHAT WE OFFER -->
+  <section aria-labelledby="fam-offer-title" class="ip-services fam-offer" data-ip-animate="" id="services">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">What We Offer</div>
+        <h2 id="fam-offer-title">Everything your business needs, in one plan.</h2>
+        <p class="ip-lead">One advisor who connects your business, your team and your personal wealth, working alongside your accountant and lawyer.</p>
+      </div>
+      <ul class="fam-quads">
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-people-group" aria-hidden="true"></i></span>
+            <h3>Group Benefits</h3>
+          </div>
+          <p>Health, dental and wellness benefits that help you attract and keep great people.</p>
+          <ul class="fam-quad-list">
+              <li>Health and dental plans sized to your team and budget</li>
+              <li>Benefits that grow with your business</li>
+              <li>Retention plans for key employees</li>
+          </ul>
+          <a class="fam-tile-link" href="/corporate-benefits.html">Learn about group benefits <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </li>
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></span>
+            <h3>Owner &amp; Key Person Protection</h3>
+          </div>
+          <p>Make sure the business survives the unexpected, including the loss of an owner or key person.</p>
+          <ul class="fam-quad-list">
+              <li>Funded buy-sell agreements</li>
+              <li>Key person life and disability coverage</li>
+              <li>Business overhead expense coverage</li>
+          </ul>
+          <a class="fam-tile-link" href="/insurance-benefits.html">Learn about insurance <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </li>
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-coins" aria-hidden="true"></i></span>
+            <h3>Tax-Efficient Wealth</h3>
+          </div>
+          <p>Put retained earnings to work and move money from the corporation to your family efficiently.</p>
+          <ul class="fam-quad-list">
+              <li>Corporate investment strategy</li>
+              <li>Salary, dividend and capital dividend account planning</li>
+              <li>Individual pension and insured retirement plans</li>
+          </ul>
+          <a class="fam-tile-link" href="/investment-management.html">Learn about investments <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </li>
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-handshake" aria-hidden="true"></i></span>
+            <h3>Succession &amp; Exit</h3>
+          </div>
+          <p>Plan the transition on your terms, whether to family, partners or an outside buyer.</p>
+          <ul class="fam-quad-list">
+              <li>Family succession planning</li>
+              <li>Business valuation coordination</li>
+              <li>Exit timeline and estate planning</li>
+          </ul>
+          <a class="fam-tile-link" href="/estate-planning.html">Learn about estate planning <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- 2. QUICK RESOURCE GUIDE (SELF-SERVICE TOOLS) -->
-    <section class="resource-guide" data-ip-animate="">
-        <div class="wrap">
-            <div class="resource-header">
-                <div class="res-head-content">
-                    <span class="kicker">Self-Service Tools</span>
-                    <h2>Business Resource Center.</h2>
-                    <p>Get immediate insights into your business protection and wealth extraction options.</p>
-                </div>
-                <a class="btn btn-secondary" href="/resources">All Business Resources</a>
-            </div>
-            <div class="resource-grid">
-                <!-- Card 1 -->
-                <article class="resource-card">
-                    <div class="res-card-top">
-                        <span class="res-category"># CALCULATOR</span>
-                        <h3>Key Person Value Estimator</h3>
-                        <p class="res-meta">~5 minutes • Revenue, Role, Replacement Cost</p>
-                        <p class="res-desc">How much coverage does your business actually need on your most critical
-                            employee? Find the real number.</p>
-                    </div>
-                    <div class="res-card-bottom">
-                        <a class="res-launch" href="#">Launch</a>
-                        <div class="res-chips">
-                            <span class="res-chip">Risk Management</span>
-                            <span class="res-chip">Succession</span>
-                        </div>
-                    </div>
-                </article>
-                <!-- Card 2 -->
-                <article class="resource-card">
-                    <div class="res-card-top">
-                        <span class="res-category"># CALCULATOR</span>
-                        <h3>Corporate Surplus Planner</h3>
-                        <p class="res-meta">~5 minutes • Retained Earnings, Tax Rate</p>
-                        <p class="res-desc">Map what's sitting in your corporation and which extraction vehicles make
-                            the most sense for your goals.</p>
-                    </div>
-                    <div class="res-card-bottom">
-                        <a class="res-launch" href="#">Launch</a>
-                        <div class="res-chips">
-                            <span class="res-chip">Tax Efficiency</span>
-                            <span class="res-chip">Wealth Extraction</span>
-                        </div>
-                    </div>
-                </article>
-                <!-- Card 3 -->
-                <article class="resource-card">
-                    <div class="res-card-top">
-                        <span class="res-category"># CHECKLIST</span>
-                        <h3>Business Risk Assessment</h3>
-                        <p class="res-meta">~3 minutes • Legal, Financial, Operational</p>
-                        <p class="res-desc">Find the invisible gaps in your business protection before something finds
-                            them for you.</p>
-                    </div>
-                    <div class="res-card-bottom">
-                        <a class="res-launch" href="#">Launch</a>
-                        <div class="res-chips">
-                            <span class="res-chip">Security</span>
-                            <span class="res-chip">Peace of Mind</span>
-                        </div>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
+  <!-- 3. HOW WE CAN HELP -->
+  <section aria-labelledby="fam-stages-title" class="fam-stages-section" data-ip-animate="" id="how-we-help">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">How We Can Help</div>
+        <h2 id="fam-stages-title">Advice for every stage of your business.</h2>
+        <p class="ip-lead">Your planning needs change as the business grows. We focus on what matters most at each stage.</p>
+      </div>
+      <ol class="fam-stages fam-stages-4">
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">1</span>
+            <h3>Growth</h3>
+            <ul><li>Protect your income and your idea</li><li>Set up your first benefits plan</li><li>Separate business and personal finances</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">2</span>
+            <h3>Scaling</h3>
+            <ul><li>Cover key person risk</li><li>Expand benefits to keep great people</li><li>Plan for growing retained earnings</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">3</span>
+            <h3>Mature</h3>
+            <ul><li>Draw money out tax-efficiently</li><li>Fund buy-sell agreements</li><li>Start succession planning</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">4</span>
+            <h3>Exit</h3>
+            <ul><li>Prepare for a sale or transfer</li><li>Coordinate valuation and timing</li><li>Turn the proceeds into lasting income</li></ul>
+          </li>
+      </ol>
+    </div>
+  </section>
 
-    <!-- 3. THE CHALLENGES (CONVERSATIONAL QUESTIONS) -->
-    <section class="concerns" id="concerns" data-ip-animate="">
-        <div class="wrap">
-            <div class="concerns-intro">
-                <span class="kicker">Simple Strategies</span>
-                <h2>The questions keeping owners up.</h2>
-                <p class="lead">We frame our advice around the real-world scenarios you're navigating every day.</p>
-            </div>
-            <div class="concerns-grid">
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-shield-halved"></i></div>
-                    <h3>"What happens to my business if I die or become disabled?"</h3>
-                    <p>We ensure your business survives the loss of an owner with funded buy-sell agreements and
-                        liquidity plans.</p>
-                    <span class="concern-tag">Business Continuity</span>
-                </div>
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-users-gear"></i></div>
-                    <h3>"My best employee is irreplaceable. What if I lose them?"</h3>
-                    <p>Protect your revenue and cover the search for a successor with Key Person protection strategies.
-                    </p>
-                    <span class="concern-tag">Key Person</span>
-                </div>
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
-                    <h3>"How do I get my corporate dollars out tax-efficiently?"</h3>
-                    <p>Moving retained earnings to your personal balance sheet doesn't have to trigger a massive tax
-                        bill.</p>
-                    <span class="concern-tag">Wealth Extraction</span>
-                </div>
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-sitemap"></i></div>
-                    <h3>"I want my kids to take over without destroying the firm."</h3>
-                    <p>Family succession works when it's planned early, structured fairly, and insulated from the
-                        dynamics that can tear things apart.
-                    </p>
-                    <span class="concern-tag">Succession Planning</span>
-                </div>
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-award"></i></div>
-                    <h3>"How do I keep my best people without bleeding cash flow?"</h3>
-                    <p>Design flexible teammate retention plans that incentivize loyalty and reward performance.
-                    </p>
-                    <span class="concern-tag">Retention</span>
-                </div>
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-arrow-up-right-from-square"></i></div>
-                    <h3>"I'm thinking about selling in 5 years. What's next?"</h3>
-                    <p>Maximizing value starts years before the sale. We help coordinate your exit strategy to protect
-                        your
-                        hard-earned equity.</p>
-                    <span class="concern-tag">Exit Strategy</span>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- 4. COMMON QUESTIONS -->
+  <section aria-labelledby="fam-q-title" class="ip-services fam-questions" data-ip-animate="">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">Questions Owners Ask</div>
+        <h2 id="fam-q-title">The questions keeping owners up at night.</h2>
+        <p class="ip-lead">We frame our advice around the real situations you deal with every day.</p>
+      </div>
+      <ul class="fam-qs">
+          <li class="fam-q">
+            <span class="fam-q-tag">Continuity</span>
+            <h3>"What happens to my business if I die or become disabled?"</h3>
+            <p>Funded buy-sell agreements and a clear liquidity plan help the business carry on without you.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Key Person</span>
+            <h3>"My best employee is irreplaceable. What if I lose them?"</h3>
+            <p>Key person coverage protects your revenue and pays for the search for a successor.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Wealth Extraction</span>
+            <h3>"How do I get money out of my corporation tax-efficiently?"</h3>
+            <p>Moving retained earnings to your personal balance sheet does not have to come with a large tax bill.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Retention</span>
+            <h3>"How do I keep my best people without straining cash flow?"</h3>
+            <p>Flexible benefits and retention plans reward loyalty and performance at a cost that fits.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Exit Strategy</span>
+            <h3>"I'm thinking about selling in five years. What should I do now?"</h3>
+            <p>Getting full value starts years before the sale. We help coordinate your exit to protect your equity.</p>
+          </li>
+          <li class="fam-q fam-q-feature on-dark">
+            <h3>Your situation. Your advisors.</h3>
+            <p>We coordinate with your accountant, lawyer and existing advisors so everyone works from the same plan. Don't have one yet? We can introduce you to trusted professionals in our network.</p>
+            <a class="btn btn-primary" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Conversation<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- 4. LIFECYCLE STRIP (THE PROCESS) -->
-    <section class="lifecycle-strip" data-ip-animate="">
-        <div class="wrap">
-            <div class="lifecycle-header">
-                <span class="kicker">Business Lifecycle</span>
-                <h2>Where are you on the journey?</h2>
-                <p>Planning needs evolve as your business scales. We provide the right strategy at the right stage.</p>
-            </div>
-            <div class="timeline-container">
-                <div class="progress-line"></div>
-                <div class="timeline-steps">
-                    <div class="t-step">
-                        <div class="t-dot"></div>
-                        <div class="t-content">
-                            <h3>Stage 1: Growth</h3>
-                            <p>Protecting your income and your initial idea.</p>
-                        </div>
-                    </div>
-                    <div class="t-step">
-                        <div class="t-dot"></div>
-                        <div class="t-content">
-                            <h3>Stage 2: Scaling</h3>
-                            <p>Key person risk, benefits, and retained earnings.</p>
-                        </div>
-                    </div>
-                    <div class="t-step">
-                        <div class="t-dot"></div>
-                        <div class="t-content">
-                            <h3>Stage 3: Mature</h3>
-                            <p>Wealth extraction and succession prep.</p>
-                        </div>
-                    </div>
-                    <div class="t-step">
-                        <div class="t-dot"></div>
-                        <div class="t-content">
-                            <h3>Stage 4: Exit</h3>
-                            <p>Sale, transfer, or wind-down strategy.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <!-- 5. RESOURCES -->
+  <section aria-labelledby="fam-res-title" class="fam-resources" data-ip-animate="" id="resources">
+    <div class="ip-container">
+      <div class="fam-res-head">
+        <div class="ip-services-header">
+          <div class="kicker">Free Resources</div>
+          <h2 id="fam-res-title">Tools for business owners.</h2>
+          <p class="ip-lead">Start on your own with our free guides and calculators.</p>
         </div>
-    </section>
+        <a class="fam-btn fam-btn-outline" href="/resources.html">View All Resources</a>
+      </div>
+      <ul class="fam-res-grid">
+          <li class="fam-res">
+            <span class="fam-res-cat">Guide</span>
+            <h3>Corporate &amp; Employee Benefits</h3>
+            <p>How group benefits work, what they cost and how to choose a plan for your team.</p>
+            <a class="fam-res-link" href="/corporate-benefits.html">Open<span class="visually-hidden"> Corporate &amp; Employee Benefits</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Calculator</span>
+            <h3>Insurance Needs Analysis</h3>
+            <p>Estimate the coverage you would need to protect your family and your business.</p>
+            <a class="fam-res-link" href="/insurance-needs-analysis.html">Open<span class="visually-hidden"> Insurance Needs Analysis</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Calculator</span>
+            <h3>Investment Calculator</h3>
+            <p>See how regular contributions could grow over time.</p>
+            <a class="fam-res-link" href="/investment-calculator.html">Open<span class="visually-hidden"> Investment Calculator</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Rates</span>
+            <h3>GIC Rates</h3>
+            <p>Compare current guaranteed investment certificate rates for corporate cash reserves.</p>
+            <a class="fam-res-link" href="/gic-rates.html">Open<span class="visually-hidden"> GIC Rates</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Assessment</span>
+            <h3>Financial Wellness Assessment</h3>
+            <p>About 5 minutes. A quick check on your personal financial health.</p>
+            <a class="fam-res-link" href="/financial-wellness-assessment.html">Open<span class="visually-hidden"> Financial Wellness Assessment</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Articles</span>
+            <h3>Insights</h3>
+            <p>Practical articles on tax, planning and protection from our team.</p>
+            <a class="fam-res-link" href="/insights.html">Open<span class="visually-hidden"> Insights</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- 5. SOLUTIONS FRAMEWORK -->
-    <section class="fam-services" id="framework" data-ip-animate="">
-        <div class="wrap">
-            <span class="kicker">Our Framework</span>
-            <h2>Business Wealth Structure.</h2>
-            <p class="lead">A coordinated approach to protecting your business, your team, and your family's financial
-                future.</p>
-            <div class="services-grid biz-grid">
-                <!-- Card 1 -->
-                <article class="service-card solution-card">
-                    <div class="solution-card-img-wrap">
-                        <img class="solution-card-img"
-                            src="https://images.pexels.com/photos/4487383/pexels-photo-4487383.jpeg?auto=compress&cs=tinysrgb&w=800"
-                            alt="Business Continuity Planning" />
-                    </div>
-                    <div class="card-bg-num">01</div>
-                    <div class="service-card-body">
-                        <span class="sol-label">OWNER PROTECTION</span>
-                        <h3>Business Continuity</h3>
-                        <p>Ensure the business survives the unexpected with permanent structures and liquidity.</p>
-                        <ul>
-                            <li>Buy-Sell funding strategies</li>
-                            <li>Business Overhead Expense (BOE) coverage</li>
-                            <li>Critical Illness & Disability for Owners</li>
-                        </ul>
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific">Get Started</a>
-                    </div>
-                </article>
-                <!-- Card 2 -->
-                <article class="service-card solution-card">
-                    <div class="solution-card-img-wrap">
-                        <img class="solution-card-img"
-                            src="https://images.pexels.com/photos/3182811/pexels-photo-3182811.jpeg?auto=compress&cs=tinysrgb&w=800"
-                            alt="Talent Strategy and Retention" />
-                    </div>
-                    <div class="card-bg-num">02</div>
-                    <div class="service-card-body">
-                        <span class="sol-label">TALENT STRATEGY</span>
-                        <h3>Retention & Key Person</h3>
-                        <p>Protect your most valuable asset: the people who make the business run.</p>
-                        <ul>
-                            <li>Key Person life & disability</li>
-                            <li>Golden Handcuff retention plans</li>
-                            <li>Executive deferred compensation</li>
-                        </ul>
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific">Get Started</a>
-                    </div>
-                </article>
-                <!-- Card 3 -->
-                <article class="service-card solution-card">
-                    <div class="solution-card-img-wrap">
-                        <img class="solution-card-img"
-                            src="https://images.pexels.com/photos/7476884/pexels-photo-7476884.jpeg?auto=compress&cs=tinysrgb&w=800"
-                            alt="Corporate Wealth Extraction" />
-                    </div>
-                    <div class="card-bg-num">03</div>
-                    <div class="service-card-body">
-                        <span class="sol-label">TAX EFFICIENCY</span>
-                        <h3>Corporate Asset Transfers</h3>
-                        <p>Moving capital from your corporation to your family with maximum tax efficiency.
-                        </p>
-                        <ul>
-                            <li>Capital Dividend Account (CDA) utilization</li>
-                            <li>Individual Pension Plans (IPP)</li>
-                            <li>Insured Retirement Plans (IRP)</li>
-                        </ul>
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific">Get Started</a>
-                    </div>
-                </article>
-                <!-- Card 4 -->
-                <article class="service-card solution-card">
-                    <div class="solution-card-img-wrap">
-                        <img class="solution-card-img"
-                            src="https://images.pexels.com/photos/8276364/pexels-photo-8276364.jpeg?auto=compress&cs=tinysrgb&w=800"
-                            alt="Succession and Exit Planning" />
-                    </div>
-                    <div class="card-bg-num">04</div>
-                    <div class="service-card-body">
-                        <span class="sol-label">LEGACY</span>
-                        <h3>Succession & Exit Planning</h3>
-                        <p>Maximizing the value of your transition, whether to family or an outside buyer.</p>
-                        <ul>
-                            <li>Family succession structuring</li>
-                            <li>Business valuation coordination</li>
-                            <li>Exit timeline planning</li>
-                        </ul>
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific">Get Started</a>
-                    </div>
-                </article>
-                <!-- Card 5 -->
-                <article class="service-card solution-card">
-                    <div class="solution-card-img-wrap">
-                        <img class="solution-card-img"
-                            src="https://images.pexels.com/photos/6770610/pexels-photo-6770610.jpeg?auto=compress&cs=tinysrgb&w=800"
-                            alt="Corporate Investment Strategy" />
-                    </div>
-                    <div class="card-bg-num">05</div>
-                    <div class="service-card-body">
-                        <span class="sol-label">ASSET ALLOCATION</span>
-                        <h3>Corporate Investment Strategy</h3>
-                        <p>Optimizing how retained earnings are deployed to offset passive investment tax traps.</p>
-                        <ul>
-                            <li>Corporate-class investment funds</li>
-                            <li>Segregated funds inside corps</li>
-                            <li>CDA-tracking portfolios</li>
-                        </ul>
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific">Get Started</a>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5.5 THE IPFS DIFFERENCE (HUMAN CONNECTION) -->
-    <section class="ipfs-difference" data-ip-animate="">
-        <div class="wrap">
-            <div class="diff-container">
-                <div class="diff-image">
-                    <img src="https://images.pexels.com/photos/3184296/pexels-photo-3184296.jpeg?auto=compress&cs=tinysrgb&w=1200"
-                        alt="Collaboration with accounting and legal advisors" />
-                </div>
-                <div class="diff-content">
-                    <span class="kicker">Strategic Collaboration</span>
-                    <h2>Your Situation. Your Advisors.</h2>
-                    <p>We coordinate with your accountant, lawyer, and existing advisors to make sure the professionals you trust are informed and onboard.</p>
-                    <p style="font-size: 16px; margin-top: -20px; color: #666; font-style: italic;">Don't have an
-                        accountant or lawyer yet? We have a trusted network of specialized professionals we can connect
-                        you with.</p>
-                    <div class="diff-stats" style="margin-top: 20px;">
-                        <div class="stat-item">
-                            <span class="stat-num">Unified Strategy</span>
-                            <p>Direct coordination with your current tax and legal team.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. CTA & FOOTER -->
-    <div id="cta-mount"></div>
+  <!-- ═══════════════════════════════════════════════════════
+     6. CTA & FOOTER
+════════════════════════════════════════════════════════ -->
+  <div id="cta-mount"></div>
     <script>
       fetch('/components/cta.html')
         .then(res => res.text())
         .then(html => document.getElementById('cta-mount').innerHTML = html)
         .catch(err => console.error('Failed to load call to action:', err));
     </script>
-
-    <!-- Footer Mount -->
-    <div id="footer-mount"></div>
-    <script>
-        fetch('/components/footer.html')
-            .then(res => res.text())
-            .then(html => document.getElementById('footer-mount').innerHTML = html)
-            .catch(err => console.error('Failed to load footer:', err));
-    </script>
-
-    <!-- Scripts -->
-    <script src="/js/script.js"></script>
+  <!-- Footer Mount -->
+  <div id="footer-mount"></div>
+  <script>
+    fetch('/components/footer.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('footer-mount').innerHTML = html)
+      .catch(err => console.error('Failed to load footer:', err));
+  </script>
+  <!-- Scripts -->
+  <script src="/js/script.js"></script>
 </body>
 
 </html>

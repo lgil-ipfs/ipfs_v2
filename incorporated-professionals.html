@@ -2,386 +2,278 @@
 <html lang="en" data-wf-domain="www.iberianpacific.ca">
 
 <head>
-    <meta charset="utf-8" />
-    <title>Incorporated Professionals | Iberian Pacific Financial Services</title>
-    <meta content="width=device-width, initial-scale=1" name="viewport" />
-    <link href="https://iberianpacific.ca/incorporated-professionals" rel="canonical" />
-    <link
-        href="/Assets/Logo-IPFS-colour.png"
-        rel="shortcut icon" type="image/x-icon" />
-    <link
-        href="/Assets/Logo-IPFS-colour.png"
-        rel="apple-touch-icon" />
-    <!-- Shared site CSS -->
-    <link href="/css/style.css" rel="stylesheet" />
-    <link href="/css/incorporated-professionals.css" rel="stylesheet" />
-    <!-- Fonts -->
-    <link href="https://fonts.googleapis.com" rel="preconnect" />
-    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
-        rel="stylesheet" />
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+  <meta charset="utf-8" />
+  <title>Incorporated Professionals | Iberian Pacific Financial Services</title>
+  <meta content="Financial planning for incorporated professionals in Vancouver: corporate structure and tax, corporate investing, practice protection and succession, coordinated in one plan." name="description" />
+  <meta content="width=device-width, initial-scale=1" name="viewport" />
+  <link href="https://iberianpacific.ca/incorporated-professionals" rel="canonical" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="shortcut icon" type="image/x-icon" />
+  <link
+    href="/Assets/Logo-IPFS-colour.png"
+    rel="apple-touch-icon" />
+  <!-- Shared site CSS -->
+  <link href="/css/style.css" rel="stylesheet" />
+  <link href="/css/audience.css" rel="stylesheet" />
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400..700;1,400..700&display=swap"
+    rel="stylesheet" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
   <link href="/css/theme.css" rel="stylesheet" />
 </head>
 
 <body class="on-light">
-    <!-- Header Mount -->
-    <div id="header-mount"></div>
-    <script>
-        fetch('/components/header.html')
-            .then(res => res.text())
-            .then(html => {
-                document.getElementById('header-mount').innerHTML = html;
-                if (window.Webflow && window.Webflow.ready) window.Webflow.ready();
-            })
-            .catch(err => console.error('Failed to load header:', err));
-    </script>
+  <!-- Header -->
+  <div id="header-mount"></div>
+  <script>
+    fetch('/components/header.html')
+      .then(res => res.text())
+      .then(html => {
+        document.getElementById('header-mount').innerHTML = html;
+        if (window.Webflow && window.Webflow.ready) window.Webflow.ready();
+      })
+      .catch(err => console.error('Failed to load header:', err));
+  </script>
+  <!-- 1. HERO -->
+  <section aria-labelledby="fam-title" class="ip-hero cinematic on-dark fam-hero" data-ip-animate="" style="--hero-img: url('/Assets/professionals-hero.webp'); --hero-pos: center 30%;">
+    <!-- Photo: Edward Jenner, Pexels (pexels.com/photo/4033148), Pexels License -->
+    <div aria-hidden="true" class="fam-hero-bg"></div>
+    <div aria-hidden="true" class="ring"></div>
+    <div class="wrap">
+      <div class="kicker">Incorporated Professionals</div>
+      <h1 id="fam-title">Be the best at what you do. We'll handle the rest.</h1>
+      <p class="sub">You've spent years mastering your profession, but the finances behind it can feel like a second full-time job. We simplify your corporate structure and bring your wealth together, so you can focus on your work.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Free Consultation<span class="visually-hidden"> (opens in a new tab)</span></a>
+        <a class="btn btn-primary" href="/financial-wellness-assessment.html">Take the Financial Wellness Assessment</a>
+      </div>
+    </div>
+  </section>
 
-    <!-- 1. HERO -->
-    <section aria-label="Incorporated Professionals hero" class="ip-hero cinematic on-dark" data-ip-animate="">
-        <div aria-hidden="true" class="bg-video">
-            <video autoplay loop muted playsinline preload="auto">
-                <source src="https://www.pexels.com/download/video/5453379/" type="video/mp4" />
-            </video>
-        </div>
-        <div aria-hidden="true" class="ring"></div>
-        <div class="wrap">
-            <div class="kicker">Incorporated Professionals</div>
-            <h1>Be the best at what you do. We'll handle the rest</h1>
-            <p class="sub">You’ve spent years mastering your profession, but the financial complexity behind it can feel
-                like a second full-time job. We simplify your corporate structure and unify your wealth, giving you back
-                the time to focus on what you do best.</p>
-            <div class="cta-row">
-                <a class="btn btn-primary" href="https://cal.com/iberian-pacific" target="_blank">Book a Diagnostic
-                    Call</a>
-                <a class="btn btn-secondary" href="#framework">Explore Our Framework</a>
-            </div>
-        </div>
-    </section>
+  <!-- 2. WHAT WE OFFER -->
+  <section aria-labelledby="fam-offer-title" class="ip-services fam-offer" data-ip-animate="" id="services">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">What We Offer</div>
+        <h2 id="fam-offer-title">Your corporation and your life, working together.</h2>
+        <p class="ip-lead">Most professionals have an accountant for compliance. We handle the strategy that connects your corporation to your personal goals.</p>
+      </div>
+      <ul class="fam-chips" aria-label="Who we work with">
+        <li>Medical &amp; dental</li>
+        <li>Legal &amp; accounting</li>
+        <li>Engineering &amp; IT</li>
+        <li>Independent contractors</li>
+        <li>Consultants</li>
+      </ul>
+      <ul class="fam-quads">
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-sitemap" aria-hidden="true"></i></span>
+            <h3>Corporate Structure &amp; Tax</h3>
+          </div>
+          <p>Make sure income flows from your corporation to you as efficiently as possible.</p>
+          <ul class="fam-quad-list">
+              <li>Salary and dividend mix review</li>
+              <li>Small business deduction planning</li>
+              <li>Holding company structures</li>
+          </ul>
+          <a class="fam-tile-link" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a review <i class="fa-solid fa-arrow-right" aria-hidden="true"></i><span class="visually-hidden"> (opens in a new tab)</span></a>
+        </li>
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></span>
+            <h3>Corporate Investing</h3>
+          </div>
+          <p>Put retained earnings to work without triggering passive income tax traps.</p>
+          <ul class="fam-quad-list">
+              <li>Corporate investment strategy</li>
+              <li>Passive income threshold management</li>
+              <li>RRSP and TFSA coordinated with your corporation</li>
+          </ul>
+          <a class="fam-tile-link" href="/investment-management.html">Learn about investments <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </li>
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-shield-heart" aria-hidden="true"></i></span>
+            <h3>Practice Protection</h3>
+          </div>
+          <p>Keep your practice running and your income secure if you are unable to work.</p>
+          <ul class="fam-quad-list">
+              <li>Business overhead expense coverage</li>
+              <li>Disability and critical illness insurance</li>
+              <li>Funded buy-sell agreements for partners</li>
+          </ul>
+          <a class="fam-tile-link" href="/insurance-benefits.html">Learn about insurance <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </li>
+        <li class="fam-quad">
+          <div class="fam-quad-head">
+            <span class="fam-tile-icon"><i class="fa-solid fa-key" aria-hidden="true"></i></span>
+            <h3>Succession &amp; Sale</h3>
+          </div>
+          <p>Get full value for your practice and protect the equity you have built.</p>
+          <ul class="fam-quad-list">
+              <li>Practice valuation coordination</li>
+              <li>Lifetime capital gains exemption planning</li>
+              <li>Associate buy-ins and estate coordination</li>
+          </ul>
+          <a class="fam-tile-link" href="/estate-planning.html">Learn about estate planning <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- 2. WHO WE SERVE STRIP -->
-    <section class="resource-guide" data-ip-animate="">
-        <div class="wrap">
-            <div class="resource-header">
-                <div class="res-head-content">
-                    <span class="kicker">Dedicated Expertise</span>
-                    <h2>A specialized approach for specialized professionals.</h2>
-                    <p>We work with those who have a professional corporation and limited time to manage its complexity.
-                    </p>
-                </div>
-            </div>
-            <div class="resource-grid">
-                <!-- Healthcare -->
-                <article class="resource-card">
-                    <div class="res-card-top">
-                        <span class="res-category"># HEALTHCARE</span>
-                        <h3>Medical & Dental</h3>
-                        <p class="res-meta">Physicians, Surgeons, Dentists, Pharmacists, Veterinarians</p>
-                        <p class="res-desc">Navigating complex group practice dynamics, clinic overhead, and high-value
-                            corporate portfolios.</p>
-                    </div>
-                </article>
-                <!-- Professional Services -->
-                <article class="resource-card">
-                    <div class="res-card-top">
-                        <span class="res-category"># LEGAL & ACCOUNTING</span>
-                        <h3>Legal & Accounting</h3>
-                        <p class="res-meta">Lawyers, Notaries, Accountants, CPAs</p>
-                        <p class="res-desc">Bridging the gap between professional partnership and personal estate
-                            strategy.</p>
-                    </div>
-                </article>
-                <!-- Technical Services -->
-                <article class="resource-card">
-                    <div class="res-card-top">
-                        <span class="res-category"># TECHNICAL</span>
-                        <h3>Engineering & IT</h3>
-                        <p class="res-meta">Engineers, Architects, Software Architects</p>
-                        <p class="res-desc">Optimizing retained earnings for specialized technical consultancies.</p>
-                    </div>
-                </article>
-                <!-- Independent Contractors -->
-                <article class="resource-card">
-                    <div class="res-card-top">
-                        <span class="res-category"># INDEPENDENT</span>
-                        <h3>Independent Contractors</h3>
-                        <p class="res-meta">Project leads and specialized contractors</p>
-                        <p class="res-desc">Building wealth bridges between intense project cycles and long-term
-                            security.</p>
-                    </div>
-                </article>
-                <!-- Specialized Consultants -->
-                <article class="resource-card">
-                    <div class="res-card-top">
-                        <span class="res-category"># CONSULTING</span>
-                        <h3>Specialized Consultants</h3>
-                        <p class="res-meta">Management, HR, and Marketing leads</p>
-                        <p class="res-desc">Architecting corporate tax strategies that match the unique flow of
-                            consulting revenue.</p>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
+  <!-- 3. HOW WE CAN HELP -->
+  <section aria-labelledby="fam-stages-title" class="fam-stages-section" data-ip-animate="" id="how-we-help">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">How We Can Help</div>
+        <h2 id="fam-stages-title">Advice for every stage of your practice.</h2>
+        <p class="ip-lead">Your needs change as your practice matures. We focus on the right decisions at each stage.</p>
+      </div>
+      <ol class="fam-stages fam-stages-4">
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">1</span>
+            <h3>Early practice</h3>
+            <ul><li>Protect your income from day one</li><li>Plan your student and practice debt</li><li>Set up your corporation the right way</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">2</span>
+            <h3>Growth &amp; accumulation</h3>
+            <ul><li>Invest retained earnings efficiently</li><li>Balance salary and dividends</li><li>Coordinate RRSP and TFSA savings</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">3</span>
+            <h3>Maturity &amp; preservation</h3>
+            <ul><li>Map how money leaves the corporation</li><li>Protect your practice and partners</li><li>Begin succession planning</li></ul>
+          </li>
+          <li class="fam-stage">
+            <span class="fam-stage-num" aria-hidden="true">4</span>
+            <h3>Exit &amp; retirement</h3>
+            <ul><li>Plan a tax-efficient sale</li><li>Turn corporate savings into retirement income</li><li>Coordinate your estate</li></ul>
+          </li>
+      </ol>
+    </div>
+  </section>
 
-    <!-- 3. THE TENSION (GAP) -->
-    <section class="concerns" id="concerns" data-ip-animate="">
-        <div class="wrap">
-            <div class="concerns-intro">
-                <span class="kicker">The Strategic Gap</span>
-                <h2>The questions most professionals are actually asking.</h2>
-                <p class="lead">Most professionals have an accountant for compliance, but nobody is handling the
-                    strategic integration of their business and life.</p>
-            </div>
-            <div class="concerns-grid">
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-calculator"></i></div>
-                    <h3>"Is my corporate structure actually optimized for tax?"</h3>
-                    <p>We review your salary vs. dividend mix and Holding company use to stop quiet tax leaks.</p>
-                    <span class="concern-tag">Corporate Efficiency</span>
-                </div>
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-chart-line"></i></div>
-                    <h3>"What should I do with the money sitting in my corporation?"</h3>
-                    <p>Deploy retained earnings into investment vehicles that offset passive income tax traps.</p>
-                    <span class="concern-tag">Wealth Growth</span>
-                </div>
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-hand-holding-dollar"></i></div>
-                    <h3>"How do I get my money out without losing half to the CRA?"</h3>
-                    <p>Map the most efficient asset transfer routes using CDA and estate freeze strategies.</p>
-                    <span class="concern-tag">Asset Transfer</span>
-                </div>
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-shield-virus"></i></div>
-                    <h3>"Who pays the rent and staff if I can't practice?"</h3>
-                    <p>Insulate your practice from your personal health risks with Business Overhead Expense protection.
-                    </p>
-                    <span class="concern-tag">Practice Protection</span>
-                </div>
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-building-circle-check"></i></div>
-                    <h3>"If I sell my practice, will I actually get what it's worth?"</h3>
-                    <p>Planning for practice goodwill and LCGE optimization starts years before your exit.</p>
-                    <span class="concern-tag">Succession</span>
-                </div>
-                <div class="concern-card">
-                    <div class="concern-icon"><i class="fa-solid fa-users-gear"></i></div>
-                    <h3>"Does my personal wealth strategy talk to my corporation?"</h3>
-                    <p>Coordinate RRSP/TFSA contributions with your corporate withdrawals for a unified plan.</p>
-                    <span class="concern-tag">Personal Integration</span>
-                </div>
-            </div>
-        </div>
-    </section>
+  <!-- 4. COMMON QUESTIONS -->
+  <section aria-labelledby="fam-q-title" class="ip-services fam-questions" data-ip-animate="">
+    <div class="ip-container">
+      <div class="ip-services-header">
+        <div class="kicker">Questions Professionals Ask</div>
+        <h2 id="fam-q-title">The questions most professionals are asking.</h2>
+        <p class="ip-lead">Nobody is usually looking at your corporation and your personal life together. That is where we come in.</p>
+      </div>
+      <ul class="fam-qs">
+          <li class="fam-q">
+            <span class="fam-q-tag">Corporate Efficiency</span>
+            <h3>"Is my corporate structure actually set up well for tax?"</h3>
+            <p>We review your salary and dividend mix and your use of a holding company to stop quiet tax leaks.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Wealth Growth</span>
+            <h3>"What should I do with the money sitting in my corporation?"</h3>
+            <p>Invest retained earnings in ways that avoid the passive income tax traps.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Asset Transfer</span>
+            <h3>"How do I get money out without losing too much to tax?"</h3>
+            <p>We map the most efficient routes, including the capital dividend account and estate freezes.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Practice Protection</span>
+            <h3>"Who pays the rent and staff if I can't practice?"</h3>
+            <p>Business overhead expense coverage keeps your practice running through a health setback.</p>
+          </li>
+          <li class="fam-q">
+            <span class="fam-q-tag">Succession</span>
+            <h3>"If I sell my practice, will I get what it's worth?"</h3>
+            <p>Planning for goodwill and the lifetime capital gains exemption starts years before your exit.</p>
+          </li>
+          <li class="fam-q fam-q-feature on-dark">
+            <h3>We speak the language of professional corporations.</h3>
+            <p>Every strategy considers the CRA passive income and small business deduction rules, with independent access to a wide range of Canadian insurance and investment options.</p>
+            <a class="btn btn-primary" href="https://cal.com/iberian-pacific/introduction" target="_blank" rel="noopener noreferrer">Book a Conversation<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- 4. PROCESS/JOURNEY -->
-    <section class="lifecycle-strip" data-ip-animate="">
-        <div class="wrap">
-            <div class="lifecycle-header">
-                <span class="kicker">The Professional Roadmap</span>
-                <h2>Where are you on the journey?</h2>
-                <p>Strategic needs evolve as your practice matures. We provide the right architecture at every stage.
-                </p>
-            </div>
-            <div class="timeline-container">
-                <div class="progress-line"></div>
-                <div class="timeline-steps">
-                    <div class="t-step">
-                        <div class="t-dot"></div>
-                        <div class="t-content">
-                            <h3>Early Practice</h3>
-                            <p>Income protection and debt management strategy.</p>
-                        </div>
-                    </div>
-                    <div class="t-step">
-                        <div class="t-dot"></div>
-                        <div class="t-content">
-                            <h3>Growth & Accumulation</h3>
-                            <p>Retained earnings optimization and tax sheltering.</p>
-                        </div>
-                    </div>
-                    <div class="t-step">
-                        <div class="t-dot"></div>
-                        <div class="t-content">
-                            <h3>Maturity & Preservation</h3>
-                            <p>Asset transfer mapping and succession planning.</p>
-                        </div>
-                    </div>
-                    <div class="t-step">
-                        <div class="t-dot"></div>
-                        <div class="t-content">
-                            <h3>Exit & Retirement</h3>
-                            <p>Tax-efficient sale and lifestyle income structure.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
+  <!-- 5. RESOURCES -->
+  <section aria-labelledby="fam-res-title" class="fam-resources" data-ip-animate="" id="resources">
+    <div class="ip-container">
+      <div class="fam-res-head">
+        <div class="ip-services-header">
+          <div class="kicker">Free Resources</div>
+          <h2 id="fam-res-title">Tools for incorporated professionals.</h2>
+          <p class="ip-lead">Start on your own with our free guides and calculators.</p>
         </div>
-    </section>
+        <a class="fam-btn fam-btn-outline" href="/resources.html">View All Resources</a>
+      </div>
+      <ul class="fam-res-grid">
+          <li class="fam-res">
+            <span class="fam-res-cat">Calculator</span>
+            <h3>Investment Calculator</h3>
+            <p>See how regular contributions could grow over time.</p>
+            <a class="fam-res-link" href="/investment-calculator.html">Open<span class="visually-hidden"> Investment Calculator</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Calculator</span>
+            <h3>Insurance Needs Analysis</h3>
+            <p>Estimate the coverage you would need to protect your family and your practice.</p>
+            <a class="fam-res-link" href="/insurance-needs-analysis.html">Open<span class="visually-hidden"> Insurance Needs Analysis</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Rates</span>
+            <h3>GIC Rates</h3>
+            <p>Compare current guaranteed investment certificate rates for corporate cash reserves.</p>
+            <a class="fam-res-link" href="/gic-rates.html">Open<span class="visually-hidden"> GIC Rates</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Assessment</span>
+            <h3>Financial Wellness Assessment</h3>
+            <p>About 5 minutes. A quick check on your personal financial health.</p>
+            <a class="fam-res-link" href="/financial-wellness-assessment.html">Open<span class="visually-hidden"> Financial Wellness Assessment</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Guide</span>
+            <h3>Corporate &amp; Employee Benefits</h3>
+            <p>Benefits for the team at your practice, explained simply.</p>
+            <a class="fam-res-link" href="/corporate-benefits.html">Open<span class="visually-hidden"> Corporate &amp; Employee Benefits</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+          <li class="fam-res">
+            <span class="fam-res-cat">Articles</span>
+            <h3>Insights</h3>
+            <p>Practical articles on tax, planning and protection from our team.</p>
+            <a class="fam-res-link" href="/insights.html">Open<span class="visually-hidden"> Insights</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          </li>
+      </ul>
+    </div>
+  </section>
 
-    <!-- 5. SOLUTIONS FRAMEWORK (4 PILLARS) -->
-    <section class="fam-services" id="framework" data-ip-animate="">
-        <div class="wrap">
-            <span class="kicker">Our Framework</span>
-            <h2>The Professional Wealth Structure.</h2>
-            <p class="lead">A coordinated framework built specifically for the unique tax and risk profile of
-                incorporated professionals.</p>
-            <div class="services-grid biz-grid">
-                <!-- Pillar 1 -->
-                <article class="service-card solution-card">
-                    <div class="solution-card-img-wrap">
-                        <img class="solution-card-img"
-                            src="https://images.pexels.com/photos/3184292/pexels-photo-3184292.jpeg?auto=compress&cs=tinysrgb&w=800"
-                            alt="Corporate Structure" />
-                    </div>
-                    <div class="card-bg-num">01</div>
-                    <div class="service-card-body">
-                        <span class="sol-label">TAX EFFICIENCY</span>
-                        <h3>Corporate Structure</h3>
-                        <p>Optimizing how income flows through your corporation to your personal hands.</p>
-                        <ul>
-                            <li>Salary vs. Dividend mix review</li>
-                            <li>Small Business Deduction (SBD) optimization</li>
-                            <li>Holding company & Spousal trust structures</li>
-                        </ul>
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific">Get Started</a>
-                    </div>
-                </article>
-                <!-- Pillar 2 -->
-                <article class="service-card solution-card">
-                    <div class="solution-card-img-wrap">
-                        <img class="solution-card-img"
-                            src="https://images.pexels.com/photos/6770610/pexels-photo-6770610.jpeg?auto=compress&cs=tinysrgb&w=800"
-                            alt="Wealth Building" />
-                    </div>
-                    <div class="card-bg-num">02</div>
-                    <div class="service-card-body">
-                        <span class="sol-label">WEALTH BUILDING</span>
-                        <h3>Corporate Wealth Strategy</h3>
-                        <p>Putting your retained earnings to work in a tax-advantaged environment.</p>
-                        <ul>
-                            <li>Corporate-class investment funds</li>
-                            <li>Passive income threshold management</li>
-                            <li>Shareholder asset transfer plans</li>
-                        </ul>
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific">Get Started</a>
-                    </div>
-                </article>
-                <!-- Pillar 3 -->
-                <article class="service-card solution-card">
-                    <div class="solution-card-img-wrap">
-                        <img class="solution-card-img"
-                            src="https://images.pexels.com/photos/7841858/pexels-photo-7841858.jpeg?auto=compress&cs=tinysrgb&w=800"
-                            alt="Practice Protection" />
-                    </div>
-                    <div class="card-bg-num">03</div>
-                    <div class="service-card-body">
-                        <span class="sol-label">PRACTICE PROTECTION</span>
-                        <h3>Overhead & Continuity</h3>
-                        <p>Ensuring your practice survives personal health events or partner changes.</p>
-                        <ul>
-                            <li>Business Overhead Expense (BOE) coverage</li>
-                            <li>Key Person & Teammate retention</li>
-                            <li>Funded Buy-Sell agreements</li>
-                        </ul>
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific">Get Started</a>
-                    </div>
-                </article>
-                <!-- Pillar 4 -->
-                <article class="service-card solution-card">
-                    <div class="solution-card-img-wrap">
-                        <img class="solution-card-img"
-                            src="https://images.pexels.com/photos/3184339/pexels-photo-3184339.jpeg?auto=compress&cs=tinysrgb&w=800"
-                            alt="Exit & Succession" />
-                    </div>
-                    <div class="card-bg-num">04</div>
-                    <div class="service-card-body">
-                        <span class="sol-label">LEGACY</span>
-                        <h3>Succession & Sale</h3>
-                        <p>Maximizing the value of your transition and protecting your hard-earned equity.</p>
-                        <ul>
-                            <li>Practice valuation coordination</li>
-                            <li>LCGE optimization for sale</li>
-                            <li>Associate buy-in & earnout structures</li>
-                        </ul>
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific">Get Started</a>
-                    </div>
-                </article>
-                <!-- Pillar 5 (Personal) -->
-                <article class="service-card solution-card">
-                    <div class="solution-card-img-wrap">
-                        <img class="solution-card-img"
-                            src="https://images.pexels.com/photos/1128317/pexels-photo-1128317.jpeg?auto=compress&cs=tinysrgb&w=800"
-                            alt="Personal Integration" />
-                    </div>
-                    <div class="card-bg-num">05</div>
-                    <div class="service-card-body">
-                        <span class="sol-label">INTEGRATION</span>
-                        <h3>Coordinated Personal Wealth</h3>
-                        <p>Ensuring your personal accounts work in concert with your professional corporation.</p>
-                        <ul>
-                            <li>Integrated RRSP & TFSA strategy</li>
-                            <li>Shareholder retirement cash-flow mapping</li>
-                            <li>Estate & Legacy coordination</li>
-                        </ul>
-                        <a class="btn btn-primary" href="https://cal.com/iberian-pacific">Get Started</a>
-                    </div>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <!-- 6. IPFS DIFFERENCE -->
-    <section class="ipfs-difference" data-ip-animate="">
-        <div class="wrap">
-            <div class="diff-container">
-                <div class="diff-image">
-                    <img src="https://images.pexels.com/photos/3184306/pexels-photo-3184306.jpeg?auto=compress&cs=tinysrgb&w=1200"
-                        alt="Consultation with professional" />
-                </div>
-                <div class="diff-content">
-                    <span class="kicker">Why Iberian Pacific?</span>
-                    <h2>We speak the language of professional corporations.</h2>
-                    <p>We assume your intelligence and focus on the strategic nuance. You don’t need the basics—you need
-                        a coordinated framework that aligns your corporate structure, your practice risks, and your
-                        personal freedom.</p>
-                    <div class="diff-stats">
-                        <div class="stat-item">
-                            <span class="stat-num">Tax-First</span>
-                            <p>Every strategy is built around CRA passive income and SBD rules.</p>
-                        </div>
-                        <div class="stat-item">
-                            <span class="stat-num">Independent</span>
-                            <p>Unbiased access to the entire Canadian insurance and investment market.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 7. CTA & FOOTER -->
-    <div id="cta-mount"></div>
+  <!-- ═══════════════════════════════════════════════════════
+     6. CTA & FOOTER
+════════════════════════════════════════════════════════ -->
+  <div id="cta-mount"></div>
     <script>
       fetch('/components/cta.html')
         .then(res => res.text())
         .then(html => document.getElementById('cta-mount').innerHTML = html)
         .catch(err => console.error('Failed to load call to action:', err));
     </script>
-
-    <!-- Footer Mount -->
-    <div id="footer-mount"></div>
-    <script>
-        fetch('/components/footer.html')
-            .then(res => res.text())
-            .then(html => document.getElementById('footer-mount').innerHTML = html)
-            .catch(err => console.error('Failed to load footer:', err));
-    </script>
-
-    <!-- Scripts -->
-    <script src="/js/script.js"></script>
+  <!-- Footer Mount -->
+  <div id="footer-mount"></div>
+  <script>
+    fetch('/components/footer.html')
+      .then(res => res.text())
+      .then(html => document.getElementById('footer-mount').innerHTML = html)
+      .catch(err => console.error('Failed to load footer:', err));
+  </script>
+  <!-- Scripts -->
+  <script src="/js/script.js"></script>
 </body>
 
 </html>
