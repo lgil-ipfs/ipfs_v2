@@ -339,7 +339,7 @@ const tipLibrary = {
   debt: {
     low:  { sectionLabel: 'Debt & Credit', title: 'Know What You Owe — Today', body: "The scariest step is writing down every debt with its interest rate. Do it this week, then bring it to a conversation with an advisor who can help you build a realistic repayment plan.", link: 'contact.html', linkText: 'Talk to an Advisor' },
     mid:  { sectionLabel: 'Debt & Credit', title: 'Check Your Credit Score (Free)', body: "Equifax and TransUnion both offer free credit reports in Canada. Knowing your score is the first step to improving it — and it takes less than 5 minutes.", link: 'resources.html', linkText: 'Explore More Resources' },
-    high: { sectionLabel: 'Debt & Credit', title: 'Accelerate Your Debt Freedom', body: "You're in control. If a mortgage or major loan is part of the picture, a structured payoff strategy can shave years and thousands in interest off your timeline.", link: 'mortgage-freedom-plan.html', linkText: 'See the Mortgage Freedom Plan' }
+    high: { sectionLabel: 'Debt & Credit', title: 'Accelerate Your Debt Freedom', body: "You're in control. If a mortgage or major loan is part of the picture, a structured payoff strategy can shave years and thousands in interest off your timeline.", link: 'financial-literacy.html', linkText: 'Build a Debt Payoff Plan' }
   },
   savings: {
     low:  { sectionLabel: 'Savings & Investing', title: 'Open a TFSA This Week', body: "A TFSA is one of the most powerful savings tools available to Canadians. Every year you don't use your contribution room is an opportunity cost you can't recover.", link: 'investment-calculator.html', linkText: 'Compare FHSA / TFSA / RRSP' },

@@ -40,7 +40,7 @@
 }
 
 /* ── Body text ──────────────────────────────────────────── */
-:is(.on-light, .on-dark, #x#x#x) :is(p, li, dd, dt, td, label, legend, figcaption, small, time, .sub, .desc, .creds, .licensed, .role, .kpi-label, .kpi-sub, .ac-hint, .ina-hint, .ac-legend span, .ac-bar-val, .res-chip, .question-counter, .section-bar-score, .profile-connect-label, .fwa-teaser-bar-label span, .card-footer span, .article-meta span, .ina-stepper em, .compliance-box, .step-label:not(.active, .completed), .step-circle:not(.active, .completed), .mfp-concept-card strong, .mfp-concept-card sup, .filter-btn:not(.active), .btn-back, .ina-result small, .optional-tag, .ac-input span, .ina-input span, .ac-row span:not(.pos, .neg), .ina-stepper li:not(.is-current, .is-done) span, .risk-labels span):not(:is(.ip-header, .ip-drawer, .form-status, .form-error, .form-success, #qualErrorBox, .mfp-concept-alert, .kicker) *):not(.form-error, .question-text, .tf-kicker),
+:is(.on-light, .on-dark, #x#x#x) :is(p, li, dd, dt, td, label, legend, figcaption, small, time, .sub, .desc, .creds, .licensed, .role, .kpi-label, .kpi-sub, .ac-hint, .ina-hint, .ac-legend span, .ac-bar-val, .res-chip, .question-counter, .section-bar-score, .profile-connect-label, .fwa-teaser-bar-label span, .card-footer span, .article-meta span, .ina-stepper em, .compliance-box, .step-label:not(.active, .completed), .step-circle:not(.active, .completed), .filter-btn:not(.active), .btn-back, .ina-result small, .optional-tag, .ac-input span, .ina-input span, .ac-row span:not(.pos, .neg), .ina-stepper li:not(.is-current, .is-done) span, .risk-labels span):not(:is(.ip-header, .ip-drawer, .form-status, .form-error, .form-success, #qualErrorBox, .kicker) *):not(.form-error, .question-text, .tf-kicker),
 :is(.on-light, .on-dark, #x#x#x) :is(.ip-drawer h4, .ip-footer .footer-bottom span) {
   color: var(--t-body) !important;
 }
@@ -81,7 +81,7 @@
   text-shadow: none !important;
 }
 
-:is(.on-light, .on-dark, #x#x#x) :is(.p-step-dot, .mfp-limit-number) {
+:is(.on-light, .on-dark, #x#x#x) :is(.p-step-dot) {
   background: var(--gold) !important;
   color: var(--black) !important;
 }
@@ -105,7 +105,7 @@
   line-height: 1.6 !important;
 }
 
-:is(.on-light, .on-dark, #x#x#x) :is(.ip-lead, p.fwa-body, .callout-band p, .ac-lede, .ina-lead, .wws-intro p, .shared-statement p, .circleflow-original .intro, .ip-values .lead, .fam-services .lead, #framework p.lead, .mfp-chart-header .sub) {
+:is(.on-light, .on-dark, #x#x#x) :is(.ip-lead, p.fwa-body, .callout-band p, .ac-lede, .ina-lead, .wws-intro p, .shared-statement p, .circleflow-original .intro, .ip-values .lead, .fam-services .lead, #framework p.lead) {
   font-size: 18px !important;
 }
 
