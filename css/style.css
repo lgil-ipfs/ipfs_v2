@@ -3488,6 +3488,38 @@ summary:focus-visible,
   color: #FFFFFF !important;
 }
 
+/* Monarch client login: blue button with the Monarch Wealth logo */
+.ip-header .topbar a.monarch-login {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 30px;
+  padding: 0 14px 0 10px;
+  background: #003863;
+  border: 1px solid rgba(255, 255, 255, .35);
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 700 !important;
+  letter-spacing: .02em;
+  white-space: nowrap;
+  transition: border-color var(--ease-fast), box-shadow var(--ease-fast);
+}
+.ip-header .topbar a.monarch-login img { display: block; width: auto; height: 21px; }
+.ip-header .topbar a.monarch-login .monarch-login-text {
+  padding-left: 10px;
+  border-left: 1px solid rgba(255, 255, 255, .35);
+  line-height: 16px;
+}
+.ip-header .topbar a.monarch-login:hover {
+  border-color: #FFFFFF;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, .18);
+  color: #FFFFFF !important;
+}
+.ip-header .topbar a.monarch-login:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
 /* ------------------------------------------------------------
    Call to action, redesigned (inspired by ZLC Wealth, in brand)
    ------------------------------------------------------------ */
