@@ -416,3 +416,13 @@
   .fam-quads { grid-template-columns: 1fr; }
   .fam-quad { padding: 26px 22px 24px; }
 }
+
+/* ── Section headers: more breathing room ───────────────── */
+.ip-services-header .kicker { margin-bottom: 14px; }
+
+.ip-services-header h2 {
+  line-height: 1.22 !important;
+  margin: 0 0 18px !important;
+}
+
+.ip-services-header .ip-lead { margin-top: 0; }
