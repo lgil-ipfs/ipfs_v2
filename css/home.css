@@ -400,8 +400,8 @@
     "legacy  legacy"
     "perm    perm"
     "nonreg  nonreg"
-    "retire  disab"
-    "retire  edu"
+    "disab   retire"
+    "edu     retire"
     "protect will"
     "protect debt"
     "emerg   emerg"
@@ -449,9 +449,9 @@
 .fh-disab   { grid-area: disab;   background: var(--fh-t85); }
 .fh-edu     { grid-area: edu;     background: var(--fh-t72); }
 .fh-protect { grid-area: protect; background: var(--fh-t85); }
-.fh-will    { grid-area: will;    background: var(--maroon); }
-.fh-debt    { grid-area: debt;    background: var(--fh-t72); }
-.fh-emerg   { grid-area: emerg;   background: var(--maroon); }
+.fh-will    { grid-area: will;    background: var(--fh-t72); }
+.fh-debt    { grid-area: debt;    background: var(--maroon); }
+.fh-emerg   { grid-area: emerg;   background: var(--fh-t72); }
 .fh-spend   { grid-area: spend;   background: var(--fh-t85); font-size: 19px; font-weight: 700; min-height: 70px; }
 
 /* Steps on the right, read from the bottom up. The script lines each
@@ -501,17 +501,27 @@
   margin-bottom: 3px;
 }
 
+/* Step names on the right edge, shown instead of the list on smaller screens */
+.fin-house .fh-label-step { display: none; }
+
 @media (max-width: 900px) {
-  .fin-house { grid-template-columns: 44px minmax(0, 1fr); max-width: 760px; }
+  .fin-house { grid-template-columns: 44px minmax(0, 1fr) 44px; max-width: 800px; }
+  .fin-house .fh-label-step {
+    display: flex;
+    grid-column: 3;
+    transform: none;
+  }
+  /* The list stays available to screen readers */
   .fh-steps,
   .fh-steps.is-placed {
-    grid-column: 1 / -1;
-    grid-row: 4;
-    display: flex;
-    flex-direction: column-reverse;
-    margin-top: 28px;
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
-  .fh-steps.is-placed .fh-step { position: static; height: auto !important; top: auto !important; }
 }
 
 /* Side labels: placed against their rows by the script */
@@ -616,7 +626,7 @@
 }
 
 @media (max-width: 600px) {
-  .fin-house { grid-template-columns: 28px minmax(0, 1fr); column-gap: 6px; --fh-gap: 4px; }
+  .fin-house { grid-template-columns: 28px minmax(0, 1fr) 28px; column-gap: 6px; --fh-gap: 4px; }
   .fh-block { font-size: 13.5px; padding: 8px; }
   .fh-spend { font-size: 15px; }
   .fh-body { grid-auto-rows: minmax(58px, auto); }

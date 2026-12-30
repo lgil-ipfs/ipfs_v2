@@ -74,6 +74,9 @@
     }
     set(labelAsset, rows.asset);
     set(labelRisk, rows.risk);
+    house.querySelectorAll('.fh-label-step').forEach(function (el) {
+      set(el, rows[el.dataset.step]);
+    });
 
     if (!steps) return;
     if (!wide.matches) { steps.classList.remove('is-placed'); return; }
