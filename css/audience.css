@@ -464,3 +464,103 @@
   .fam-stages::before { right: calc((100% - 96px) / 5 - 24px); }
   .fam-stages.fam-stages-4::before { right: calc((100% - 72px) / 4 - 24px); }
 }
+
+/* ── Who We Serve overview ──────────────────────────────── */
+.wws-cards {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.wws-card-link {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #FFFFFF;
+  border: 1px solid var(--cream-mid);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  text-decoration: none !important;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.wws-card-link:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 16px 34px rgba(19, 0, 0, .1);
+}
+
+.wws-card-link:focus-visible { outline: 3px solid var(--maroon); outline-offset: 3px; }
+
+.wws-card-media { display: block; aspect-ratio: 16 / 8; overflow: hidden; }
+
+.wws-card-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .5s ease;
+}
+
+.wws-card-link:hover .wws-card-media img { transform: scale(1.04); }
+
+.wws-card-body {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  padding: 28px 30px 26px;
+  border-top: 4px solid var(--maroon);
+}
+
+.wws-card h3 {
+  font-size: 1.4rem !important;
+  line-height: 1.25 !important;
+  margin: 0 0 10px;
+}
+
+.wws-card-desc {
+  display: block;
+  font-size: 16.5px;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+}
+
+.wws-card .fam-quad-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 16px;
+}
+
+.wws-card .fam-quad-list li { color: var(--text-muted); }
+
+.wws-card-cta {
+  font-weight: 700;
+  font-size: 15.5px;
+  color: var(--maroon);
+}
+
+.wws-card-cta i { font-size: 12px; margin-left: 4px; }
+.wws-card-link:hover .wws-card-cta { text-decoration: underline; text-underline-offset: 3px; }
+
+.wws-focus {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 48px;
+  align-items: center;
+}
+
+.wws-focus .ip-services-header { margin-bottom: 0; }
+
+@media (max-width: 900px) {
+  .wws-cards,
+  .wws-focus { grid-template-columns: 1fr; }
+  .wws-focus { gap: 28px; }
+}
+
+@media (max-width: 480px) {
+  .wws-card .fam-quad-list { grid-template-columns: 1fr; }
+  .wws-card-body { padding: 24px 22px 22px; }
+}
