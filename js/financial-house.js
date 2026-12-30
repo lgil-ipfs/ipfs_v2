@@ -49,24 +49,42 @@
     if (opener) opener.focus();
   });
 
-  /* Line the side labels up with their rows:
-     asset management = top three rows, risk management = next two */
+  /* Line the side labels and the steps up with their rows */
   var labelAsset = house.querySelector('.fh-label-asset');
   var labelRisk = house.querySelector('.fh-label-risk');
-  var top = house.querySelector('.fh-nonreg');
-  var retire = house.querySelector('.fh-retire');
-  var protect = house.querySelector('.fh-protect');
   var fhBody = house.querySelector('.fh-body');
+  var steps = house.querySelector('.fh-steps');
+  var q = function (c) { return house.querySelector(c); };
+  var rows = {
+    asset: [q('.fh-retire'), q('.fh-retire')],
+    risk: [q('.fh-protect'), q('.fh-protect')],
+    1: [q('.fh-emerg'), q('.fh-spend')],
+    2: [q('.fh-protect'), q('.fh-protect')],
+    3: [q('.fh-retire'), q('.fh-retire')],
+    4: [q('.fh-nonreg'), q('.fh-nonreg')]
+  };
+  var wide = window.matchMedia('(min-width: 901px)');
 
   function placeLabels() {
     var b = fhBody.getBoundingClientRect().top;
-    function set(el, from, to) {
-      var f = from.getBoundingClientRect(), t = to.getBoundingClientRect();
+    function set(el, pair) {
+      var f = pair[0].getBoundingClientRect(), t = pair[1].getBoundingClientRect();
       el.style.marginTop = (f.top - b) + 'px';
       el.style.height = (t.bottom - f.top) + 'px';
     }
-    set(labelAsset, top, retire);
-    set(labelRisk, protect, protect);
+    set(labelAsset, rows.asset);
+    set(labelRisk, rows.risk);
+
+    if (!steps) return;
+    if (!wide.matches) { steps.classList.remove('is-placed'); return; }
+    steps.classList.add('is-placed');
+    var s = steps.getBoundingClientRect().top;
+    steps.querySelectorAll('.fh-step').forEach(function (li) {
+      var pair = rows[li.dataset.step];
+      var f = pair[0].getBoundingClientRect(), t = pair[1].getBoundingClientRect();
+      li.style.top = (f.top - s) + 'px';
+      li.style.height = (t.bottom - f.top) + 'px';
+    });
   }
 
   placeLabels();
