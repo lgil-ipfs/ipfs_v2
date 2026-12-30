@@ -315,13 +315,13 @@
 }
 
 /* ── How we can help: the financial house ───────────────── */
-/* Palette, brand colours only:
-   asset management = gold, pale at the top to full gold (black text)
-   risk management  = maroon (white text)
-   estate           = brand red (white text)
-   foundation       = brand black (gold text)                      */
+/* Palette matches the How We Work wheel: maroon at 100%, 85% and
+   72% strength on the cream background, white text, cream gaps.
+   Neighbouring blocks always use a different strength.            */
 .fin-house {
   --fh-gap: 6px;
+  --fh-t85: color-mix(in srgb, var(--maroon) 85%, var(--cream));
+  --fh-t72: color-mix(in srgb, var(--maroon) 72%, var(--cream));
   display: grid;
   grid-template-columns: 44px minmax(0, 1fr);
   grid-template-rows: auto 1fr auto;
@@ -338,10 +338,10 @@
 }
 
 .fh-roof svg { display: block; width: 100%; height: 100%; overflow: visible; }
-.fh-roof-shape { fill: url(#fh-roof-grad); }
-.fh-roof-trim { fill: var(--gold); }
-.fh-chimney { fill: var(--black); }
-.fh-chimney-cap { fill: var(--gold); }
+.fh-roof-shape { fill: var(--maroon); }
+.fh-roof-trim { display: none; }
+.fh-chimney { fill: var(--fh-t85); }
+.fh-chimney-cap { fill: var(--maroon); }
 
 /* Logo stacked above the name, both centred under the peak */
 .fh-crest {
@@ -362,8 +362,7 @@
   width: 60px;
   height: 60px;
   border-radius: 50%;
-  background: #FFFFFF;
-  box-shadow: 0 0 0 3px var(--gold), 0 4px 12px rgba(0, 0, 0, .25);
+  background: var(--cream);
 }
 
 .fh-badge img { width: 42px; height: 42px; object-fit: contain; }
@@ -395,11 +394,7 @@
   grid-auto-rows: minmax(58px, auto);
   gap: var(--fh-gap);
   padding: var(--fh-gap);
-  background: #FFFFFF;
-  border: 1px solid var(--cream-mid);
-  border-top: 0;
-  border-radius: 0 0 8px 8px;
-  box-shadow: 0 18px 40px rgba(19, 0, 0, .10);
+  background: var(--cream);
 }
 
 .fh-block {
@@ -409,9 +404,7 @@
   padding: 10px 14px;
   border: 0;
   border-radius: 4px;
-  font: 700 15px/1.25 var(--font-body);
-  letter-spacing: .05em;
-  text-transform: uppercase;
+  font: 600 17px/1.3 var(--font-body);
   text-align: center;
   color: #FFFFFF;
   cursor: pointer;
@@ -419,7 +412,7 @@
 }
 
 .fh-block:hover {
-  filter: brightness(1.06);
+  filter: brightness(1.15);
   transform: translateY(-2px);
   box-shadow: 0 8px 18px rgba(19, 0, 0, .22);
   position: relative;
@@ -433,27 +426,16 @@
   z-index: 2;
 }
 
-/* Asset management: gold, deepening toward the base */
-.fh-nonreg  { grid-area: nonreg;  background: var(--gold-pale);  color: var(--black); }
-.fh-edu     { grid-area: edu;     background: var(--gold-light); color: var(--black); }
-.fh-retire  { grid-area: retire;  background: var(--gold);       color: var(--black); }
-.fh-tax     { grid-area: tax;     background: var(--gold);       color: var(--black); }
-
-/* Risk management: maroon */
-.fh-protect { grid-area: protect; background: color-mix(in srgb, var(--maroon) 78%, var(--black)); }
+/* Blocks, same three strengths as the wheel */
+.fh-nonreg  { grid-area: nonreg;  background: var(--fh-t72); }
+.fh-edu     { grid-area: edu;     background: var(--fh-t85); }
+.fh-retire  { grid-area: retire;  background: var(--maroon); }
+.fh-tax     { grid-area: tax;     background: var(--fh-t72); }
+.fh-protect { grid-area: protect; background: var(--fh-t72); }
 .fh-debt    { grid-area: debt;    background: var(--maroon); min-height: 66px; }
-.fh-emerg   { grid-area: emerg;   background: var(--maroon); min-height: 66px; }
-
-.fh-estate  { grid-area: estate;  background: var(--red); }
-
-/* Foundation */
-.fh-spend {
-  grid-area: spend;
-  background: var(--black);
-  color: var(--gold);
-  font-size: 17px;
-  min-height: 66px;
-}
+.fh-emerg   { grid-area: emerg;   background: var(--fh-t85); min-height: 66px; }
+.fh-estate  { grid-area: estate;  background: var(--maroon); }
+.fh-spend   { grid-area: spend;   background: var(--fh-t85); font-size: 19px; font-weight: 700; min-height: 70px; }
 
 /* Side labels: placed against their rows by the script */
 .fh-label {
@@ -467,9 +449,9 @@
   font: 700 11px/1 var(--font-body);
   letter-spacing: .14em;
   text-transform: uppercase;
-  color: var(--text-muted);
+  color: var(--maroon);
   text-align: center;
-  border-left: 2px solid var(--gold);
+  border-left: 2px solid var(--fh-t72);
   padding-left: 8px;
 }
 
@@ -555,12 +537,12 @@
 
 @media (max-width: 600px) {
   .fin-house { grid-template-columns: 20px minmax(0, 1fr); column-gap: 8px; --fh-gap: 4px; }
-  .fh-block { font-size: 12px; letter-spacing: .03em; padding: 8px; }
-  .fh-spend { font-size: 14px; }
+  .fh-block { font-size: 13.5px; padding: 8px; }
+  .fh-spend { font-size: 15px; }
   .fh-debt, .fh-emerg { min-height: 58px; }
   .fh-roof { aspect-ratio: 1000 / 420; }
   .fh-crest { gap: 5px; top: 64%; }
-  .fh-badge { width: 36px; height: 36px; box-shadow: 0 0 0 2px var(--gold); }
+  .fh-badge { width: 36px; height: 36px; }
   .fh-badge img { width: 26px; height: 26px; }
   .fh-name { font-size: 14px; letter-spacing: .06em; margin-right: -.06em; }
   .fh-label { font-size: 9.5px; letter-spacing: .08em; padding-left: 5px; }
