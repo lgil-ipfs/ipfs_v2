@@ -3797,3 +3797,82 @@ section.ip-cta.v4 h3 { text-shadow: none !important; }
   overflow: hidden; clip: rect(0, 0, 0, 0);
   white-space: nowrap; border: 0;
 }
+
+/* ── How we work: process wheel ─────────────────────────── */
+.home-process {
+  background: var(--cream);
+  padding: 80px 0;
+}
+
+.home-process-intro {
+  max-width: 720px;
+  margin: 0 auto 44px;
+  text-align: center;
+}
+
+.home-process-intro h2,
+.home-process-cta h2 { color: var(--maroon); margin-bottom: 16px; }
+
+.home-process-intro .ip-lead { margin: 0 auto; }
+
+.home-process-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 520px) minmax(0, 1fr);
+  grid-template-areas: "left wheel right";
+  gap: 36px;
+  align-items: center;
+}
+
+.home-process-col { display: flex; flex-direction: column; gap: 34px; list-style: none; margin: 0; padding: 0; }
+.home-process-col.right { grid-area: right; }
+/* Reversed so 6, 5, 4 sit beside their wheel segments */
+.home-process-col.left { grid-area: left; text-align: right; flex-direction: column-reverse; }
+
+.home-process-col h3 {
+  font-size: 1.05rem !important;
+  color: var(--maroon);
+  margin-bottom: 6px;
+}
+
+.home-process-col p {
+  font-size: 16px;
+  line-height: 1.65;
+  color: #4A4A4A;
+  margin: 0;
+}
+
+.home-process-wheel { grid-area: wheel; width: 100%; height: auto; display: block; }
+.home-process-wheel path { fill: var(--maroon); stroke: var(--cream); stroke-width: 6; }
+.home-process-wheel .tint-2 { fill-opacity: .85; }
+.home-process-wheel .tint-3 { fill-opacity: .72; }
+.home-process-wheel text { fill: #FFFFFF; text-anchor: middle; font-family: var(--font-body); }
+.home-process-wheel .num { font-size: 34px; font-weight: 700; }
+.home-process-wheel .name { font-size: 17px; font-weight: 600; }
+.home-process-wheel .hub { fill: var(--maroon); font-size: 20px; font-weight: 700; }
+
+.home-process-cta { text-align: center; margin-top: 48px; }
+
+@media (max-width: 1024px) {
+  .home-process-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas: "wheel" "right" "left";
+    gap: 24px;
+    max-width: 520px;
+    margin: 0 auto;
+  }
+
+  .home-process-col,
+  .home-process-col.left { gap: 24px; text-align: left; flex-direction: column; }
+}
+
+@media (max-width: 620px) {
+  /* Too small to read inside the wheel: the list below carries the titles */
+  .home-process-wheel .name { display: none; }
+  .home-process-wheel .num { font-size: 52px; }
+  .home-process-wheel .hub { font-size: 24px; }
+}
+
+/* Phones: no wheel. The numbered list carries every step. */
+@media (max-width: 767px) {
+  .home-process-wheel { display: none; }
+}
