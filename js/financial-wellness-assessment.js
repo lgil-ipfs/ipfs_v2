@@ -171,8 +171,8 @@ const sections = [
     ]
   },
   {
-    id: 'goals', title: 'Financial Goals & Planning', color: '#6B0F11',
-    description: "Good financial planning means setting clear goals and a roadmap to reach them. Let's explore how future-focused your financial thinking is.",
+    id: 'goals', title: 'Financial Goals & Readiness', color: '#6B0F11',
+    description: "Strong finances start with clear goals and a roadmap to reach them. Let's explore how future-focused your financial thinking is.",
     questions: [
       {
         text: 'Do you have clearly defined financial goals?',
@@ -295,7 +295,7 @@ const wellnessLevels = [
   },
   {
     min: 51, max: 65, label: 'Financial Stability', color: '#6B0F11', bg: '#F9EFD8',
-    description: "You've built a reasonable financial foundation. You're covering your basics and have some self-awareness about your money. There's significant room to grow, and you may not yet be making the most of key Canadian tools like TFSAs, RRSPs, or optimized debt repayment strategies. With some focused planning, you can move from stability to security."
+    description: "You've built a reasonable financial foundation. You're covering your basics and have some self-awareness about your money. There's significant room to grow, and you may not yet be making the most of key Canadian tools like TFSAs, RRSPs, or optimized debt repayment strategies. With some focused effort, you can move from stability to security."
   },
   {
     min: 66, max: 80, label: 'Financial Security', color: '#6B0F11', bg: '#F9EFD8',
@@ -303,7 +303,7 @@ const wellnessLevels = [
   },
   {
     min: 81, max: 100, label: 'Financial Confidence', color: '#6B0F11', bg: '#F9EFD8',
-    description: "You demonstrate excellent financial wellness. This is genuinely impressive. You think ahead, manage your money with intention, and have developed healthy habits and perspectives. Your focus now should be on optimizing: maximizing TFSA/RRSP contributions, investing with purpose, and integrating tax, estate, and legacy planning into the picture."
+    description: "You demonstrate excellent financial wellness. This is genuinely impressive. You think ahead, manage your money with intention, and have developed healthy habits and perspectives. Your focus now should be on optimizing: maximizing TFSA/RRSP contributions, investing with purpose, and bringing tax, estate, and legacy strategies into the picture."
   }
 ];
 
@@ -317,7 +317,7 @@ const investorTypes = [
     description: "You're cautious but curious: open to some growth, but not at the expense of your peace of mind. You prefer slow and steady over exciting but unpredictable. You make deliberate decisions and don't take financial risks lightly. That thoughtfulness is genuinely valuable. A licensed financial professional can help you find the right balance between protecting and growing your money."
   },
   {
-    min: 9, max: 11, label: 'The Steady Planner', riskWidth: '54%',
+    min: 9, max: 11, label: 'The Steady Balancer', riskWidth: '54%',
     description: "You think long-term and accept that some ups and downs come with the territory. You don't panic when things shift. You stay the course. This calm, measured approach is one of the most powerful qualities a person can develop around money. You're well-positioned to benefit from working with a licensed financial advisor to turn that mindset into a concrete, personalized plan."
   },
   {
@@ -348,8 +348,8 @@ const tipLibrary = {
   },
   goals: {
     low:  { sectionLabel: 'Financial Goals', title: 'Set One Clear Financial Goal', body: "Pick one goal (just one) and write it down with a dollar amount and a date. That specificity changes everything, and it's exactly where a first conversation with an advisor is most useful.", link: 'contact.html', linkText: 'Book a Conversation' },
-    mid:  { sectionLabel: 'Financial Goals', title: "Learn How CPP, OAS, and RRSPs Work Together", body: "These three pieces work together to fund retirement. The earlier you understand how they fit your specific situation, the more intentionally you can build toward it.", link: 'individuals-families.html', linkText: 'Explore Planning for Individuals & Families' },
-    high: { sectionLabel: 'Financial Goals', title: 'Consider Estate & Legacy Planning', body: "As your plan matures, protecting and structuring what you've built matters more. A will, insurance review, and estate plan safeguard everything you're building for the people who matter to you.", link: 'estate-planning.html', linkText: 'Explore Estate & Legacy Planning' }
+    mid:  { sectionLabel: 'Financial Goals', title: "Learn How CPP, OAS, and RRSPs Work Together", body: "These three pieces work together to fund retirement. The earlier you understand how they fit your specific situation, the more intentionally you can build toward it.", link: 'individuals-families.html', linkText: 'Explore Support for Individuals & Families' },
+    high: { sectionLabel: 'Financial Goals', title: 'Consider Estate & Legacy Strategies', body: "As your plan matures, protecting and structuring what you've built matters more. A will, insurance review, and estate plan safeguard everything you're building for the people who matter to you.", link: 'estate-legacy.html', linkText: 'Explore Estate & Legacy Strategies' }
   },
   mindset: {
     low:  { sectionLabel: 'Money Mindset', title: 'You Don’t Have to Carry This Alone', body: "Money stress at this level is genuinely heavy and can affect everything: sleep, relationships, focus. A complimentary, judgment-free conversation with an advisor is often the first real relief.", link: 'contact.html', linkText: 'Reach Out at No Cost', isMindset: true },
